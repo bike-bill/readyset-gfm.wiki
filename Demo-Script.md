@@ -1,5 +1,5 @@
 ##### Project:
-::[PROJECTNAME](index.html)
+::[PROJECTNAME](Home)
 
 ##### Internal Release Number:
 ::X.Y.Z
@@ -30,7 +30,7 @@
   are done with the UI.
 
 #### What main points will you use to achieve your goal?
-- ::This product automates much of the user's task, thus increasin
+- ::This product automates much of the user's task, thus increasing
   productivity and cutting costs.
 - ::This product is very easy to use, which will encourage
   rapid adoption.
@@ -56,7 +56,6 @@
   with a wireless networking card.
 
 ### Demo Script
-&nbsp;
 *TODO: Outline the steps of the demo. Plan out what you will do and say.
 Practice three times to make sure that all system features actually work
 as needed, and that there is enough time.*
@@ -112,7 +111,6 @@ use them if someone asks a question.*
 - ::We have not announced a release date yet.
 
 ### Demo Checklist
-&nbsp;
 *TODO: Use the following questions to help you evaluate your demo.*
 
 #### Are you making the right points in the right order?
@@ -157,23 +155,3 @@ Q&A period.
 
 ::Yes, the goal of this demo is to raise questions and issues that we
 will then work to resolve.
-
-<!-- End Markdown content -->
-</xmp>
-
-<div w3-include-html="_words-of-wisdom.html"></div>
-<div w3-include-html="_footer.html"></div>
-
-<script>
-	w3IncludeHTML();
-</script>
-
-<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
-<!-- Include it AFTER strapdown -->
-<script src="assets/strapdown/strapdown-topbar.min.js"></script>
-<!-- Include it AFTER EVERYTHING -->
-<script src="assets/logo.js"></script>
-<script src="assets/themeswitcher.js"></script>
-
-</body>
-</html>
