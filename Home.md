@@ -1,5 +1,3 @@
-# Project Overview
-
 ### Mission and Scope
 *TODO: Answer these questions in your own words by filling in each*
 
