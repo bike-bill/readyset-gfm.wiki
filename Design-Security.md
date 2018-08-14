@@ -21,10 +21,10 @@ features. Some example text is provided. Add or delete text as needed.*
 
 #### What are the ranked goals for security in this system?
 
-1. ::[Data security](Glossary-Std#data_security)
-2. ::[Intrusion prevention](Glossary-Std#intrusion_prevention)
-3. ::[Abuse prevention](Glossary-Std#abuse_prevention)
-4. ::[Auditability](Glossary-Std#auditability)
+1. ::[Data security](Glossary-Standard-Terms#data_security)
+2. ::[Intrusion prevention](Glossary-Standard-Terms#intrusion_prevention)
+3. ::[Abuse prevention](Glossary-Standard-Terms#abuse_prevention)
+4. ::[Auditability](Glossary-Standard-Terms#auditability)
 
 ### Security Mechanisms
 

@@ -32,7 +32,7 @@ Jump to: [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
 [G](#g) | [H](#g) | [I](#i) | [J](#j) | [K](#k) | [L](#l) | [M](#m) |
 [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) |
 [U](#u) | [V](#v) | [W](#w) | [X](#x) | [Y](#y) | [Z](#z) | 
-[Standard terms](Glossary-Std#standard_terms)
+[Standard terms](Glossary-Standard-Terms#standard_terms)
 
 ### Project-specific Terms
 
@@ -47,7 +47,7 @@ Jump to: [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
 - *If a term was used in the past, but is no longer going to be used,
   you should keep it in the list, mark it as "deprecated", and link to
   the term or terms that replace it. E.g., deprecated standard term
-  [bug](Glossary-Std#bug).*
+  [bug](Glossary-Standard-Terms#bug).*
 - *Define only project-specific terms, or ones that a new team member
   would not know. Don't define standard textbook terms that can be
   easily found elsewhere.*

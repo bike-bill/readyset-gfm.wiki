@@ -81,13 +81,13 @@ For more information see the [Software Development Methodology](SDM).
 
 -   ::Requests for requirements changes will be tracked in the issue 
     tracker
--   ::The change control board ([CCB](glossary.html#ccb))
+-   ::The change control board ([CCB](Glossary#ccb))
     will review requested changes and authorize work on them as
     appropriate
 -   ::After the [feature
-    complete](glossary.html#featurecomplete) milestone, no
+    complete](Glossary#featurecomplete) milestone, no
     new features will be added to this release.
--   ::After the [code complete](glossary.html#codecomplete)
+-   ::After the [code complete](Glossary#codecomplete)
     milestone, no entirely new product source code will be added to
     this release.
 -   ::All source code commit log messages must refer to a specific

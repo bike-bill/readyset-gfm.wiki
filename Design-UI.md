@@ -22,10 +22,10 @@ text as needed.*
 
 #### What are the ranked goals for the user interface of this system?
 
-1. ::[Understandability and learnability](Glossary-Std#understandability_and_learnability)
-2. ::[Task support and efficiency](Glossary-Std#task_support_and_efficiency)
-3. ::[Safety](Glossary-Std#safety)
-4. ::[Consistency and familiarity](Glossary-Std#consistency_and_familiarity)
+1. ::[Understandability and learnability](Glossary-Standard-Terms#understandability_and_learnability)
+2. ::[Task support and efficiency](Glossary-Standard-Terms#task_support_and_efficiency)
+3. ::[Safety](Glossary-Standard-Terms#safety)
+4. ::[Consistency and familiarity](Glossary-Standard-Terms#consistency_and_familiarity)
 
 ### Metaphors, Exemplars, and Standards
 

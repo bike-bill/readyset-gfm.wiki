@@ -89,7 +89,7 @@ otherwise be missed. It does not help with the actual estimated number
 of hours needed. Those estimates should be based on the project plan.
 
 *TODO: Answer the questions below. If multiple sample answers are
-provided, [chip away](glossary-std#chipaway){.def} the ones that do
+provided, [chip away](Glossary-Standard-Terms#chipaway){.def} the ones that do
 not apply. Edit any provided answers as needed. Use this exercise to
 help you fill in the tables above.*
 

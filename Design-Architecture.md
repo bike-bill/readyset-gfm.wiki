@@ -35,9 +35,9 @@ architecture. Some example text is provided.*
 
 #### What are the ranked goals of this architecture?
 
-1. ::[Ease of integration](Glossary-Std#ease_of_integration)
-2. ::[Extensibility](Glossary-Std#extensibility)
-3. ::[Capacity matching](Glossary-Std#capacity_matching)
+1. ::[Ease of integration](Glossary-Standard-Terms#ease_of_integration)
+2. ::[Extensibility](Glossary-Standard-Terms#extensibility)
+3. ::[Capacity matching](Glossary-Standard-Terms#capacity_matching)
 
 ### Components
 

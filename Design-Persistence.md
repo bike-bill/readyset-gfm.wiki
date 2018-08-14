@@ -21,13 +21,13 @@ features. Some example text is provided. Add or delete text as needed.*
 
 #### What are the ranked goals for persistence in this system?
 
-1. ::[Expressiveness](Glossary-Std#dg_expressiveness)
-2. ::[Ease of access](Glossary-Std#dg_easy_access)
-3. ::[Reliability](Glossary-Std#dg_data_reliability)
-4. ::[Data capacity](Glossary-Std#dg_data_capacity)
-5. ::[Data security](Glossary-Std#dg_data_security)
-6. ::[Performance](Glossary-Std#dg_data_performance)
-7. ::[Interoperability](Glossary-Std#dg_data_interop)
+1. ::[Expressiveness](Glossary-Standard-Terms#dg_expressiveness)
+2. ::[Ease of access](Glossary-Standard-Terms#dg_easy_access)
+3. ::[Reliability](Glossary-Standard-Terms#dg_data_reliability)
+4. ::[Data capacity](Glossary-Standard-Terms#dg_data_capacity)
+5. ::[Data security](Glossary-Standard-Terms#dg_data_security)
+6. ::[Performance](Glossary-Standard-Terms#dg_data_performance)
+7. ::[Interoperability](Glossary-Standard-Terms#dg_data_interop)
 
 ### Central Database
 

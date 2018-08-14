@@ -246,7 +246,7 @@ Details:
 - ::DETAIL
 - ::DETAIL
 
-#### What application program interfaces ([APIs](Glossary-Std#api_application_programming_interface)) must be provided?
+#### What application program interfaces ([APIs](Glossary-Standard-Terms#api_application_programming_interface)) must be provided?
 
 ::PARAGRAPH
 

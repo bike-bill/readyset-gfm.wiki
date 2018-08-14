@@ -42,14 +42,14 @@ interface and database design.
 ::PARAGRAPH or BULLETS
 
 #### What are the prioritized goals of this design?
-1. ::[Correctness](Glossary-Std#dg_correctness)
-2. ::[Feasibility](Glossary-Std#dg_feasibility)
-3. ::[Understandability](Glossary-Std#dg_understandability)
-4. ::[Implementation phase guidance](Glossary-Std#dg_guidance)
-5. ::[Modularity](Glossary-Std#dg_modularity)
-6. ::[Extensibility](Glossary-Std#dg_extensibility)
-7. ::[Testability](Glossary-Std#dg_testability)
-8. ::[Efficiency](Glossary-Std#dg_efficiency)
+1. ::[Correctness](Glossary-Standard-Terms#dg_correctness)
+2. ::[Feasibility](Glossary-Standard-Terms#dg_feasibility)
+3. ::[Understandability](Glossary-Standard-Terms#dg_understandability)
+4. ::[Implementation phase guidance](Glossary-Standard-Terms#dg_guidance)
+5. ::[Modularity](Glossary-Standard-Terms#dg_modularity)
+6. ::[Extensibility](Glossary-Standard-Terms#dg_extensibility)
+7. ::[Testability](Glossary-Standard-Terms#dg_testability)
+8. ::[Efficiency](Glossary-Standard-Terms#dg_efficiency)
 
 ### UML Structural Design
 
