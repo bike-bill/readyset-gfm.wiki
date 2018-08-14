@@ -80,7 +80,7 @@
 8. Every week
    1. [Status report](status-report.html)
 
-###All Templates
+### All Templates
 1.  [All-in-one](all-in-one.html)
 2.  [Overview](index.html)
 3.  [Proposal](proposal.html)
