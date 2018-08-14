@@ -27,7 +27,7 @@ questions. In cases where multiple answers are already written, delete
 those answers that do not apply.*
 
 ##### Project:
-::[PROJECTNAME]">Readyset GFM</a>
+::[PROJECTNAME](Home)
 
 ##### Internal Release Number:
 ::X.Y.Z

@@ -23,7 +23,7 @@
 ---
 
 ##### Project:
-::[PROJECTNAME]">Readyset GFM</a>
+::[PROJECTNAME](Home)
 
 ##### Release Number:
 ::X.Y.Z

@@ -23,7 +23,7 @@
 ---
 
 ##### Project:
-::[PROJECTNAME]">Readyset GFM</a>
+::[PROJECTNAME](Home)
 
 ##### Interviewer(s):
 ::PERSONNAME

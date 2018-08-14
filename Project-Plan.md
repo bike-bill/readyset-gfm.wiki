@@ -55,7 +55,6 @@ For a summary of this project, see the [Project proposal](proposal.html).
 - ::Issue XXXX made us realize that we forgot to plan time for DEVELOPMENT-TASK.
 
 ### Summary of Methodology
-&nbsp;
 #### What general development approach will be used?
 
 ::THREE TO FIVE SENTENCES OR BULLETS HERE. COVER GENERAL APPROACH, IMPORTANT ASSUMPTIONS, KEY PRACTICES, AND PROJECT COORDINATION CONTROLS. 
@@ -212,7 +211,7 @@ Please see the [risks worksheet](risks.html).
     and web application. This will be a risk because one person on our
     team has much experience with the relevant tools and technologies.
     Although the others will learn, we will certainly make some mistakes
-    and suboptimal choices. We will address this risk by scoping the
+    and sub-optimal choices. We will address this risk by scoping the
     project such that we have enough time to train and to review the
     design and implementation.
 3.  ::The schedule for this project is very short. We will manage this by
@@ -244,7 +243,7 @@ Please see the [risks worksheet](risks.html).
     HOW TO AVOID/MITIGATE?
 
 ### Project Planning Dependencies
-&nbsp;
+
 #### Does this project conflict or compete for resources with any other project?
 
 ::No, this is the only project that we are working on.
