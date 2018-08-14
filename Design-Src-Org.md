@@ -143,7 +143,7 @@ aimed at specific platforms.
 
 ::Yes, everyone understands. Feedback is welcome.
 
-::No, this is a risk that is noted in the [Risk Management](plan.html#risks) section.
+::No, this is a risk that is noted in the [Risk Management](Project-Plan#risks) section.
 
 <!-- End Markdown content -->
 </xmp>

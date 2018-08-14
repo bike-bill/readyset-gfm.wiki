@@ -103,7 +103,7 @@ release. These issues were selected because ...
 ### Risk Management
 
 *TODO: List 3-10 of the top project risks that are still outstanding.
-This list may be an **updated** copy from [plan](plan.html#risks)
+This list may be an **updated** copy from [plan](Project-Plan#risks)
 or a previous status report.*
 
 - ::We could face major difficulties with the technology chosen for

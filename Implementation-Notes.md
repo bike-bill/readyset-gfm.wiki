@@ -227,7 +227,7 @@ Have these implementation notes been communicated to the operations and developm
 - ::Yes, it has been posted to the project website.
 - ::No, some developers or operations engineers are not aware of
   this document. This is a risk that is noted in the 
-  [Risk Management](plan#risks.html) section of the [Project Plan](Project-Plan).
+  [Risk Management](Project-Plan#risks.html) section of the [Project Plan](Project-Plan).
 
 
 <!-- End Markdown content -->

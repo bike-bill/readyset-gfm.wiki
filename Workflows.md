@@ -15,7 +15,7 @@
       - [Feature set](feature-set.html)
 3. Architecture and Design
    1. [Design](Design)
-      - [Architecture worksheet](design-architecture.html)
+      - [Architecture worksheet](Design-Architecture)
       - [Source and build](design-src-org.html)
       - [User interface worksheet](design-ui.html)
       - [Persistence worksheet](design-persistence.html)
@@ -56,7 +56,7 @@
       - [Feature set](feature-set.html)
 3. Step 3
    1. [Design](Design)
-      - [Architecture worksheet](design-architecture.html)
+      - [Architecture worksheet](Design-Architecture)
       - [Source and build](design-src-org.html)
       - [User interface worksheet](design-ui.html)
       - [Persistence worksheet](design-persistence.html)
@@ -100,7 +100,7 @@
     - [Feature set](feature-set.html)
 9.  [Glossary](Glossary)
 10. [Design](Design)
-    - [Architecture worksheet](design-architecture.html)
+    - [Architecture worksheet](Design-Architecture)
     - [Source and build](design-src-org.html)
     - [User interface worksheet](design-ui.html)
     - [Persistence worksheet](design-persistence.html)

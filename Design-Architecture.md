@@ -5,8 +5,8 @@
 ::X.Y.Z
 
 ##### Related Documents:
+- [Design](Design) &gt; Design Architecture
 - [Software Requirements Specification](SRS)
-- [Design](Design) &gt; [Security Worksheet](Design-Security)
 - [Glossary](Glossary)
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS

@@ -295,4 +295,4 @@ help you fill in the tables above.*
 ::  Yes, everyone understands. Feedback is welcome.
 
 ::  No, this is a risk that is noted in the [Risk
-    Management](plan#risks) section.
+    Management](Project-Plan#risks) section.

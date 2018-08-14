@@ -285,7 +285,7 @@ and tracked to completion.*
   this plan as needed.
 
 ::No, this plan leaves open several quality risks that have been noted
-    in the [Risk Management](plan.html#risks) section of the [Project
+    in the [Risk Management](Project-Plan#risks) section of the [Project
     Plan](plan).
 
 #### Have human resources been allocated to carry out the QA activities?
@@ -318,7 +318,7 @@ is welcome.
 
 ::No, some developers are not aware of the quality goals and planned
 QA activities for this release. This is a risk that is noted in the
-[Risk Management](plan.html#risks) section of the [Project Plan](Project-Plan).
+[Risk Management](Project-Plan#risks) section of the [Project Plan](Project-Plan).
 
 
 <!-- End Markdown content -->

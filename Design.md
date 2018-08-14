@@ -29,7 +29,7 @@
 ::X.Y.Z 
 
 ##### Attached Worksheets: 
-- Design &gt; [Architecture Worksheet](design-architecture.html)
+- Design &gt; [Architecture Worksheet](Design-Architecture)
 - Design &gt; [Source Organization and Build Worksheet](design-src-org.html)
 <!-- - Design &gt; [Scalability Worksheet](design-scalability.html) -->
 - Design &gt; [User Interface Worksheet](design-ui.html)
@@ -155,7 +155,7 @@ revised.*
 #### Has the design been communicated to the development team and other stakeholders?
 - ::Yes, everyone understands. Feedback is welcome.
 - ::No, this is a risk that is noted in the 
-  [Risk  Management](plan.html#risks) section.
+  [Risk  Management](Project-Plan#risks) section.
 
 <!-- End Markdown content -->
 </xmp>

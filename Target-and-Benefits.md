@@ -89,7 +89,7 @@ identify the type of customer or user that will benefit. Each benefit
 should be in real-world terms, not involving just this product itself.
 You may want to highlight benefits that are not offered by competing
 products. Benefits to the development organization should be listed in
-[Risks and Rewards](plan.html#risk_management).*
+[Risks and Rewards](Project-Plan#risk_management).*
 
 *TIP: If you can rank benefits by value, use numbered lists (the HTML
 &lt;ol&gt; tag), otherwise use bullet lists (the HTML &lt;ul&gt; tag).*
