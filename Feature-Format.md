@@ -99,5 +99,6 @@ Notes and Questions:
 
 For more information on advice, see:
 
-Words of wisdom on [feature sets](http://readyset.tigris.org/words-of-wisdom/feature-set.html).
-Words of wisdom on [feature specifications](http://readyset.tigris.org/words-of-wisdom/features.html).
+- Words of wisdom on [feature sets](http://readyset.tigris.org/words-of-wisdom/feature-set.html).
+
+- Words of wisdom on [feature specifications](http://readyset.tigris.org/words-of-wisdom/features.html).
