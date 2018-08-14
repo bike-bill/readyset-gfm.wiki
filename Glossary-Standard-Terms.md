@@ -10,14 +10,14 @@ helps keep other documents more concise and easy to edit. Check the
 [ReadySET glossary](http://readyset.tigris.org/templates/glossary-std.html) for
 updates.
 
-Jump to: [General](#general_terms) | 
-[Computer science & technology](#computer_science_and_technology_terms) | 
-[Process](#process_terms) | 
-[Software development tools](#development_tool_terms) |
-[Requirements](#requirements_terms) | [Design](#design_terms) |
-[Design goals terms](#design_goals_terms) | [QA terms](#qa_terms) | 
-[QA goals terms](#qa_goals_terms) | [Additional terms](#additional_standard_terms)|
-[Project terms](Glossary#glossary) 
+Jump to: [General](#general-terms) | 
+[Computer science & technology](#computer-science-and-technology-terms) | 
+[Process](#process-terms) | 
+[Software development tools](#development-tool-terms) |
+[Requirements](#requirements-terms) | [Design](#design-terms) |
+[Design goals terms](#design-goals-terms) | [QA terms](#qa-terms) | 
+[QA goals terms](#qa-goals-terms) | [Additional terms](#additional-standard-terms)|
+[Project terms](Glossary) 
 
 
 ### General Terms
@@ -176,13 +176,146 @@ A feature specification focuses on one feature of a software product
 and completely describes how that feature can be used. It includes a
 brief description of the purpose of the feature, the input and
 output, and any constraints. Individual bullet items give precise
-details on all aspects of the feature. One feature may be used in
-many different ways as part of many different use cases.
+details on all aspects of the feature. One feature may be used in<!-- End Markdown content -->
+</xmp>
 
-#### Use case
-The main part of a use case is a set of steps that give an example
-of how an [actor](#actor) can use the product to succeed at
-a goal. These steps are called the "Main success scenario", and they
+<div w3-include-html="_words-of-wisdom.html"></div>
+<div w3-include-html="_footer.html"></div>
+
+<script>
+	w3IncludeHTML();
+</script>
+
+<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
+<!-- Include it AFTER strapdown -->
+<script src="assets/strapdown/strapdown-topbar.min.js"></script>
+<!-- Include it AFTER EVERYTHING -->
+<script src="assets/logo.js"></script>
+<script src="assets/themeswitcher.js"></script>
+
+</body>
+</html>
+
+many different ways as part of many different use cases.<!-- End Markdown content -->
+</xmp>
+
+<div w3-include-html="_words-of-wisdom.html"></div>
+<div w3-include-html="_footer.html"></div>
+
+<script>
+	w3IncludeHTML();
+</script>
+
+<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
+<!-- Include it AFTER strapdown -->
+<script src="assets/strapdown/strapdown-topbar.min.js"></script>
+<!-- Include it AFTER EVERYTHING -->
+<script src="assets/logo.js"></script>
+<script src="assets/themeswitcher.js"></script>
+
+</body>
+</html>
+
+<!-- End Markdown content -->
+</xmp>
+
+<div w3-include-html="_words-of-wisdom.html"></div>
+<div w3-include-html="_footer.html"></div>
+
+<script>
+	w3IncludeHTML();
+</script>
+
+<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
+<!-- Include it AFTER strapdown -->
+<script src="assets/strapdown/strapdown-topbar.min.js"></script>
+<!-- Include it AFTER EVERYTHING -->
+<script src="assets/logo.js"></script>
+<script src="assets/themeswitcher.js"></script>
+
+</body>
+</html>
+
+#### Use case<!-- End Markdown content -->
+</xmp>
+
+<div w3-include-html="_words-of-wisdom.html"></div>
+<div w3-include-html="_footer.html"></div>
+
+<script>
+	w3IncludeHTML();
+</script>
+
+<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
+<!-- Include it AFTER strapdown -->
+<script src="assets/strapdown/strapdown-topbar.min.js"></script>
+<!-- Include it AFTER EVERYTHING -->
+<script src="assets/logo.js"></script>
+<script src="assets/themeswitcher.js"></script>
+
+</body>
+</html>
+
+The main part of a use case is a set of steps that give an example<!-- End Markdown content -->
+</xmp>
+
+<div w3-include-html="_words-of-wisdom.html"></div>
+<div w3-include-html="_footer.html"></div>
+
+<script>
+	w3IncludeHTML();
+</script>
+
+<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
+<!-- Include it AFTER strapdown -->
+<script src="assets/strapdown/strapdown-topbar.min.js"></script>
+<!-- Include it AFTER EVERYTHING -->
+<script src="assets/logo.js"></script>
+<script src="assets/themeswitcher.js"></script>
+
+</body>
+</html>
+
+of how an [actor](#actor) can use the product to succeed at<!-- End Markdown content -->
+</xmp>
+
+<div w3-include-html="_words-of-wisdom.html"></div>
+<div w3-include-html="_footer.html"></div>
+
+<script>
+	w3IncludeHTML();
+</script>
+
+<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
+<!-- Include it AFTER strapdown -->
+<script src="assets/strapdown/strapdown-topbar.min.js"></script>
+<!-- Include it AFTER EVERYTHING -->
+<script src="assets/logo.js"></script>
+<script src="assets/themeswitcher.js"></script>
+
+</body>
+</html>
+
+a goal. These steps are called the "Main success scenario", and they<!-- End Markdown content -->
+</xmp>
+
+<div w3-include-html="_words-of-wisdom.html"></div>
+<div w3-include-html="_footer.html"></div>
+
+<script>
+	w3IncludeHTML();
+</script>
+
+<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
+<!-- Include it AFTER strapdown -->
+<script src="assets/strapdown/strapdown-topbar.min.js"></script>
+<!-- Include it AFTER EVERYTHING -->
+<script src="assets/logo.js"></script>
+<script src="assets/themeswitcher.js"></script>
+
+</body>
+</html>
+
 include both user intentions and system responses. One use case may
 show how the actor uses several features to accomplish a goal.
 
