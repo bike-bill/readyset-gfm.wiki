@@ -1,3 +1,3 @@
 * [Overview](Home)
-* [Project Plan](plan)
-* [Workflows](index-all)
+* [Project Plan](Project Plan)
+* [Workflows](Workflows)
