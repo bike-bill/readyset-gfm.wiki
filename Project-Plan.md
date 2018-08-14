@@ -1,5 +1,3 @@
-# Project Plan
-
 ##### Project:
 [::PROJECTNAME](Home.md)
 
