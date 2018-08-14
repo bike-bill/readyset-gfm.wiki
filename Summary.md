@@ -128,7 +128,7 @@ worksheets.*
 ### Quality Assurance
 
 *TODO: Briefly describe your quality goals and how you will achieve them.
-This is condensed from the [QA plan](qa-plan.html), [test
+This is condensed from the [QA plan](QA-Plan), [test
 suite](test-suite), and [test cases](test-cases.html) documents.*
 
 #### What are your ranked quality goals?

@@ -10,7 +10,7 @@
 ##### Related Documents:
 - [Project proposal](Proposal)
 - [Project plan](Project-Plan)
-- [QA plan](qa-plan.html)
+- [QA plan](QA-Plan)
 - [Software development methodology](SDM)
 - [Glossary](Glossary)
 ---

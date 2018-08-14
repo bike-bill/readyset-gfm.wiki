@@ -1,27 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="utf-8"/>
-    <link type="image/png" href="assets/logo.png" rel="icon">
-    <title>ReadySet Markdown</title>
-</head>
-<script src="https://www.w3schools.com/lib/w3data.js"></script>
-<body>
-
-<topbar style="display:none;">
-    <item><a href="index.html">Overview</a></item>
-    <item><a href="plan.html">Project Plan</a></item>
-    <item><a href="index-all.html">Workflows</a></item>
-    <menu name="Themes"><item><a id="settheme"><b>Current</b></a></item></menu>
-    <toc></toc>
-</topbar>
-
-<xmp theme="readable" style="display:none;">
-<!-- Markdown content here -->
-
-# [Proposal](Proposal) > Target Audience and Benefits
----
-
 ##### Project:
 ::[PROJECTNAME](Home)
 
@@ -29,6 +5,7 @@
 ::X.Y.Z
 
 ##### Related Documents:
+- [Proposal](Proposal) > Target Audience and Benefits
 - [Project proposal](Proposal) > [User needs](User-Needs)
 - [Glossary](Glossary)
 ---
@@ -89,7 +66,7 @@ identify the type of customer or user that will benefit. Each benefit
 should be in real-world terms, not involving just this product itself.
 You may want to highlight benefits that are not offered by competing
 products. Benefits to the development organization should be listed in
-[Risks and Rewards](Project-Plan#risk_management).*
+[Risks and Rewards](Project-Plan#risk-management).*
 
 *TIP: If you can rank benefits by value, use numbered lists (the HTML
 &lt;ol&gt; tag), otherwise use bullet lists (the HTML &lt;ul&gt; tag).*
@@ -156,25 +133,3 @@ implementation, assume that you build the system as specified on time.*
   1. ::Worst downside
   2. ::Downside
   3. ::Downside
-
-<!-- End Markdown content -->
-</xmp>
-
-<div w3-include-html="_words-of-wisdom.html"></div>
-<div w3-include-html="_footer.html"></div>
-
-<script>
-    w3IncludeHTML();
-</script>
-
-<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
-<!-- Include it AFTER strapdown -->
-<script src="assets/strapdown/strapdown-topbar.min.js"></script>
-<!-- Include it AFTER EVERYTHING -->
-<script src="assets/logo.js"></script>
-<script src="assets/themeswitcher.js"></script>
-
-</body>
-</html>
-
-

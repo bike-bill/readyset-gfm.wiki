@@ -119,5 +119,5 @@
 ### How to download these templates:
 - [Download template archive](http://readyset.tigris.org/servlets/ProjectDocumentList), or
 - Use CVS to [check out](http://readyset.tigris.org/servlets/ProjectSource) project
-  "readyset" or Download from [ReadySet Markdown](https://github.com/bike-bill/readyset-markdown) 
+  "readyset" or Download from [ReadySet GFM](https://github.com/bike-bill/readyset-gfm) 
   on Github. 

@@ -44,7 +44,7 @@ Risk: ::Safe
 
 Functional area(s): ::Administration
 
-Use case(s): ::[UC-00](use-cases#UC-00) [UC-11](use-cases#UC-11)
+Use case(s): ::[UC-00](Use-Cases#UC-00) [UC-11](Use-Cases#UC-11)
 
 Description:
 
@@ -68,7 +68,7 @@ Risk: ::Safe
 
 Functional area(s): ::Administration
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 :: Visitors can come to the site and register themselves. They must provide the following information:
@@ -103,7 +103,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 ::	1-4 PARAGRAPHS. USE BULLETS OR TABLES TO ORGANIZE INFORMATION. LINK TO WORKSHEETS OR ADDITIONAL INFORMATION.
@@ -129,7 +129,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 
@@ -156,7 +156,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 
@@ -184,7 +184,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 
@@ -212,7 +212,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 
@@ -239,7 +239,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 
@@ -267,7 +267,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 
@@ -295,7 +295,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 
@@ -323,7 +323,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 
@@ -351,7 +351,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 
@@ -378,7 +378,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 
@@ -406,7 +406,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 
@@ -434,7 +434,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 
@@ -462,7 +462,7 @@ Risk: ::Dangerous | 3-Risks | 2-Risks | 1-Risk | Safe
 
 Functional area(s): ::WORD, WORD, WORD
 
-Use case(s): ::[UC-01](use-cases#UC-01)
+Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
 

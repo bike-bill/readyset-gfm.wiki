@@ -1,33 +1,14 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="utf-8"/>
-    <link type="image/png" href="assets/logo.png" rel="icon">
-    <title>ReadySet Markdown</title>
-</head>
-<script src="https://www.w3schools.com/lib/w3data.js"></script>
-<body>
 
-<topbar style="display:none;">
-    <item><a href="index.html">Overview</a></item>
-    <item><a href="plan.html">Project Plan</a></item>
-    <item><a href="index-all.html">Workflows</a></item>
-    <menu name="Themes"><item><a id="settheme"><b>Current</b></a></item></menu>
-    <toc></toc>
-</topbar>
-
-<xmp theme="readable" style="display:none;">
-<!-- Markdown content here -->
-
-# [SRS](SRS) > [Use Case Suite](Use-Case-Suite) > Use Case Format
+##### Related Documents
+- [SRS](SRS) > [Use Case Suite](Use-Case-Suite) > Use Case Format
 ---
 
 **Process impact:** This reference page documents the format of use
 cases and gives tips on writing use cases. You can copy and paste the
-sample use case into your [Use Cases](use-cases) document. This
+sample use case into your [Use Cases](Use-Cases) document. This
 file itself should not be edited to hold specific use cases.
 
-*TODO: Use this template once in your [Use Cases](use-cases)
+*TODO: Use this template once in your [Use Cases](Use-Cases)
 document. Anything you mention here will apply to all use cases in that
 file.*
 
@@ -48,7 +29,7 @@ file.*
 
 
 *TODO: Copy and paste this use case template as many times as needed in
-your [Use Cases](use-cases.html) document. Only use those fields that
+your [Use Cases](Use-Cases) document. Only use those fields that
 are not the same as the default for all use cases.*
 
 ---
@@ -144,30 +125,9 @@ This is like a subroutine call. The user will do all the steps of
 the named use case and then continue on with the next step of this
 use case.
 
-### Further Information {#further-information}
+### Further Information
 
 For more information on advice, see:
 
 - Words of wisdom on [use case suites](http://readyset.tigris.org/words-of-wisdom/use-case-suite.html).
 - Words of wisdom on [use cases](http://readyset.tigris.org/words-of-wisdom/use-cases.html).
-
-<!-- End Markdown content -->
-</xmp>
-
-<div w3-include-html="_words-of-wisdom.html"></div>
-<div w3-include-html="_footer.html"></div>
-
-<script>
-    w3IncludeHTML();
-</script>
-
-<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
-<!-- Include it AFTER strapdown -->
-<script src="assets/strapdown/strapdown-topbar.min.js"></script>
-<!-- Include it AFTER EVERYTHING -->
-<script src="assets/logo.js"></script>
-<script src="assets/themeswitcher.js"></script>
-
-</body>
-</html>
-

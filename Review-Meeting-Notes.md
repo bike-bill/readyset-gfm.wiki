@@ -1,27 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="utf-8"/>
-    <link type="image/png" href="assets/logo.png" rel="icon">
-    <title>ReadySet Markdown</title>
-</head>
-<script src="https://www.w3schools.com/lib/w3data.js"></script>
-<body>
-
-<topbar style="display:none;">
-    <item><a href="index.html">Overview</a></item>
-    <item><a href="plan.html">Project Plan</a></item>
-    <item><a href="index-all.html">Workflows</a></item>
-    <menu name="Themes"><item><a id="settheme"><b>Current</b></a></item></menu>
-    <toc></toc>
-</topbar>
-
-<xmp theme="readable" style="display:none;">
-<!-- Markdown content here -->
-
-# [QA Plan](qa-plan.html) > Review Meeting Notes
----
-
 ##### Project:
 ::[PROJECTNAME](Home)
 
@@ -42,15 +18,15 @@
 - ::PERSONNAME
 
 ##### Related documents:
-
-- [Review Meeting Checklists](review-meeting-checklists.html)
+- [QA Plan](QA-Plan) > Review Meeting Notes
+- [Review Meeting Checklists](Review-Meeting-Checklists)
 
 ---
 
 ### Documents and Code Reviewed at this Meeting
 
--   ::[Feature list section of requirements](requirements.html#functional)
--   ::[Multi-user section of requirements](requirements.html#multiuser)
+-   ::[Feature list section of requirements](#)
+-   ::[Multi-user section of requirements](#)
 -   ::[Hello.java](/source/browse/PROJECTNAME/src/Hello.java)
 -   ::[HelloStream.java](/source/browse/PROJECTNAME/src/HelloStream.java)
 -   ::[HelloPanel.java](/source/browse/PROJECTNAME/src/HelloPanel.java)
@@ -84,25 +60,3 @@ inspected, it still needs review.
 
 ::All defects and tasks identified in this review are being tracked in the
 issue tracker.
-
-
-<!-- End Markdown content -->
-</xmp>
-
-<div w3-include-html="_words-of-wisdom.html"></div>
-<div w3-include-html="_footer.html"></div>
-
-<script>
-    w3IncludeHTML();
-</script>
-
-<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
-<!-- Include it AFTER strapdown -->
-<script src="assets/strapdown/strapdown-topbar.min.js"></script>
-<!-- Include it AFTER EVERYTHING -->
-<script src="assets/logo.js"></script>
-<script src="assets/themeswitcher.js"></script>
-
-</body>
-</html>
-

@@ -1,27 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="utf-8"/>
-    <link type="image/png" href="assets/logo.png" rel="icon">
-    <title>ReadySet Markdown</title>
-</head>
-<script src="https://www.w3schools.com/lib/w3data.js"></script>
-<body>
-
-<topbar style="display:none;">
-    <item><a href="index.html">Overview</a></item>
-    <item><a href="plan.html">Project Plan</a></item>
-    <item><a href="index-all.html">Workflows</a></item>
-    <menu name="Themes"><item><a id="settheme"><b>Current</b></a></item></menu>
-    <toc></toc>
-</topbar>
-
-<xmp theme="readable" style="display:none;">
-<!-- Markdown content here -->
-
-# Software Requirements Specification 
----
-
 ##### Project:
 ::PROJECTNAME
 
@@ -41,10 +17,10 @@
 
 **Process impact:** The SRS precisely defines the software product that
 will be built. Decisions made in writing the SRS are based on
-information in the [project proposal](proposal) and [user
+information in the [project proposal](Proposal) and [user
 needs](User-Needs) documents. The SRS sets requirements that must
-be satisfied by the [system design](design). The SRS is verified
-and validated by activities outlined in the [QA plan](qa-plan.html).
+be satisfied by the [system design](Design). The SRS is verified
+and validated by activities outlined in the [QA plan](QA-Plan).
 
 ### Introduction
 
@@ -273,25 +249,3 @@ Details:
 - ::The system will read and write valid .XYZ files used by 
   OTHER APPLICATION
 - ::DETAIL
-
-<!-- End Markdown content -->
-</xmp>
-
-<div w3-include-html="_words-of-wisdom.html"></div>
-<div w3-include-html="_footer.html"></div>
-
-<script>
-    w3IncludeHTML();
-</script>
-
-<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
-<!-- Include it AFTER strapdown -->
-<script src="assets/strapdown/strapdown-topbar.min.js"></script>
-<!-- Include it AFTER EVERYTHING -->
-<script src="assets/logo.js"></script>
-<script src="assets/themeswitcher.js"></script>
-
-</body>
-</html>
-
-
