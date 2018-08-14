@@ -1,3 +1,3 @@
-* [Overview](Home.md)
-* [Project Plan](plan.md)
-* [Workflows](index-all.md)
+* [Overview](Home)
+* [Project Plan](plan)
+* [Workflows](index-all)
