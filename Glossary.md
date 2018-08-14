@@ -91,13 +91,6 @@ credits needed?
 
 #### T
 
-t
-t
-t
-t
-t
-t
-t
 ##### ::Term3
 ::Definition3
 
@@ -105,22 +98,3 @@ t
 
 ##### ::Undergraduate
 ::A type of [student](#student). *TODO: add more detail.*
-
-</xmp>
-
-<div w3-include-html="_words-of-wisdom.html"></div>
-<div w3-include-html="_footer.html"></div>
-
-<script>
-	w3IncludeHTML();
-</script>
-
-<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
-<!-- Include it AFTER strapdown -->
-<script src="assets/strapdown/strapdown-topbar.min.js"></script>
-<!-- Include it AFTER EVERYTHING -->
-<script src="assets/logo.js"></script>
-<script src="assets/themeswitcher.js"></script>
-
-</body>
-</html>
