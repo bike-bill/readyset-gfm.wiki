@@ -1,14 +1,14 @@
 ### By Activity
 1. Project Planning
    1. [Home](Home)
-   2. [Proposal](proposal.html)
+   2. [Proposal](Proposal)
       - [Target and benefits](Target-and-Benefits)
    3. [Project plan](Project-Plan)
       - [Resource needs](Resource-Needs)
    4. [Legal issues](legal.html)
    5. [QA Plan](qa-plan.html)
 2. Requirements and Specification
-   1. [User needs](user-needs.html)
+   1. [User needs](User-Needs)
       - [Interview notes](interview-notes.html)
    2. [Software Requirements Specification](SRS)
       - [Use case suite](Use-Case-Suite)
@@ -42,14 +42,14 @@
 ### By Suggested Sequence
 1. Step 1
    1. [Home](Home)
-   2. [Proposal](proposal.html)
+   2. [Proposal](Proposal)
       - [](Target-and-Benefits)[Target and benefits](Target-and-Benefits)
    3. [Project plan](Project-Plan)
       - [Resource needs](Resource-Needs)
    4. [Legal issues](legal.html)
    5. [Glossary](Glossary)
 2. Step 2
-   1. [User needs](user-needs.html)
+   1. [User needs](User-Needs)
       - [Interview notes](interview-notes.html)
    2. [Software Requirements Specification](SRS)
       - [Use case suite](Use-Case-Suite)
@@ -83,7 +83,7 @@
 ### All Templates
 1.  [All-in-one](all-in-one.html)
 2.  [Home](Home)
-3.  [Proposal](proposal.html)
+3.  [Proposal](Proposal)
     - [Target and benefits](Target-and-Benefits)
 4.  [Project plan](Project-Plan)
     - [](Resource-Needs)[Resource needs](Resource-Needs)
@@ -93,7 +93,7 @@
     - [Test cases](test-cases.html)
     - [Review meeting notes](review-meeting-notes.html)
 6.  [Legal issues](legal.html)
-7.  [User needs](user-needs.html)
+7.  [User needs](User-Needs)
     - [Interview notes](interview-notes.html)
 8.  [Software Requirements Specification](SRS)
     - [Use case suite](Use-Case-Suite)

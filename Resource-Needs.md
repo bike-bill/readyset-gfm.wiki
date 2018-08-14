@@ -13,7 +13,7 @@
 ::STARTDATE - ENDDATE
 
 ##### Related Documents:
-- [Project proposal](proposal.html)
+- [Project proposal](Proposal)
 - [Project plan](Project-Plan)
 - [QA plan](qa-plan.html)
 - [Software development methodology](SDM)

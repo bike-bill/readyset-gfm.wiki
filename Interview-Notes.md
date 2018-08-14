@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [User Needs](user-needs.html) > Interview&nbsp;Notes
+# [User Needs](User-Needs) > Interview&nbsp;Notes
 ---
 
 ##### Project:
@@ -38,7 +38,7 @@
 ::LOCATION
 
 ##### Related Documents:
-- [Project proposal](proposal.html) > [Target audience and benefits](Target-and-Benefits)
+- [Project proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
 - [Interview checklist](interview-checklist.html)
 - [Glossary](Glossary)
 ---
@@ -50,7 +50,7 @@ of user-needs.md.*
 **Process impact:** Planning questions for interviews with stakeholders
 is key to effective requirements gathering. Good requirements are needed
 to build the right system. These notes should be kept as part of the
-documentation on [user needs](user-needs.html) are referred to when the
+documentation on [user needs](User-Needs) are referred to when the
 [software requirements specification](SRS) is written or updated.
 
 ### Interview Questions and Answers

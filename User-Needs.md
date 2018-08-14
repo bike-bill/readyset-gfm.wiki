@@ -29,7 +29,7 @@
 - User needs > [Interview notes](interview-notes.html)
 
 ##### Related Documents:
-- [Project proposal](proposal.html) > [Target audience and benefits](Target-and-Benefits)
+- [Project proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
 - [Software requirements specification](SRS)
 - [Glossary](Glossary)
 ---

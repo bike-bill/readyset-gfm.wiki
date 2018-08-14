@@ -38,7 +38,7 @@
 ::Commercial license
 
 ##### Related Documents:
-- [Project proposal](proposal.html) > [Target audience and benefits](Target-and-Benefits)
+- [Project proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
 - [Plan](plan) > [Resource needs](Resource-Needs)
 - [Glossary](Glossary)
 ---

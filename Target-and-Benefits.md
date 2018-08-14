@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [Proposal](proposal.html) > Target Audience and Benefits
+# [Proposal](Proposal) > Target Audience and Benefits
 ---
 
 ##### Project:
@@ -29,7 +29,7 @@
 ::X.Y.Z
 
 ##### Related Documents:
-- [Project proposal](proposal.html) > [User needs](user-needs.html)
+- [Project proposal](Proposal) > [User needs](User-Needs)
 - [Glossary](Glossary)
 ---
 

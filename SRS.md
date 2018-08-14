@@ -33,7 +33,7 @@
 - SRS > [Feature set](Feature-Set)
 
 ##### Related Documents:
-- [Project proposal](proposal.html) > [User needs](user-needs.html)
+- [Project proposal](Proposal) > [User needs](User-Needs)
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
 - [Glossary](Glossary)
@@ -55,7 +55,7 @@ copy text from the project proposal, paste it here, and shorten it.*
 
 ::PARAGRAPH
 
-For more information, see the project [proposal](proposal.html).
+For more information, see the project [proposal](Proposal).
 
 ### Use Cases
 
@@ -63,7 +63,7 @@ For more information, see the project [proposal](proposal.html).
 
 Details:
 
-- Actors are described in the [user needs](user-needs.html) document.
+- Actors are described in the [user needs](User-Needs) document.
 - The [use case suite](Use-Case-Suite) lists all use cases in an
   organized way.
 
