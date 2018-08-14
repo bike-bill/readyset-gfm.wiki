@@ -1,4 +1,3 @@
-
 Do not modify or delete this file. This file describes the license under
 which you may use the ReadySET templates.
 
@@ -34,7 +33,6 @@ POSSIBILITY OF SUCH DAMAGE.
 
 ### License FAQ
 
----
 
 #### Can I use these templates at my company?
 
