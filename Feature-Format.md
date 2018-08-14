@@ -94,3 +94,10 @@ Notes and Questions:
   - A "risk factor" is a task or fact that is currently in doubt,
     but that must turn out well in order for the feature to be
     successfully implemented. See tips on managing risk below.
+
+### Further Information
+
+For more information on advice, see:
+
+Words of wisdom on [feature sets](http://readyset.tigris.org/words-of-wisdom/feature-set.html).
+Words of wisdom on [feature specifications](http://readyset.tigris.org/words-of-wisdom/features.html).

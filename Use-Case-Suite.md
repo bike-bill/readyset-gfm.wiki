@@ -29,7 +29,7 @@
 ::X.Y.Z
 
 ##### Related Documents:
-- [Project proposal](proposal) > [User needs](user-needs)
+- [Project proposal](proposal) > [User needs](User-Needs)
 - [SRS](SRS) > [Feature set](feature-set)
 - [Use case format](use-case-format)
 - ::LINK TO USE CASE DIAGRAM
@@ -50,7 +50,7 @@ visible blanks on this page if you are missing use cases. E.g., see
 show below.*
 
 *TIP: Refer back to the user stories in your [user
-needs](user-needs) document. Use them for ideas and make sure that
+needs](User-Needs) document. Use them for ideas and make sure that
 you cover all of them. Remember that use cases are more precise than
 user stories, and there may be several use cases for a given user story.*
 

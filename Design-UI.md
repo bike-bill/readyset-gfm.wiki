@@ -54,11 +54,11 @@ text as needed.*
 
 #### What types of users will use this system?
 
-::See the [user needs document](user-needs).
+::See the [user needs document](User-Needs).
 
 #### What types of tasks will those users perform?
 
-::See the [use case suite](use-case-suite).
+::See the [use case suite](Use-Case-Suite).
 
 ### Content Model / Interaction Contexts
 

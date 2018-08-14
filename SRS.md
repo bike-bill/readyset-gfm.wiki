@@ -42,7 +42,7 @@
 **Process impact:** The SRS precisely defines the software product that
 will be built. Decisions made in writing the SRS are based on
 information in the [project proposal](proposal) and [user
-needs](user-needs) documents. The SRS sets requirements that must
+needs](User-Needs) documents. The SRS sets requirements that must
 be satisfied by the [system design](design). The SRS is verified
 and validated by activities outlined in the [QA plan](qa-plan.html).
 

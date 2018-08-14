@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [SRS](SRS) > [Use Case Suite](use-case-suite) > Use Cases
+# [SRS](SRS) > [Use Case Suite](Use-Case-Suite) > Use Cases
 ---
 
 ##### Project:
@@ -58,7 +58,7 @@ note it's specific value to replace or add to the default.*
 ::User is logged in
 
 *TODO: For each use case listed in the [use case
-suite](use-case-suite), create an HTML anchor and heading with it's
+suite](Use-Case-Suite), create an HTML anchor and heading with it's
 unique ID, then fill in the rows of the table to specify the use case in
 detail.*
 
