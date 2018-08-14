@@ -68,7 +68,6 @@ specific technology platforms.*
 - ::Encryption: None needed ||
 - ::Encryption: SSL
 
-
 ### Runtime Environment
 
 *TODO: List and describe runtime objects that make up a running system.
@@ -203,25 +202,5 @@ Have these implementation notes been communicated to the operations and developm
 - ::Yes, it has been posted to the project website.
 - ::No, some developers or operations engineers are not aware of
   this document. This is a risk that is noted in the 
-  [Risk Management](Project-Plan#risks.html) section of the [Project Plan](Project-Plan).
-
-
-<!-- End Markdown content -->
-</xmp>
-
-<div w3-include-html="_words-of-wisdom.html"></div>
-<div w3-include-html="_footer.html"></div>
-
-<script>
-    w3IncludeHTML();
-</script>
-
-<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
-<!-- Include it AFTER strapdown -->
-<script src="assets/strapdown/strapdown-topbar.min.js"></script>
-<!-- Include it AFTER EVERYTHING -->
-<script src="assets/logo.js"></script>
-<script src="assets/themeswitcher.js"></script>
-
-</body>
-</html>
+  [Risk Management](Project-Plan#risk-management) section of the 
+  [Project Plan](Project-Plan).
