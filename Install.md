@@ -87,7 +87,7 @@ packages:
 4. ::STEP
 
 #### What if I encounter problems?
-::Please see the troubleshooting section in the [FAQ](faq.html).
+::Please see the troubleshooting section in the [FAQ](FAQ).
 
 ### Getting Started
 

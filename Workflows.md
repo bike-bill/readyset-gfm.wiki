@@ -31,7 +31,7 @@
    3. [Release notes](Release-Notes)
    4. [Demo script](demo-script.html)
 6. Operations and Support
-   1. [FAQ / Troubleshooting](faq.html)
+   1. [FAQ / Troubleshooting](FAQ)
    2. [Implementation notes](implementation-notes.html)
 7. Continuous or Final
    1. [Glossary](Glossary)
@@ -75,7 +75,7 @@
    2. [Release notes](Release-Notes)
    3. [User guide](userguide.html)
    4. [Demo script](demo-script.html)
-   5. [FAQ / Troubleshooting](faq.html)
+   5. [FAQ / Troubleshooting](FAQ)
    6. [Implementation notes](implementation-notes.html)
 8. Every week
    1. [Status report](status-report.html)
@@ -110,7 +110,7 @@
 13. [Installation / Quick start guide](install.html)
 14. [Release notes](Release-Notes)
 15. [Demo script](demo-script.html)
-16. [FAQ / Troubleshooting](faq.html)
+16. [FAQ / Troubleshooting](FAQ)
 17. [Implementation notes](implementation-notes.html)
 18. [Status report](status-report.html)
 19. [Software development methodology](SDM)

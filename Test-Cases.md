@@ -23,7 +23,7 @@
 ---
 
 ##### Project:
-::[PROJECTNAME](index)
+::[PROJECTNAME](Home)
 
 ##### Internal Release Number:
 ::X.Y.Z
