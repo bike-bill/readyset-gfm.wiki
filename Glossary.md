@@ -32,7 +32,7 @@ Jump to: [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
 [G](#g) | [H](#g) | [I](#i) | [J](#j) | [K](#k) | [L](#l) | [M](#m) |
 [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) |
 [U](#u) | [V](#v) | [W](#w) | [X](#x) | [Y](#y) | [Z](#z) | 
-[Standard terms](glossary-std.html#standard_terms)
+[Standard terms](Glossary-Std#standard_terms)
 
 ### Project-specific Terms
 
@@ -47,7 +47,7 @@ Jump to: [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
 - *If a term was used in the past, but is no longer going to be used,
   you should keep it in the list, mark it as "deprecated", and link to
   the term or terms that replace it. E.g., deprecated standard term
-  [bug](glossary-std.html#bug).*
+  [bug](Glossary-Std#bug).*
 - *Define only project-specific terms, or ones that a new team member
   would not know. Don't define standard textbook terms that can be
   easily found elsewhere.*
@@ -57,13 +57,13 @@ Jump to: [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
   [GPA](#gpa).*
 
 #### A
-&nbsp;
+
 
 #### B
-&nbsp;
+
 
 #### C
-&nbsp;
+
 ##### ::Class standing
 
 - ::Computed attribute of [student](#student) based on number of
@@ -79,10 +79,10 @@ Jump to: [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
 | ::Senior    | ::More than 270 units completed |
 
 #### D
-&nbsp;
+
 
 #### G
-&nbsp;
+
 ##### ::GEF
 ::*n.* The [Graph Editing Framework](http://gef.tigris.org/). An open
 source library for editing diagrams (boxes and arrows).
@@ -95,13 +95,13 @@ determine student ranking, and to trigger Dean's List and
 academic probation.
 
 #### I
-&nbsp;
+
 ##### ::ICS
 ::*n.* Acronym for the [School of Information and Computer
 Science](http://www.ics.uci.edu/) at [UC Irvine](http://www.uci.edu/).
 
 #### S
-&nbsp;
+
 ##### ::Student
 ::*n.* A person who attends a school to earn a degree. Persistent
 attributes include: student\_id\_number (primary key), GPA, major,
@@ -114,7 +114,7 @@ Years\_at\_school does not determine senior standing. TODO: how many
 credits needed?
 
 #### T
-&nbsp;
+
 ##### ::Term1
 ::Definition1
 
@@ -126,7 +126,7 @@ credits needed?
 ::Definition3
 
 #### U
-&nbsp;
+
 ##### ::Undergraduate
 ::A type of [student](#student). *TODO: add more detail.*
 

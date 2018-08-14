@@ -29,15 +29,15 @@
 - User needs &gt; [Interview notes](interview-notes.html)
 
 ##### Related Documents:
-- [Project proposal](proposal.html) &gt; [Target audience and benefits](target-and-benefits.html)
-- [Software requirements specification](srs.html)
-- [Glossary](glossary.html)
+- [Project proposal](proposal.html) &gt; [Target audience and benefits](Target-and-Benefits)
+- [Software requirements specification](SRS)
+- [Glossary](Glossary)
 ---
 
 **Process impact:** The statement of user needs documents and explains
 the actual desires of stakeholders in roughly their own words. What they
 *desire* is never exactly what the product *provides*. Documenting user
-needs here, independently from the [SRS](srs.html), helps to keep the
+needs here, independently from the [SRS](SRS), helps to keep the
 SRS precise and makes the tasks of verification and validation more
 effective. This document is *not* an informal draft of the SRS, it is
 different document with a complementary purpose.

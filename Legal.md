@@ -38,9 +38,9 @@
 ::Commercial license
 
 ##### Related Documents:
-- [Project proposal](proposal.html) &gt; [Target audience and benefits](target-and-benefits.html)
-- [Plan](plan) &gt; [Resource needs](resource-needs.html)
-- [Glossary](glossary.html)
+- [Project proposal](proposal.html) &gt; [Target audience and benefits](Target-and-Benefits)
+- [Plan](plan) &gt; [Resource needs](Resource-Needs)
+- [Glossary](Glossary)
 ---
 
 **Process impact:** This document outlines legal issues that may affect

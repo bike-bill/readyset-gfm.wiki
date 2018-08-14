@@ -71,9 +71,9 @@ examples are given, you should select/edit only one.*
 - ::Project canceled. This is the final status report.
 
 ##### Related Documents:
-- [Project plan](plan.html) &gt; [Resource needs](resource-needs.html)
+- [Project plan](Project-Plan) &gt; [Resource needs](Resource-Needs)
 - [QA plan](qa-plan.html)
-- [Glossary](glossary.html)
+- [Glossary](Glossary)
 ---
 
 **Process impact:** This helps keep stakeholders informed of project
@@ -136,7 +136,7 @@ possible.*
 
 ### Tracking to Plan
 
-*TODO: Copy the Work Breakdown Structure from the [project plan](plan.html) and paste it here.
+*TODO: Copy the Work Breakdown Structure from the [project plan](Project-Plan) and paste it here.
 Add a new column for actual effort spent so far by all team members.*
 
 | Step       | Description                                                          | Planned Hours | Spent To-Date |

@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [Design](design.html)&nbsp;&gt;&nbsp;Scalability
+# [Design](Design)&nbsp;&gt;&nbsp;Scalability
 ---
 
 ##### Project:
@@ -50,7 +50,7 @@ scalability goals for this design.*
 | ::game\_pieces      | ::Number of game pieces on the playing area at a given time.                            |
 
 ### Scalability Mechanisms
-&nbsp;
+
 
 ### Performance Goals and Estimates
 

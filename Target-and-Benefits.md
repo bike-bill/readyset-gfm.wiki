@@ -30,7 +30,7 @@
 
 ##### Related Documents:
 - [Project proposal](proposal.html) > [User needs](user-needs.html)
-- [Glossary](glossary.html)
+- [Glossary](Glossary)
 ---
 
 **Process impact:** This document helps identify potential customers and

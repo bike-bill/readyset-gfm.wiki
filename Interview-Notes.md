@@ -38,9 +38,9 @@
 ::LOCATION
 
 ##### Related Documents:
-- [Project proposal](proposal.html) &gt; [Target audience and benefits](target-and-benefits.html)
+- [Project proposal](proposal.html) &gt; [Target audience and benefits](Target-and-Benefits)
 - [Interview checklist](interview-checklist.html)
-- [Glossary](glossary.html)
+- [Glossary](Glossary)
 ---
 
 *TODO: Copy this file once for each interview. Fill in the details. Link
@@ -51,7 +51,7 @@ of user-needs.md.*
 is key to effective requirements gathering. Good requirements are needed
 to build the right system. These notes should be kept as part of the
 documentation on [user needs](user-needs.html) are referred to when the
-[software requirements specification](srs.html) is written or updated.
+[software requirements specification](SRS) is written or updated.
 
 ### Interview Questions and Answers
 

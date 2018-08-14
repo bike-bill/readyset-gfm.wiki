@@ -1,6 +1,6 @@
 
 
-# [Plan](plan.html)&nbsp;&gt;&nbsp;Resource Needs
+# [Plan](Project-Plan)&nbsp;&gt;&nbsp;Resource Needs
 ---
 
 ##### Project:
@@ -14,10 +14,10 @@
 
 ##### Related Documents:
 - [Project proposal](proposal.html)
-- [Project plan](plan.html)
+- [Project plan](Project-Plan)
 - [QA plan](qa-plan.html)
 - [Software development methodology](sdm.html)
-- [Glossary](glossary.html)
+- [Glossary](Glossary)
 ---
 
 **Process impact:** Based on the project plan and the worksheet below,

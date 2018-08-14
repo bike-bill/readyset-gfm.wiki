@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [Design](design.html)&nbsp;&gt;&nbsp;Security
+# [Design](Design)&nbsp;&gt;&nbsp;Security
 ---
 
 ##### Project:
@@ -44,13 +44,13 @@ features. Some example text is provided. Add or delete text as needed.*
 
 #### What are the ranked goals for security in this system?
 
-1. ::[Data security](glossary-std.html#data_security)
-2. ::[Intrusion prevention](glossary-std.html#intrusion_prevention)
-3. ::[Abuse prevention](glossary-std.html#abuse_prevention)
-4. ::[Auditability](glossary-std.html#auditability)
+1. ::[Data security](Glossary-Std#data_security)
+2. ::[Intrusion prevention](Glossary-Std#intrusion_prevention)
+3. ::[Abuse prevention](Glossary-Std#abuse_prevention)
+4. ::[Auditability](Glossary-Std#auditability)
 
 ### Security Mechanisms
-&nbsp;
+
 
 #### What physical security mechanisms will be used?
 
@@ -153,7 +153,7 @@ features. Some example text is provided. Add or delete text as needed.*
   be supported.
 
 ### Security Checklist
-&nbsp;
+
 
 #### Protection of data: To what extent has this been achieved?
 

@@ -42,7 +42,7 @@ degree to which the system has been tested helps to assess progress,
 assess risk, and focus ongoing testing efforts.
 
 *TODO:
-- Review the [target audience](target-and-benefits.html),
+- Review the [target audience](Target-and-Benefits),
   [environmental requirements](srs.html#environmental), and [possible
   deployments](design-architecture.html#deployment) to understand the
   set of possible system configurations that could be tested.

@@ -29,7 +29,7 @@
 ::X.Y.Z
 
 ##### Related Documents:
--	[Project proposal](proposal.html) > [User needs](user-needs.html), [SRS](srs.html) > [Feature set](feature-set.html)
+-	[Project proposal](proposal.html) > [User needs](user-needs.html), [SRS](SRS) > [Feature set](feature-set.html)
 -	[Use case format](use-case-format)
 -	::LINK TO USE CASE DIAGRAM
 -	::LINKS TO RELEVANT STANDARDS

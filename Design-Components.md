@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [Design](design.html)&nbsp;&gt;&nbsp;[Architecture](design-architecture.html)&nbsp;&gt;&nbsp;Components
+# [Design](Design)&gt;&nbsp;[Architecture](design-architecture.html)&nbsp;&gt;&nbsp;Components
 ---
 
 ##### Project:

@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [SRS](srs.html)&nbsp;&gt;&nbsp;[Use Case Suite](use-case-suite.html)&nbsp;&gt;&nbsp;Use Case Format
+# [SRS](SRS)&nbsp;&gt;&nbsp;[Use Case Suite](use-case-suite.html)&nbsp;&gt;&nbsp;Use Case Format
 ---
 
 **Process impact:** This reference page documents the format of use
@@ -33,7 +33,7 @@ file.*
 
 ---
 ### Aspects common to all use cases
-&nbsp;
+
 #### Direct Actors:
 - ::User: end-user in any role
 - ::System: The system being built

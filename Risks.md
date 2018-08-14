@@ -29,7 +29,7 @@
 ::X.Y.Z
 
 ##### Related Documents:
-- [Project plan](plan.html)
+- [Project plan](Project-Plan)
 - [Software development methodology](sdm.html)
 
 ##### References:
@@ -60,7 +60,7 @@ or medium likelihood and marginal impact.
 by customers and developers from time to time.*
 
 ### General contingency plans
-&nbsp;
+
 
 #### Catastrophic risks
 
@@ -117,7 +117,7 @@ impact of a risk has increased to make it a "major" risk.*
 | ::RISKNAME        | ONE-TO-THREE-SENTENCES                                                                                                                                                                       | Low or Medium or High | Negligible or Marginal or Critical or Catastrophic | ONE-TO-THREE-SENTENCES                                                                                                                                                                                                                                                                                 | Red or Amber or Green | PERSONNAME      | 
 
 #### Possible risk status values
-&nbsp;
+
 ##### Red
 Active & impacting project
 

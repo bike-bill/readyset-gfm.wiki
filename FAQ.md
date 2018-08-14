@@ -31,16 +31,16 @@ types of stakeholders such as potential customers, open source
 contributors, members of a developers' network, or administrators.*
 
 ### General Information
-&nbsp;
+
 #### What is ::PRODUCTNAME?
 ::It is a XXXXX. Read our [PRODUCTNAME overview](http://www.COMPANY.com/products/PRODUCTNAME/).
 
 #### Who should use ::PRODUCTNAME?
 ::Anyone who wants XXXXXXX. Read more about our [target audience and
-benefits](target-and-benefits.html).
+benefits](Target-and-Benefits).
 
 ### Download and Install
-&nbsp;
+
 #### How can I obtain ::PRODUCTNAME?
 ::You may [download PRODUCTNAME](LINK-TO-DOWNLOAD).
 
@@ -62,10 +62,10 @@ OSX, Linux.
 ::[Installation instructions](install.html) are available on-line.
 
 ### Getting Started
-&nbsp;
+
 #### What is ::TECHNICAL-TERM?
 ::It means XXXXX. For additional technical terms, see the
-[glossary](glossary.html).
+[glossary](Glossary).
 
 #### What is ::GUI-ELEMENT?
 ::It is a XXXXX. It is used for YYYYY.
@@ -78,7 +78,7 @@ OSX, Linux.
 3. ::Step three
 
 ### SECTION NAME
-&nbsp;
+
 
 #### ::QUESTION?
 ::ANSWER.
@@ -93,7 +93,7 @@ OSX, Linux.
 ::ANSWER.
 
 ### Troubleshooting
-&nbsp;
+
 #### ::I see an error message "ERROR-MESSAGE". What's wrong?
 ::ANSWER.
 
@@ -101,7 +101,7 @@ OSX, Linux.
 ::ANSWER.
 
 ### Other Questions
-&nbsp;
+
 
 #### ::My question is not on this page. How do I find the answer?
 :: First read the [user guide](user-guide) and other

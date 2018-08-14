@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [Design](design.html)&nbsp;&gt;&nbsp;Source Code Organization and Build System
+# [Design](Design)&nbsp;&gt;&nbsp;Source Code Organization and Build System
 ---
 
 ##### Project:

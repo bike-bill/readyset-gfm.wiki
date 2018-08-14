@@ -29,10 +29,10 @@
 ::X.Y.Z
 
 ##### Related Documents:
-- [Software Requirements Specification](srs.html)
+- [Software Requirements Specification](SRS)
 - [Release notes](release-notes.html)
 - [FAQ](faq.html)
-- [Glossary](glossary.html)
+- [Glossary](Glossary)
 ---
 
 **Process impact:** This document is a brief and fairly technical
@@ -218,7 +218,7 @@ Do these implementation notes provide enough information for operations engineer
   [operations manual](LINK-TO-OPERTIONS-MANUAL).
 - ::No, a member of the development team is available on-call whenever
   the operations team may need help. This is listed in the 
-  [Resource Needs](resource-needs.html) document and in the 
+  [Resource Needs](Resource-Needs) document and in the 
   [on-call schedule](LINK-TO-ON-CALL-SCHEDULE).
 
 Have these implementation notes been communicated to the operations and development teams and other stakeholders?
@@ -227,7 +227,7 @@ Have these implementation notes been communicated to the operations and developm
 - ::Yes, it has been posted to the project website.
 - ::No, some developers or operations engineers are not aware of
   this document. This is a risk that is noted in the 
-  [Risk Management](plan#risks.html) section of the [Project Plan](plan.html).
+  [Risk Management](plan#risks.html) section of the [Project Plan](Project-Plan).
 
 
 <!-- End Markdown content -->

@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [SRS](srs.html)&nbsp;&gt;&nbsp;Feature Set
+# [SRS](SRS)&nbsp;&gt;&nbsp;Feature Set
 ---
 
 ##### Project:
@@ -30,7 +30,7 @@
 
 ##### Related Documents:
 - [Project proposal](proposal.html) > [User needs](user-needs.html)
-- [SRS](srs.html) > [Use case suite](use-case-suite.html)
+- [SRS](SRS) > [Use case suite](use-case-suite.html)
 - [Feature format](feature-format.html)
 - ::LINK TO USE CASE DIAGRAM
 - ::LINKS TO RELEVANT STANDARDSuser-needs

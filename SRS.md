@@ -36,7 +36,7 @@
 - [Project proposal](proposal.html) > [User needs](user-needs.html)
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
-- [Glossary](glossary.html)
+- [Glossary](Glossary)
 ---
 
 **Process impact:** The SRS precisely defines the software product that
@@ -246,7 +246,7 @@ Details:
 - ::DETAIL
 - ::DETAIL
 
-#### What application program interfaces ([APIs](glossary-std.html#api_application_programming_interface)) must be provided?
+#### What application program interfaces ([APIs](Glossary-Std#api_application_programming_interface)) must be provided?
 
 ::PARAGRAPH
 
