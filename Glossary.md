@@ -34,9 +34,7 @@ Jump to: [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
 
 #### A
 
-
 #### B
-
 
 #### C
 
@@ -55,7 +53,6 @@ Jump to: [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
 | ::Senior    | ::More than 270 units completed |
 
 #### D
-
 
 #### G
 
