@@ -26,10 +26,10 @@
 ::[PROJECTNAME](Home)
 
 ##### Attached worksheets:
-- User needs &gt; [Interview notes](interview-notes.html)
+- User needs > [Interview notes](interview-notes.html)
 
 ##### Related Documents:
-- [Project proposal](proposal.html) &gt; [Target audience and benefits](Target-and-Benefits)
+- [Project proposal](proposal.html) > [Target audience and benefits](Target-and-Benefits)
 - [Software requirements specification](SRS)
 - [Glossary](Glossary)
 ---
@@ -145,7 +145,7 @@ computer science.
 3. ::Understand the date and time of tournament play
 4. ::Easily report cheaters
 
-#### ::Player &gt; Advanced player
+#### ::Player > Advanced player
 
 :: Advanced players seek more challenges to continue the sense
 of discovery. They tend to play over 20 hours a week. They have seen

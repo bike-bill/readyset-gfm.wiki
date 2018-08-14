@@ -5,8 +5,8 @@
 ::X.Y.Z
 
 ##### Related Documents:
-- [Project proposal](Proposal) &gt; [Target audience and benefits](Target-and-Benefits)
-- [SRS](SRS) &gt; [Use case suite](Use-Case-Suite)
+- [Project proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
+- [SRS](SRS) > [Use case suite](Use-Case-Suite)
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
 ---

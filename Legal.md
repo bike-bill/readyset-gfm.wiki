@@ -38,8 +38,8 @@
 ::Commercial license
 
 ##### Related Documents:
-- [Project proposal](proposal.html) &gt; [Target audience and benefits](Target-and-Benefits)
-- [Plan](plan) &gt; [Resource needs](Resource-Needs)
+- [Project proposal](proposal.html) > [Target audience and benefits](Target-and-Benefits)
+- [Plan](plan) > [Resource needs](Resource-Needs)
 - [Glossary](Glossary)
 ---
 

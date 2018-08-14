@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [User Needs](user-needs.html)&nbsp;&gt;&nbsp;Interview&nbsp;Notes
+# [User Needs](user-needs.html) > Interview&nbsp;Notes
 ---
 
 ##### Project:
@@ -38,7 +38,7 @@
 ::LOCATION
 
 ##### Related Documents:
-- [Project proposal](proposal.html) &gt; [Target audience and benefits](Target-and-Benefits)
+- [Project proposal](proposal.html) > [Target audience and benefits](Target-and-Benefits)
 - [Interview checklist](interview-checklist.html)
 - [Glossary](Glossary)
 ---

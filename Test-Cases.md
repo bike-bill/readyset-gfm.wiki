@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [QA Plan](qa-plan)&nbsp;&gt;&nbsp;[Test Suite](test-suite)&nbsp;&gt;&nbsp;Test&nbsp;Cases
+# [QA Plan](qa-plan) > [Test Suite](test-suite) > Test&nbsp;Cases
 ---
 
 ##### Project:

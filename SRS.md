@@ -29,8 +29,8 @@
 ::X.Y.Z 
 
 ##### Attached worksheets:
-- SRS > [Use case suite](use-case-suite.html)
-- SRS > [Feature set](feature-set.html)
+- SRS > [Use case suite](Use-Case-Suite)
+- SRS > [Feature set](Feature-Set)
 
 ##### Related Documents:
 - [Project proposal](proposal.html) > [User needs](user-needs.html)
@@ -64,7 +64,7 @@ For more information, see the project [proposal](proposal.html).
 Details:
 
 - Actors are described in the [user needs](user-needs.html) document.
-- The [use case suite](use-case-suite.html) lists all use cases in an
+- The [use case suite](Use-Case-Suite) lists all use cases in an
   organized way.
 
 ### Functional Requirements
@@ -73,7 +73,7 @@ Details:
 
 Details:
 
-- The [feature set](feature-set.html) lists all features in an
+- The [feature set](Feature-Set) lists all features in an
   organized way.
 
 ### Non-Functional Requirements

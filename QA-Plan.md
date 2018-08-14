@@ -39,15 +39,15 @@ those answers that do not apply.*
 - ::Early access release (Controlled external access)
 
 ##### Attached Worksheets:
-- QA plan &gt; [Review meeting notes](review-meeting-notes.html)
-- QA plan &gt; [System test case suite](test-suite.html)
-- QA plan &gt; [System test runs](test-run-suite.html)
+- QA plan > [Review meeting notes](review-meeting-notes.html)
+- QA plan > [System test case suite](test-suite.html)
+- QA plan > [System test runs](test-run-suite.html)
 
 ##### Related Documents:
 - [Software Requirements Specification](SRS)
 - [Design](Design)
 - [Project plan](Project-Plan)
-- [Software development methodology](sdm.html)
+- [Software development methodology](SDM)
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
 
@@ -118,33 +118,33 @@ activities:
 that make sense for your project on this particular release.*
 
 - ::Essential
-  - [Functionality &gt; Correctness](Glossary-Std#functionality_gt_correctness)
-  - [Functionality &gt; Robustness](Glossary-Std#functionality_gt_robustness)
+  - [Functionality > Correctness](Glossary-Std#functionality_gt_correctness)
+  - [Functionality > Robustness](Glossary-Std#functionality_gt_robustness)
 - ::Expected
-  - [Functionality &gt; Accuracy](Glossary-Std#functionality_gt_accuracy)
-  - [Functionality &gt; Compatibility](Glossary-Std#functionality_gt_compatibility)
-  - [Functionality &gt; Factual correctness](Glossary-Std#functionality_gt_factual_correctness)
-  - [Usability &gt; Understandability and Readability](Glossary-Std#usability_gt_understandability_and_readability)
-  - [Usability &gt; Learnability and Memorability](Glossary-Std#usability_gt_learnability_and_memorability)
-  - [Usability &gt; Task support](Glossary-Std#usability_gt_task_support)
-  - [Usability &gt; Efficiency](Glossary-Std#usability_gt_efficiency)
-  - [Usability &gt; Safety](Glossary-Std#usability_gt_safety)
-  - [Usability &gt; Consistency and Familiarity](Glossary-Std#usability_gt_consistency_and_familiarity)
-  - [Usability &gt; Subjective satisfaction](Glossary-Std#usability_gt_subjective_satisfaction)
+  - [Functionality > Accuracy](Glossary-Std#functionality_gt_accuracy)
+  - [Functionality > Compatibility](Glossary-Std#functionality_gt_compatibility)
+  - [Functionality > Factual correctness](Glossary-Std#functionality_gt_factual_correctness)
+  - [Usability > Understandability and Readability](Glossary-Std#usability_gt_understandability_and_readability)
+  - [Usability > Learnability and Memorability](Glossary-Std#usability_gt_learnability_and_memorability)
+  - [Usability > Task support](Glossary-Std#usability_gt_task_support)
+  - [Usability > Efficiency](Glossary-Std#usability_gt_efficiency)
+  - [Usability > Safety](Glossary-Std#usability_gt_safety)
+  - [Usability > Consistency and Familiarity](Glossary-Std#usability_gt_consistency_and_familiarity)
+  - [Usability > Subjective satisfaction](Glossary-Std#usability_gt_subjective_satisfaction)
   - [Security](Glossary-Std#security)
 - ::Desired
-  - [Reliability &gt; Consistency under load](Glossary-Std#reliability_gt_consistency_under_load)
-  - [Reliability &gt; Consistency under concurrency](Glossary-Std#reliability_gt_consistency_under_concurrency)
-  - [Reliability &gt; Availability under load](Glossary-Std#reliability_gt_availability_under_load)
-  - [Reliability &gt; Longevity](Glossary-Std#reliability_gt_longevity)
+  - [Reliability > Consistency under load](Glossary-Std#reliability_gt_consistency_under_load)
+  - [Reliability > Consistency under concurrency](Glossary-Std#reliability_gt_consistency_under_concurrency)
+  - [Reliability > Availability under load](Glossary-Std#reliability_gt_availability_under_load)
+  - [Reliability > Longevity](Glossary-Std#reliability_gt_longevity)
   - [Efficiency](Glossary-Std#efficiency)
   - [Scalability](Glossary-Std#scalability)
-  - [Scalability &gt; Performance under load](Glossary-Std#scalability_gt_performance_under_load)
-  - [Scalability &gt; Large data volume](Glossary-Std#scalability_gt_large_data_volume)
+  - [Scalability > Performance under load](Glossary-Std#scalability_gt_performance_under_load)
+  - [Scalability > Large data volume](Glossary-Std#scalability_gt_large_data_volume)
   - [Operability](Glossary-Std#operability)
-  - [Maintainability &gt; Understandability](Glossary-Std#maintainability_gt_understandability)
-  - [Maintainability &gt; Evolvability](Glossary-Std#maintainability_gt_evolvability)
-  - [Maintainability &gt; Testability](Glossary-Std#maintainability_gt_testability)
+  - [Maintainability > Understandability](Glossary-Std#maintainability_gt_understandability)
+  - [Maintainability > Evolvability](Glossary-Std#maintainability_gt_evolvability)
+  - [Maintainability > Testability](Glossary-Std#maintainability_gt_testability)
 
 ### QA Strategy
 

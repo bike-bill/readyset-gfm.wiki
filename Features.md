@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [SRS](SRS)&nbsp;&gt;&nbsp;[Feature Set](feature-set.html)&nbsp;&gt;&nbsp;Features
+# [SRS](SRS) > [Feature Set](Feature-Set) > Features
 ---
 
 ##### Project:
@@ -30,7 +30,7 @@
 
 ##### Related Documents:
 - [Project proposal](proposal.html) > [User needs](user-needs.html)
-- [SRS](srs) > [Use case suite](use-case-suite.html)
+- [SRS](SRS) > [Use case suite](Use-Case-Suite)
 - [Feature format](feature-format.html)
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
@@ -38,7 +38,7 @@
 
 **Process impact:** This is a set of detailed feature descriptions.
 
-*TODO: For each feature listed in the [feature set](feature-set.html),
+*TODO: For each feature listed in the [feature set](Feature-Set),
 give a detailed description of the feature here. Describe each feature
 in enough detail that it could be implemented by any member of the
 development team (not only someone who already informally knows what to

@@ -30,7 +30,7 @@
 
 ##### Related Documents:
 - [Project plan](Project-Plan)
-- [Software development methodology](sdm.html)
+- [Software development methodology](SDM)
 
 ##### References:
 - [Risk Management during Requirements](http://www.systemsguild.com/pdfs/s5req.lo%201.pdf) by Tom DeMarco and Tim Lister

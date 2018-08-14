@@ -5,7 +5,7 @@
 ::X.Y.Z
 
 ##### Related Documents:
-- [Design](Design) &gt; Design Architecture
+- [Design](Design) > Design Architecture
 - [Software Requirements Specification](SRS)
 - [Glossary](Glossary)
 - ::LINKS TO RELEVANT STANDARDS

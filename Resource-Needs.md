@@ -1,6 +1,6 @@
 
 
-# [Plan](Project-Plan)&nbsp;&gt;&nbsp;Resource Needs
+# [Plan](Project-Plan) > Resource Needs
 ---
 
 ##### Project:
@@ -16,7 +16,7 @@
 - [Project proposal](proposal.html)
 - [Project plan](Project-Plan)
 - [QA plan](qa-plan.html)
-- [Software development methodology](sdm.html)
+- [Software development methodology](SDM)
 - [Glossary](Glossary)
 ---
 

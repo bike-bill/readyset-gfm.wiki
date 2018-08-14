@@ -30,7 +30,7 @@
 
 ##### Related Documents:
 - [Software Requirements Specification](SRS)
-- [Release notes](release-notes.html)
+- [Release notes](Release-Notes)
 - [FAQ](faq.html)
 - [Glossary](Glossary)
 ---

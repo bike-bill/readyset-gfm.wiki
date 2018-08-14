@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [SRS](SRS)&nbsp;&gt;&nbsp;[Feature Set](feature-set.html)&nbsp;&gt;&nbsp;Feature Specification Format
+# [SRS](SRS) > [Feature Set](Feature-Set) > Feature Specification Format
 ---
 
 **Process impact:** This reference page documents the format of feature

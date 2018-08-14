@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [QA Plan](qa-plan.html)&nbsp;&gt;&nbsp;Test Run Suite
+# [QA Plan](qa-plan.html) > Test Run Suite
 
 ---
 ##### Project:

@@ -5,11 +5,11 @@
 ::STARTDATE - ENDDATE
 
 ##### Attached worksheets:
-- Plan &gt; [Resource Needs](Resource-Needs)
+- Plan > [Resource Needs](Resource-Needs)
 
 ##### Related Documents:
 
-- [Project Proposal](Proposal) &gt; [Target audience and benefits](Target-and-Benefits)
+- [Project Proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
 - [Software development methodology](SDM)
 - [Glossary](Glossary)
 
@@ -59,7 +59,7 @@ For a summary of this project, see the [Project proposal](proposal.html).
 
 ::THREE TO FIVE SENTENCES OR BULLETS HERE. COVER GENERAL APPROACH, IMPORTANT ASSUMPTIONS, KEY PRACTICES, AND PROJECT COORDINATION CONTROLS. 
 
-For more information see the [Software Development Methodology](sdm.html).
+For more information see the [Software Development Methodology](SDM).
 
 #### How will the project team be organized?
 

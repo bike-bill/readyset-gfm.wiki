@@ -71,7 +71,7 @@ examples are given, you should select/edit only one.*
 - ::Project canceled. This is the final status report.
 
 ##### Related Documents:
-- [Project plan](Project-Plan) &gt; [Resource needs](Resource-Needs)
+- [Project plan](Project-Plan) > [Resource needs](Resource-Needs)
 - [QA plan](qa-plan.html)
 - [Glossary](Glossary)
 ---

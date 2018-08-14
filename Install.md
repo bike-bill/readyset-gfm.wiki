@@ -49,7 +49,7 @@ PRODUCT-NAME.
 
 ### Minimal System Requirements
 
-::System requirements are described in the [release notes](release-notes.html).
+::System requirements are described in the [release notes](Release-Notes).
 
 ### Installation
 

@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [QA Plan](qa-plan.html)&nbsp;&gt;&nbsp;[Test Suite](test-suite.html)&nbsp;&gt;&nbsp;Test Case Format
+# [QA Plan](qa-plan.html) > [Test Suite](test-suite.html) > Test Case Format
 ---
 
 **Process impact:** This reference page documents the format of test

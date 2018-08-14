@@ -101,10 +101,10 @@ features. Some example text is provided. Add or delete text as needed.*
 - ::Each action (information display or change) requires that the
   user has a role with proper permissions
 - ::Compromised or abused accounts can be quickly disabled
-  by administrators.
-- ::Administrators can review user permissions
-- ::Administrators can audit all accesses and changes
-- ::All communications with the user are encrypted (e.g., SSL)
+  by administrators.&nbsp;&gt;&nbsp;
+- ::Administrators can review user&nbsp;&gt;&nbsp; permissions
+- ::Administrators can audit all a&nbsp;&gt;&nbsp;ccesses and changes
+- ::All communications with the us&nbsp;&gt;&nbsp;er are encrypted (e.g., SSL)
 - ::Some communications with the user (e.g., the username
   and password) are encrypted (e.g., SSL)
 - ::Sessions are tied to a particular client IP-address so that

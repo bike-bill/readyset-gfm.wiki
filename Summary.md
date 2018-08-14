@@ -63,8 +63,8 @@ and [legal issues](legal.html) documents.*
 *TODO: Briefly describe the most important system requirements. This is 
 condensed from the [user needs](user-needs.html), 
 [interview notes](interview-notes.html), [SRS](SRS), 
-[use case suite](use-case-suite.html), 
-and [feature set](feature-set.html) documents.*
+[use case suite](Use-Case-Suite), 
+and [feature set](Feature-Set) documents.*
 
 #### Who are the project stakeholders?
 - ::PROJECT CHAMPION / EXECUTIVE SPONSOR

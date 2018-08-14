@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [SRS](SRS)&nbsp;&gt;&nbsp;[Use Case Suite](use-case-suite.html)&nbsp;&gt;&nbsp;Use Case Format
+# [SRS](SRS) > [Use Case Suite](Use-Case-Suite) > Use Case Format
 ---
 
 **Process impact:** This reference page documents the format of use

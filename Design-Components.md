@@ -5,7 +5,7 @@
 ::X.Y.Z
 
 ##### Related Documents:
-- [Design](Design)&gt;&nbsp;[Architecture](Design-Architecture)&nbsp;&gt;&nbsp;Design Components
+- [Design](Design)&gt;&nbsp;[Architecture](Design-Architecture) > Design Components
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
 

@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [Proposal](proposal.html)&nbsp;&gt;&nbsp;Target Audience and Benefits
+# [Proposal](proposal.html) > Target Audience and Benefits
 ---
 
 ##### Project:
