@@ -1,6 +1,6 @@
 ### By Activity
 1. Project Planning
-   1. [Overview](index.html)
+   1. [Home](Home)
    2. [Proposal](proposal.html)
       - [Target and benefits](target-and-benefits.html)
    3. [Project plan](plan.html)
@@ -41,7 +41,7 @@
 
 ### By Suggested Sequence
 1. Step 1
-   1. [Overview](index.html)
+   1. [Home](Home)
    2. [Proposal](proposal.html)
       - [](target-and-benefits.html)[Target and benefits](target-and-benefits.html)
    3. [Project plan](plan.html)
@@ -82,7 +82,7 @@
 
 ### All Templates
 1.  [All-in-one](all-in-one.html)
-2.  [Overview](index.html)
+2.  [Home](Home)
 3.  [Proposal](proposal.html)
     - [Target and benefits](target-and-benefits.html)
 4.  [Project plan](plan.html)

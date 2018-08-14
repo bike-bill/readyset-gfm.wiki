@@ -23,7 +23,7 @@
 ---
 
 ##### Project:
-::[PROJECTNAME](index.html)
+::[PROJECTNAME]">Readyset GFM</a>
 
 ##### Attached worksheets:
 - User needs &gt; [Interview notes](interview-notes.html)

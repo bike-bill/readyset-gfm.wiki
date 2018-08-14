@@ -22,7 +22,7 @@
 # Project Proposal
 ---
 ##### Project:
-  ::[PROJECTNAME](index.html)
+  ::[PROJECTNAME]">Readyset GFM</a>
 
 ##### Project Time-frame:
   ::2003/1/16 to 2003/3/19

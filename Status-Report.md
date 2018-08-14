@@ -30,7 +30,7 @@ available.*
 examples are given, you should select/edit only one.*
 
 ##### Project:
-::[PROJECTNAME](index.html)
+::[PROJECTNAME]">Readyset GFM</a>
 
 ##### Status Report Date:
 ::YEAR/MONTH/DAY

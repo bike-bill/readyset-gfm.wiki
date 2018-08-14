@@ -1,7 +1,7 @@
 ### Mission and Scope
 
 *TODO: Answer these questions in your own words. This is condensed 
-from the project [overview](index.html).*
+from the project [Home](Home).*
 
 #### What problem does this project address?
 ::2-4 SENTENCE PROBLEM

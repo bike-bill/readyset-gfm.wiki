@@ -23,7 +23,7 @@
 ---
 
 ##### Project:
-::[PROJECTNAME](index.html) 
+::[PROJECTNAME]">Readyset GFM</a> 
 
 ##### Internal Release Number:
 ::X.Y.Z 
