@@ -187,4 +187,4 @@ competition for resources.
 
 ::Yes, everyone understands. Feedback is welcome.
 
-::No, this is a risk that is noted in the [Risk Management](Project-Plan#risks) section.
+::No, this is a risk that is noted in the [Risk Management](Project-Plan#Risk-Management) section.

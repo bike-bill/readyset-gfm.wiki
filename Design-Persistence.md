@@ -184,5 +184,5 @@ kept indefinitely.
 
 ::Yes, everyone understands. Feedback is welcome.
 
-::No, this is a risk that is noted in the [Risk Management](Project-Plan#risks)
+::No, this is a risk that is noted in the [Risk Management](Project-Plan#Risk-Management)
 section.

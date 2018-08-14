@@ -133,10 +133,10 @@ automatically run by the operating system.*
 engineers when the system is being run in an ASP production environment.*
 
 #### Install
-::See the [installation guide](install)
+::See the [installation guide](Installation-Guide)
 
 #### Upgrade
-::See the [installation guide](install)
+::See the [installation guide](Installation-Guide)
 
 #### Start Server
 1. ::STEP 1

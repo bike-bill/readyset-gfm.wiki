@@ -131,4 +131,4 @@ revised.*
 #### Has the design been communicated to the development team and other stakeholders?
 - ::Yes, everyone understands. Feedback is welcome.
 - ::No, this is a risk that is noted in the 
-  [Risk  Management](Project-Plan#risks) section.
+  [Risk  Management](Project-Plan#Risk-Management) section.

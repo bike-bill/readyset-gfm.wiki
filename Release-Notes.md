@@ -1,27 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="utf-8"/>
-    <link type="image/png" href="assets/logo.png" rel="icon">
-    <title>ReadySet Markdown</title>
-</head>
-<script src="https://www.w3schools.com/lib/w3data.js"></script>
-<body>
-
-<topbar style="display:none;">
-    <item><a href="index.html">Overview</a></item>
-    <item><a href="plan.html">Project Plan</a></item>
-    <item><a href="index-all.html">Workflows</a></item>
-    <menu name="Themes"><item><a id="settheme"><b>Current</b></a></item></menu>
-    <toc></toc>
-</topbar>
-
-<xmp theme="readable" style="display:none;">
-<!-- Markdown content here -->
-
-# ::PRODUCTNAME X.Y.Z: Release Notes 
----
-
 *TODO: For each release, copy this file and fill in the needed
 information.*
 
@@ -107,7 +83,7 @@ information can be helpful.*
 
 #### ::Installation
 
-::See the [installation instructions](install.html) for full details.
+::See the [installation instructions](Installation-Guide) for full details.
   Please note that in this release, ...
 
 ::IMPORTANT: You must completely uninstall any previous "developer
@@ -191,24 +167,3 @@ Otherwise, same as above.*
       detailed instructions.
 - ::DEFECT [10589](#) Static heard while booting
 - ::DEFECT [10944](#) Repeat-mode cannot play more than 999 times
-
-<!-- End Markdown content -->
-</xmp>
-
-<div w3-include-html="_words-of-wisdom.html"></div>
-<div w3-include-html="_footer.html"></div>
-
-<script>
-    w3IncludeHTML();
-</script>
-
-<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
-<!-- Include it AFTER strapdown -->
-<script src="assets/strapdown/strapdown-topbar.min.js"></script>
-<!-- Include it AFTER EVERYTHING -->
-<script src="assets/logo.js"></script>
-<script src="assets/themeswitcher.js"></script>
-
-</body>
-</html>
-

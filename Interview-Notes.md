@@ -1,27 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="utf-8"/>
-    <link type="image/png" href="assets/logo.png" rel="icon">
-    <title>ReadySet Markdown</title>
-</head>
-<script src="https://www.w3schools.com/lib/w3data.js"></script>
-<body>
-
-<topbar style="display:none;">
-    <item><a href="index.html">Overview</a></item>
-    <item><a href="plan.html">Project Plan</a></item>
-    <item><a href="index-all.html">Workflows</a></item>
-    <menu name="Themes"><item><a id="settheme"><b>Current</b></a></item></menu>
-    <toc></toc>
-</topbar>
-
-<xmp theme="readable" style="display:none;">
-<!-- Markdown content here -->
-
-# [User Needs](User-Needs) > Interview&nbsp;Notes
----
-
 ##### Project:
 ::[PROJECTNAME](Home)
 
@@ -39,7 +15,7 @@
 
 ##### Related Documents:
 - [Project proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
-- [Interview checklist](interview-checklist.html)
+- [Interview checklist](Interview-Checklist)
 - [Glossary](Glossary)
 ---
 
@@ -91,8 +67,8 @@ Note these new questions and what you must do to find the answer.*
 - ::Can we do X?
 - ::Do we support Y?
 - ::Action item: research topic Z
-- ::Action item: Send follow-up email as per [post-interview
-    checklist](interview-checklist)
+- ::Action item: Send follow-up email as per 
+[post-interview checklist](Interview-Checklist#post-interview-checklist)
 - ::Action item: prepare for next interview with PERSON(S) on DATE
 
 ### Other Interview Notes
@@ -106,24 +82,3 @@ provided to you by the interviewee.*
 - ::NOTE
 - ::NOTE
 - ::NOTE
-
-<!-- End Markdown content -->
-</xmp>
-
-<div w3-include-html="_words-of-wisdom.html"></div>
-<div w3-include-html="_footer.html"></div>
-
-<script>
-    w3IncludeHTML();
-</script>
-
-<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
-<!-- Include it AFTER strapdown -->
-<script src="assets/strapdown/strapdown-topbar.min.js"></script>
-<!-- Include it AFTER EVERYTHING -->
-<script src="assets/logo.js"></script>
-<script src="assets/themeswitcher.js"></script>
-
-</body>
-</html>
-

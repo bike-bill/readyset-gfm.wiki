@@ -29,7 +29,7 @@
 ::X.Y.Z
 
 ##### Related Documents:
-- [Test suite](test-suite.html)
+- [Test suite](Test-Suite)
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
 ---

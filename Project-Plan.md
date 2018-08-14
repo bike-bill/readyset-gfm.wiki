@@ -97,7 +97,7 @@ For more information see the [Software Development Methodology](SDM).
 
 ::This project plan will be updated as needed throughout the project.
 It will be placed under version control and instructions for
-accessing it will be on the [project website](index.html). Any
+accessing it will be on the [project website](Home). Any
 change to the plan will cause an automatic notification to be sent
 to a project mailing list.
 
@@ -171,7 +171,7 @@ engineering time that the team will spend on that task that week. Total
 your hours across and down.*
 
 *TIP: These hours should total to the same as the total of the hours
-listed in your [resource needs](resource-needs) document. And, the
+listed in your [resource needs](Resource-Needs) document. And, the
 hours for each type of effort resources needed should correspond to the
 sum for each type of task.*
 
@@ -194,9 +194,9 @@ sum for each type of task.*
 *TODO: List and rank the major risks of this project, and what you plan
 to do to mitigate each risk. If you don't plan to do anything to
 mitigate the risk, state that. Use the risk list below, or the [risks
-worksheet](risks.html).*
+worksheet](Risks).*
 
-Please see the [risks worksheet](risks.html).
+Please see the [risks worksheet](Risks).
 
 #### The main risks of this project are
 

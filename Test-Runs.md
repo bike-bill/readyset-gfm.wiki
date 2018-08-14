@@ -19,7 +19,7 @@
 <xmp theme="readable" style="display:none;">
 <!-- Markdown content here -->
 
-# [QA Plan](qa-plan.html) > [Test Run Suite](test-run-suite.html) > Test Runs
+# [QA Plan](qa-plan.html) > [Test Run Suite](Test-Run-Suite) > Test Runs
 ---
 
 ##### Project:
@@ -29,7 +29,7 @@
 ::X.Y.Z
 
 ##### Related Documents:
-- [Test suit](test-suite.html)
+- [Test suit](Test-Suite)
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
 ---

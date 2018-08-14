@@ -1,26 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-	<meta charset="utf-8"/>
-	<link type="image/png" href="assets/logo.png" rel="icon">
-	<title>ReadySet Markdown</title>
-</head>
-<script src="https://www.w3schools.com/lib/w3data.js"></script>
-<body>
-
-<topbar style="display:none;">
-	<item><a href="index.html">Overview</a></item>
-	<item><a href="plan.html">Project Plan</a></item>
-	<item><a href="index-all.html">Workflows</a></item>
-	<menu name="Themes"><item><a id="settheme"><b>Current</b></a></item></menu>
-	<toc></toc>
-</topbar>
-
-<xmp theme="readable" style="display:none;">
-<!-- Markdown content here -->
- 
-# ReadySET Licensing Information
----
 
 Do not modify or delete this file. This file describes the license under
 which you may use the ReadySET templates.
@@ -92,8 +69,8 @@ same license.
 
 No, but it would be very welcome. Even if you don't modify the
 templates, you can share your "words of wisdom". For more
-information on contributing, see the [ReadySET home
-page](http://readyset.tigris.org/).
+information on contributing, see the 
+[ReadySET home page](http://readyset.tigris.org/).
 
 #### ReadySET seems too good to be true. What is the catch? Why would anyone buy a commercial version?
 
@@ -101,23 +78,3 @@ There is no catch. However, the scope of ReadySET is limited to only
 most common needs of development projects. It is easy to get started
 with ReadySET, but [ReadySET Pro](http://www.readysetpro.com/) holds
 much more value for corporate users.
-
-<!-- End Markdown content -->
-</xmp>
-
-<!-- <div w3-include-html="_words-of-wisdom.html"></div> -->
-<!-- <div w3-include-html="_footer.html"></div> -->
-
-<script>
-	w3IncludeHTML();
-</script>
-
-<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
-<!-- Include it AFTER strapdown -->
-<script src="assets/strapdown/strapdown-topbar.min.js"></script>
-<!-- Include it AFTER EVERYTHING -->
-<script src="assets/logo.js"></script>
-<script src="assets/themeswitcher.js"></script>
-
-</body>
-</html>

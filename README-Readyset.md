@@ -1,6 +1,3 @@
-7## ReadySET: Overview
----
-
 ### Mission
 - [Browse templates](https://github.com/bike-bill/readyset-markdown)
 - [Download markdown templates](https://github.com/bike-bill/readyset-markdown)

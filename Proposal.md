@@ -1,26 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-	<meta charset="utf-8"/>
-	<link type="image/png" href="assets/logo.png" rel="icon">
-	<title>ReadySet Markdown</title>
-</head>
-<script src="https://www.w3schools.com/lib/w3data.js"></script>
-<body>
-
-<topbar style="display:none;">
-	<item><a href="index.html">Overview</a></item>
-	<item><a href="plan.html">Project Plan</a></item>
-	<item><a href="index-all.html">Workflows</a></item>
-	<menu name="Themes"><item><a id="settheme"><b>Current</b></a></item></menu>
-	<toc></toc>
-</topbar>
-
-<xmp theme="readable" style="display:none;">
-<!-- Markdown content here -->
-
-# Project Proposal
----
 ##### Project:
   ::[PROJECTNAME](Home)
 
@@ -233,4 +210,5 @@ over time.
 
 ### Project Plan
 
-See attached draft of [project plan](Project-Plan) and [resource needs](Resource-Needs).
+See attached draft of [project plan](Project-Plan) and 
+[resource needs](Resource-Needs).
