@@ -11,7 +11,7 @@
 ::2-4 SENTENCE SCOPE
 
 #### What development methodology is being used?
-::See our [software development methodology](sdm) document.
+::See our [software development methodology](SDM) document.
 
 #### Where should a new team member start?
 ::For more information, see the [project proposal](Proposal).
@@ -24,7 +24,7 @@ is written in the status reports, not here.*
 
 ::We have completed our second beta release and are currently working on
 adding more of the functionality described in our product
-[specification](srs) and fixing defects.
+[specification](SRS) and fixing defects.
 
 ::The next major milestone is a third beta release with nearly complete
 functionality and a wider set of testers.
