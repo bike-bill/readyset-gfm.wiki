@@ -1,18 +1,24 @@
-##### Project:
-  ::[PROJECTNAME](Home)
+##### Project
+
+::[PROJECT-NAME](Home)
 
 ##### Project Time-frame:
-  ::2003/1/16 to 2003/3/19
+
+::2003/1/16 to 2003/3/19
 
 ##### Summary:
-  ::2-4 SENTENCE SUMMARY
+
+::2-4 SENTENCE SUMMARY
 
 ##### Attached Worksheets:
-  Project Proposal > [Target audience and benefits](Target-and-Benefits)
 
-##### Related Documents:
+Project Proposal > [Target audience and benefits](Target-and-Benefits)
+
+##### Related Documents
+
 - [Project plan](Project-Plan) > [Resource needs](Resource-Needs)
 - [Glossary](Glossary)
+
 ---
 
 **Process impact:** This proposal, along with drafts of related
@@ -92,7 +98,7 @@ those advantages.
 #### Where is there more information on this problem?
 
 ::The following pages provide additional background and motivation:
-    
+
 - ::[Magazine article on this topic](#)
 - ::[Industry analysis's report on massive-multi-player game market](#)
 - ::[Quotes from game players](#)
@@ -210,5 +216,5 @@ over time.
 
 ### Project Plan
 
-See attached draft of [project plan](Project-Plan) and 
-[resource needs](Resource-Needs).
+See attached draft of [project plan](Project-Plan)
+and [resource needs](Resource-Needs).

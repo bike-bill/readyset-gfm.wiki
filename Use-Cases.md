@@ -1,16 +1,16 @@
-##### Project:
-::PROJECTNAME
+##### Project
+::PROJECT-NAME
 
-##### Internal Release Number:
+##### Internal Release Number
 ::X.Y.Z
 
-##### Related Documents:
+##### Related Documents
 - [SRS](SRS) > [Use Case Suite](Use-Case-Suite) > Use Cases
--	[Project proposal](Proposal) > [User needs](User-Needs), [SRS](SRS) > [Feature set](Feature-Set)
--	[Use case format](Use-Case-Format)
--	::LINK TO USE CASE DIAGRAM
--	::LINKS TO RELEVANT STANDARDS
--	::LINKS TO OTHER DOCUMENTS
+-  [Project proposal](Proposal) > [User needs](User-Needs), [SRS](SRS) > [Feature set](Feature-Set)
+-  [Use case format](Use-Case-Format)
+-  ::LINK TO USE CASE DIAGRAM
+-  ::LINKS TO RELEVANT STANDARDS
+-  ::LINKS TO OTHER DOCUMENTS
 ---
 
 *TODO: Note any aspects that are common to all use cases here. This helps
@@ -21,10 +21,10 @@ note it's specific value to replace or add to the default.*
 
 **Direct Actors:**
 
--	::User: end-user in any role
--	::System: The system being built
--	::When actors are not listed, assume User is doing it.
--	::Items beginning with "see" indicate that System has presented a new screen.
+-  ::User: end-user in any role
+-  ::System: The system being built
+-  ::When actors are not listed, assume User is doing it.
+-  ::Items beginning with "see" indicate that System has presented a new screen.
 
 **Stakeholders:**
 

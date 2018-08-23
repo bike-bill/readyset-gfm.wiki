@@ -1,10 +1,10 @@
-##### Project:
-::[PROJECTNAME](Home)
+##### Project
+::[PROJECT-NAME](Home)
 
-##### Internal Release Number:
+##### Internal Release Number
 ::X.Y.Z
 
-##### Related Documents:
+##### Related Documents
 - [Proposal](Proposal) > Target Audience and Benefits
 - [Project proposal](Proposal) > [User needs](User-Needs)
 - [Glossary](Glossary)
@@ -69,7 +69,7 @@ products. Benefits to the development organization should be listed in
 [Risks and Rewards](Project-Plan#risk-management).*
 
 *TIP: If you can rank benefits by value, use numbered lists (the HTML
-&lt;ol&gt; tag), otherwise use bullet lists (the HTML &lt;ul&gt; tag).*
+&lt;ol> tag), otherwise use bullet lists (the HTML &lt;ul> tag).*
 
 - ::Increases play-value
   -  ::Many players enjoy games more when they play as a team.

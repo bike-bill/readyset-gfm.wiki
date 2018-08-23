@@ -1,19 +1,25 @@
 ### Mission and Scope
+
 *TODO: Answer these questions in your own words by filling in each*
 
 #### What problem does this project address?
+
 ::2-4 SENTENCE PROBLEM
 
 #### What is the goal of this project?
+
 ::2-4 SENTENCE GOAL
 
 #### What is the scope of this project?
+
 ::2-4 SENTENCE SCOPE
 
 #### What development methodology is being used?
+
 ::See our [software development methodology](sdm) document.
 
 #### Where should a new team member start?
+
 ::For more information, see the [project proposal](Proposal).
 
 ### Status

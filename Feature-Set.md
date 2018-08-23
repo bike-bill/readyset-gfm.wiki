@@ -1,10 +1,13 @@
-##### Project:
-::PROJECTNAME
+##### Project
 
-##### Internal Release Number:
+::PROJECT-NAME
+
+##### Internal Release Number
+
 ::X.Y.Z
 
-##### Related Documents:
+##### Related Documents
+
 - [SRS](SRS) > Feature Set
 - [Project proposal](Proposal) > [User needs](User-Needs)
 - [SRS](SRS) > [Use case suite](Use-Case-Suite)
@@ -12,6 +15,7 @@
 - ::LINK TO USE CASE DIAGRAM
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
+
 ---
 
 **Process impact:** A feature set is simply a table of contents for the
@@ -23,12 +27,12 @@ early.
 *TODO: Before writing individual feature descriptions, list all the
 features that you think you will need. Organize them so that missing
 features appear as blanks on this page, and extra features will appear
-to be extras that don't fit anywhere. See the 
-[feature format](Feature-Format#further-information) document for more 
+to be extras that don't fit anywhere. See the
+[feature format](Feature-Format#further-information) document for more
 tips on specifying features and feature sets.*
 
-*TIP: Refer back to the user stories in your [user needs](User-Needs) 
-document and to the [use case suite](Use-Case-Suite). 
+*TIP: Refer back to the user stories in your [user needs](User-Needs)
+document and to the [use case suite](Use-Case-Suite).
 Use them for ideas and make sure that you cover all of them.*
 
 ### Features by Release and Priority

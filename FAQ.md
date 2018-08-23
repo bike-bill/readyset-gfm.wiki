@@ -8,24 +8,23 @@ contributors, members of a developers' network, or administrators.*
 
 ### General Information
 
-#### What is ::PRODUCTNAME?
+#### What is ::PRODUCT-NAME?
 
-::It is a XXXXX. Read our [PRODUCTNAME overview](http://www.COMPANY.com/products/PRODUCTNAME/).
+::It is a XXXXX. Read our [PRODUCT-NAME overview](http://www.COMPANY.com/products/PRODUCT-NAME/).
 
-#### Who should use ::PRODUCTNAME?
+#### Who should use ::PRODUCT-NAME?
 
-::Anyone who wants XXXXXXX. Read more about our [target audience and
-benefits](Target-and-Benefits).
+::Anyone who wants XXXXXXX. Read more about our [target audience and benefits](Target-and-Benefits).
 
 ### Download and Install
 
-#### How can I obtain ::PRODUCTNAME?
+#### How can I obtain ::PRODUCT-NAME?
 
-::You may [download PRODUCTNAME](LINK-TO-DOWNLOAD).
+::You may [download PRODUCT-NAME](LINK-TO-DOWNLOAD).
 
-::You may [place an order for PRODUCTNAME](LINK-TO-ORDER).
+::You may [place an order for PRODUCT-NAME](LINK-TO-ORDER).
 
-#### What do I need to use ::PRODUCTNAME?
+#### What do I need to use ::PRODUCT-NAME?
 
 ::System requirements are described in the [release notes](Release-Notes).
 
@@ -34,11 +33,11 @@ of at least XXX MHz, XXX MB of RAM. XXX MB of free disk space, and
 one of the following operating systems: Windows 98/2000/XP, Mac
 OSX, Linux.
 
-#### How do I install ::PRODUCTNAME?
+#### How do I install ::PRODUCT-NAME?
 
 ::[Installation instructions](install.html) are available on-line.
 
-#### How do I upgrade from an older version of PRODUCTNAME?
+#### How do I upgrade from an older version of PRODUCT-NAME?
 
 ::[Installation instructions](install.html) are available on-line.
 
@@ -56,7 +55,7 @@ OSX, Linux.
 #### How do I do ::COMMON-TASK?
 
 ::You should understand that XXX. Once you are ready, you can:
-   
+
 1. ::Step one
 2. ::Step two
 3. ::Step three

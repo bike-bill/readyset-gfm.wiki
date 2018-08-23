@@ -5,7 +5,7 @@ information.*
 number, not internal information.*
 
 ##### Product: 
-::[PRODUCTNAME](http://www.COMPANY.com/products/PRODUCTNAME/)                                                                                   
+::[PRODUCT-NAME](http://www.COMPANY.com/products/PRODUCT-NAME/)                                                                                   
 ##### Release Number:
 ::X.Y.Z                                                                                                                
 
@@ -14,14 +14,14 @@ number, not internal information.*
 
 ##### Customer Support:
 ::For more information or support, please visit our 
-[website](http://www.COMPANY.com/products/PRODUCTNAME/) or email us 
+[website](http://www.COMPANY.com/products/PRODUCT-NAME/) or email us 
 at <support@COMPANY.com>
 
 --- 
 
 ### Introduction
 
-::This document contains the release notes for PRODUCTNAME version X.Y.Z.
+::This document contains the release notes for PRODUCT-NAME version X.Y.Z.
 The following sections describe the release in detail and provide
 late-breaking or other information that supplements the main
 documentation.
@@ -37,7 +37,7 @@ best product possible.
 
 ::This is an early access release for wide evaluation and usage. Your
 feedback is important to us, please help us make this the best product
-possible. Keep in mind that we are continuing to work on PRODUCTNAME and
+possible. Keep in mind that we are continuing to work on PRODUCT-NAME and
 things may change in the future.
 
 ::This is the first full release of this product. See the product website

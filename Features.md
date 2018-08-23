@@ -1,16 +1,20 @@
-##### Project:
-::PROJECTNAME
+##### Project
 
-##### Internal Release Number:
+::PROJECT-NAME
+
+##### Internal Release Number
+
 ::X.Y.Z
 
-##### Related Documents:
+##### Related Documents
+
 - [SRS](SRS) > [Feature Set](Feature-Set) > Features
 - [Feature format](Feature-Format)
 - [Project proposal](Proposal) > [User needs](User-Needs)
 - [SRS](SRS) > [Use case suite](Use-Case-Suite)
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
+
 ---
 
 **Process impact:** This is a set of detailed feature descriptions.
@@ -34,6 +38,7 @@ unambiguous. E.g.,*
 - *Specify sequences of events with scenario diagrams*
 
 ---
+
 ### ::F-00: Site Configuration
 
 Priority: ::Essential
@@ -55,11 +60,14 @@ Description:
 - ::The email address to be used to send critical error reports
 
 Notes and Questions:
+
 - ::NOTE
 - ::QUESTION
 
 ---
+
 ### ::F-01: User registration
+
 Priority: **::Essential**
 
 Effort: ::Days
@@ -93,6 +101,7 @@ Notes and Questions:
 - ::QUESTION
 
 ---
+
 ### ::F-02: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -106,7 +115,7 @@ Functional area(s): ::WORD, WORD, WORD
 Use case(s): ::[UC-01](Use-Cases#UC-01)
 
 Description:
-::	1-4 PARAGRAPHS. USE BULLETS OR TABLES TO ORGANIZE INFORMATION. LINK TO WORKSHEETS OR ADDITIONAL INFORMATION.
+::  1-4 PARAGRAPHS. USE BULLETS OR TABLES TO ORGANIZE INFORMATION. LINK TO WORKSHEETS OR ADDITIONAL INFORMATION.
 
 Precise Details:
 
@@ -119,6 +128,7 @@ Notes and Questions:
 - ::QUESTION
 
 ---
+
 ### ::F-03: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -146,6 +156,7 @@ Notes and Questions:
 - ::QUESTION
 
 ---
+
 ### ::F-10: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -172,8 +183,8 @@ Notes and Questions:
 - ::NOTE
 - ::QUESTION
 
-
 ---
+
 ### ::F-11: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -200,8 +211,8 @@ Notes and Questions:
 - ::NOTE
 - ::QUESTION
 
-
 ---
+
 ### ::F-12: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -229,6 +240,7 @@ Notes and Questions:
 - ::QUESTION
 
 ---
+
 ### ::F-13: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -255,8 +267,8 @@ Notes and Questions:
 - ::NOTE
 - ::QUESTION
 
-
 ---
+
 ### ::F-20: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -283,8 +295,8 @@ Notes and Questions:
 - ::NOTE
 - ::QUESTION
 
-
 ---
+
 ### ::F-21: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -311,8 +323,8 @@ Notes and Questions:
 - ::NOTE
 - ::QUESTION
 
-
 ---
+
 ### ::F-22: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -339,8 +351,8 @@ Notes and Questions:
 - ::NOTE
 - ::QUESTION
 
-
 ---
+
 ### ::F-23: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -368,6 +380,7 @@ Notes and Questions:
 - ::QUESTION
 
 ---
+
 ### ::F-30: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -394,8 +407,8 @@ Notes and Questions:
 - ::NOTE
 - ::QUESTION
 
-
 ---
+
 ### ::F-31: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -422,8 +435,8 @@ Notes and Questions:
 - ::NOTE
 - ::QUESTION
 
-
 ---
+
 ### ::F-32: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -450,8 +463,8 @@ Notes and Questions:
 - ::NOTE
 - ::QUESTION
 
-
 ---
+
 ### ::F-33: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional

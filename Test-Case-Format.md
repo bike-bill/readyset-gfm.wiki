@@ -1,5 +1,5 @@
 
-##### Related Documents:
+##### Related Documents
 - [QA Plan](QA-Plan) > [Test Suite](Test-Suite) > Test Case Format
 ---
 

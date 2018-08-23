@@ -1,7 +1,7 @@
-##### Project:
-::[PROJECTNAME](Home)
+##### Project
+::[PROJECT-NAME](Home)
 
-##### Internal Release Number:
+##### Internal Release Number
 ::X.Y.Z
 
 ##### Release Audience:
@@ -13,7 +13,7 @@
 ##### Intended Product License:
 ::Commercial license
 
-##### Related Documents:
+##### Related Documents
 - [Project proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
 - [Project Plan](Project-Plan) > [Resource needs](Resource-Needs)
 - [Glossary](Glossary)

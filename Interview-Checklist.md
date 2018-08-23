@@ -1,4 +1,4 @@
-##### Related documents:
+##### Related Documents
 - [User Needs](User-Needs)
 - [Interview Notes](interview-notes.html)
 ---

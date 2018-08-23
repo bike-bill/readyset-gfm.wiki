@@ -1,5 +1,5 @@
-##### Project:
-::[PROJECTNAME](Home)
+##### Project
+::[PROJECT-NAME](Home)
 
 ##### Release Number:
 ::X.Y.Z
@@ -12,12 +12,12 @@
 
 ##### Attendees:
 
-- ::PERSONNAME
-- ::PERSONNAME
-- ::PERSONNAME
-- ::PERSONNAME
+- ::PERSON-NAME
+- ::PERSON-NAME
+- ::PERSON-NAME
+- ::PERSON-NAME
 
-##### Related documents:
+##### Related Documents
 - [QA Plan](QA-Plan) > Review Meeting Notes
 - [Review Meeting Checklists](Review-Meeting-Checklists)
 
@@ -27,9 +27,9 @@
 
 -   ::[Feature list section of requirements](#)
 -   ::[Multi-user section of requirements](#)
--   ::[Hello.java](/source/browse/PROJECTNAME/src/Hello.java)
--   ::[HelloStream.java](/source/browse/PROJECTNAME/src/HelloStream.java)
--   ::[HelloPanel.java](/source/browse/PROJECTNAME/src/HelloPanel.java)
+-   ::[Hello.java](/source/browse/PROJECT-NAME/src/Hello.java)
+-   ::[HelloStream.java](/source/browse/PROJECT-NAME/src/HelloStream.java)
+-   ::[HelloPanel.java](/source/browse/PROJECT-NAME/src/HelloPanel.java)
 
 ### Meeting Minutes
 

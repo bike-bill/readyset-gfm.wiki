@@ -1,10 +1,10 @@
-##### Project:
-::[PROJECTNAME](Home)
+##### Project
+::[PROJECT-NAME](Home)
 
-##### Internal Release Number:
+##### Internal Release Number
 ::X.Y.Z
 
-##### Related Documents:
+##### Related Documents
 - [SRS](SRS) > Use Case Suite
 - [Project proposal](Proposal) > [User needs](User-Needs)
 - [SRS](SRS) > [Feature set](Feature-Set)

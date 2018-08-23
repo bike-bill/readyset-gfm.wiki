@@ -1,10 +1,10 @@
-##### Project:
-::[PROJECTNAME](Home)
+##### Project
+::[PROJECT-NAME](Home)
 
-##### Internal Release Number:
+##### Internal Release Number
 ::X.Y.Z
 
-##### Related Documents:
+##### Related Documents
 - [QA Plan](QA-Plan) > Test Run Suite
 - [Test suite](Test-Suite)
 - ::LINKS TO RELEVANT STANDARDS

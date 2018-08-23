@@ -3,7 +3,7 @@
 information.*
 
 ##### Product:
-::[PRODUCTNAME](http://www.COMPANY.com/products/PRODUCTNAME/)
+::[PRODUCT-NAME](http://www.COMPANY.com/products/PRODUCT-NAME/)
 
 ##### Release Number:
 ::X.Y.Z
@@ -13,7 +13,7 @@ information.*
 
 ##### Customer Support:
 ::For more information or support, please visit our 
-[website](http://www.COMPANY.com/products/PRODUCTNAME/) or email 
+[website](http://www.COMPANY.com/products/PRODUCT-NAME/) or email 
 us at <support@COMPANY.com>
 
 ---

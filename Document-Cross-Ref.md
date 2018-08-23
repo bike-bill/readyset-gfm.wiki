@@ -1,8 +1,8 @@
 *TODO: This template is not done yet. Feel free to contribute your ideas.*
 
-This document defines the artifacts the team creates during your software 
-development process.  Documenting artifact types helps define the inputs and 
-outputs of each development task.  The producer/consumer matrix helps document 
+This document defines the artifacts the team creates during your software
+development process.  Documenting artifact types helps define the inputs and
+outputs of each development task.  The producer/consumer matrix helps document
 the software development workflow.
 
 ### Artifact Producer / Consumer Matrix

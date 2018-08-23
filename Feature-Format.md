@@ -1,11 +1,15 @@
-##### Project:
-::[PROJECTNAME](Home)
+##### Project
 
-##### Internal Release Number:
-::X.Y.Z 
+::[PROJECT-NAME](Home)
 
-##### Related Documents:
+##### Internal Release Number
+
+::X.Y.Z
+
+##### Related Documents
+
 - [SRS](SRS) > [Feature Set](Feature-Set) > Feature Specification Format
+
 ---
 
 **Process impact:** This reference page documents the format of feature
@@ -18,6 +22,7 @@ features.
 as needed in your [Features](Features) document.*
 
 ---
+
 ### ::F-00: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
@@ -35,7 +40,7 @@ Description:
 ::1-4 PARAGRAPHS. USE BULLETS OR TABLES TO ORGANIZE INFORMATION. LINK TO WORKSHEETS OR ADDITIONAL INFORMATION.
 
 Precise Details:
-    
+
 - ::LOGICAL CONSTRAINT  
 - ::LOGICAL CONSTRAINT
 
@@ -47,6 +52,7 @@ Notes and Questions:
 - ::QUESTION
 
 ---
+
 ### Feature Attribute Values
 
 - Priority
@@ -54,10 +60,10 @@ Notes and Questions:
     this feature. It would be much harder to test, document, or
     package the product without this feature.
   - Expected: Key stakeholders strongly desire and expect
-    this feature. It may have been promised to them in a certain
-    release. It's absence would substantially reduce the success of
-    the project.
-  - Desired: Stakeholders desire this feature. It's absence would
+    this feature. It may have been promiDIAGRAMsed to them in a certain
+    release. It's absence would substantDIAGRAMially reduce the success of
+    the project.DIAGRAM
+  - Desired: Stakeholders desire this feDIAGRAMature. It's absence would
     reduce the success of the project.
   - Optional: This feature would be nice to have. Adding it could
     have some advantage, but delaying it would not have a big effect

@@ -7,7 +7,7 @@ new team members to be productive.
 Jump to: [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
 [G](#g) | [H](#g) | [I](#i) | [J](#j) | [K](#k) | [L](#l) | [M](#m) |
 [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) |
-[U](#u) | [V](#v) | [W](#w) | [X](#x) | [Y](#y) | [Z](#z) | 
+[U](#u) | [V](#v) | [W](#w) | [X](#x) | [Y](#y) | [Z](#z) |
 [Standard terms](glossary-std.html#standard_terms)
 
 ### Project-specific Terms
@@ -33,13 +33,11 @@ Jump to: [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
   [GPA](#gpa).*
 
 #### A
-&nbsp;
 
 #### B
-&nbsp;
 
 #### C
-&nbsp;
+
 ##### ::Class standing
 
 - ::Computed attribute of [student](#student) based on number of
@@ -55,15 +53,16 @@ Jump to: [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
 | ::Senior    | ::More than 270 units completed |
 
 #### D
-&nbsp;
 
 #### G
-&nbsp;
+
 ##### ::GEF
+
 ::*n.* The [Graph Editing Framework](http://gef.tigris.org/). An open
 source library for editing diagrams (boxes and arrows).
 
 ##### ::GPA
+
 ::*n.* Grade Point Average. GPA is a float between 0.00 and 4.00,
 accurate to 2 decimal places. Computed from average of completed
 course grades in transcript weighted by course units. Used to
@@ -71,37 +70,44 @@ determine student ranking, and to trigger Dean's List and
 academic probation.
 
 #### I
-&nbsp;
+
 ##### ::ICS
+
 ::*n.* Acronym for the [School of Information and Computer
 Science](http://www.ics.uci.edu/) at [UC Irvine](http://www.uci.edu/).
 
 #### S
-&nbsp;
+
 ##### ::Student
+
 ::*n.* A person who attends a school to earn a degree. Persistent
 attributes include: student\_id\_number (primary key), GPA, major,
 and years\_at\_school.
 
 ##### ::Senior
+
 ::*n.* A senior is special type of [undergraduate](#undergraduate) who
 has a certain number of course credits on his or her transcript.
 Years\_at\_school does not determine senior standing. TODO: how many
 credits needed?
 
 #### T
-&nbsp;
-##### ::Term1
+
+##### ::Term1D-DIAGRAM
+
 ::Definition1
 
 ##### ::Term2
+
 - ::Definition2a
 - ::Definition2b
 
 ##### ::Term3
+
 ::Definition3
 
 #### U
-&nbsp;
+
 ##### ::Undergraduate
+
 ::A type of [student](#student). *TODO: add more detail.*

@@ -1,13 +1,16 @@
-##### Project:
-::[PROJECTNAME](Home)
+##### Project
+
+::[PROJECT-NAME](Home)
 
 ##### Project Time-frame:
-::STARTDATE - ENDDATE
+
+::START-DATE - END-DATE
 
 ##### Attached worksheets:
+
 - Plan > [Resource Needs](Resource-Needs)
 
-##### Related Documents:
+##### Related Documents
 
 - [Project Proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
 - [Software development methodology](SDM)
@@ -24,6 +27,7 @@ project.
 needed. Use the worksheet to help identify and scope resource needs.*
 
 ### Summary of Project
+
 #### What are the business problem, scope, and goal of this project?
 
 For a summary of this project, see the [Project proposal](Proposal).

@@ -1,13 +1,17 @@
-##### Project:
-::PROJECTNAME
+##### Project
 
-##### Internal Release Number:
+::PROJECT-NAME
+
+##### Internal Release Number
+
 ::X.Y.Z
 
-##### Related Documents:
+##### Related Documents
+
 - [Design](Design) > Scalability
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
+
 ---
 
 ### Overview
@@ -27,7 +31,6 @@ scalability goals for this design.*
 | ::game\_pieces      | ::Number of game pieces on the playing area at a given time.                            |
 
 ### Scalability Mechanisms
-
 
 ### Performance Goals and Estimates
 

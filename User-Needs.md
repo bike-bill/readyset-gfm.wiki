@@ -1,10 +1,10 @@
-##### Project:
-::[PROJECTNAME](Home)
+##### Project
+::[PROJECT-NAME](Home)
 
 ##### Attached worksheets:
 - User needs > [Interview notes](interview-notes.html)
 
-##### Related Documents:
+##### Related Documents
 - [Project proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
 - [Software requirements specification](SRS)
 - [Glossary](Glossary)
@@ -190,7 +190,7 @@ website and join. (Source: [INTERVIEWEE](interview-notes.html))
 :: Bob is visiting his friend. He tries to use his friend's computer to
 log onto the RedDawn SuperShooter tournament. But, he does not
 remember the exact name of the server. So, he visits the RedDawn
-clan website to find that information. (Source: PERSONNAME)
+clan website to find that information. (Source: PERSON-NAME)
 
 #### STORYNAME1
 :: PARAGRAPH

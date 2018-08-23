@@ -1,14 +1,14 @@
-##### Project:
-::PROJECTNAME
+##### Project
+::PROJECT-NAME
 
-##### Internal Release Number:
+##### Internal Release Number
 ::X.Y.Z 
 
 ##### Attached worksheets:
 - SRS > [Use case suite](Use-Case-Suite)
 - SRS > [Feature set](Feature-Set)
 
-##### Related Documents:
+##### Related Documents
 - [Project proposal](Proposal) > [User needs](User-Needs)
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS

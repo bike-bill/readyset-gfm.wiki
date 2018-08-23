@@ -5,8 +5,8 @@ available.*
 *TODO: Edit the rows in the following table. In some rows, multiple
 examples are given, you should select/edit only one.*
 
-##### Project:
-::[PROJECTNAME](Home)
+##### Project
+::[PROJECT-NAME](Home)
 
 ##### Status Report Date:
 ::YEAR/MONTH/DAY
@@ -34,10 +34,10 @@ examples are given, you should select/edit only one.*
 - ::[3 enhancements]()
 
 ##### Resources used this period:
-- ::PERSONNAME: 18 hours.
-- ::PERSONNAME: 15 hours.
-- ::PERSONNAME: 10 hours.
-- ::PERSONNAME: 12 hours.
+- ::PERSON-NAME: 18 hours.
+- ::PERSON-NAME: 15 hours.
+- ::PERSON-NAME: 10 hours.
+- ::PERSON-NAME: 12 hours.
 
 ##### Status Summary:
 - ::Project completed. This is the final status report.
@@ -46,8 +46,8 @@ examples are given, you should select/edit only one.*
 - ::High risk. Advice from management and stakeholders needed.
 - ::Project canceled. This is the final status report.
 
-##### Related Documents:
-- [Project plan](Project-Plan) &gt; [Resource needs](Resource-Needs)
+##### Related Documents
+- [Project plan](Project-Plan) > [Resource needs](Resource-Needs)
 - [QA plan](QA-Plan)
 - [Glossary](Glossary)
 ---
