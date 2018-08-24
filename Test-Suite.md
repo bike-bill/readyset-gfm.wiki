@@ -1,14 +1,18 @@
 ##### Project
+
 ::[PROJECT-NAME](Home)
 
 ##### Internal Release Number
+
 ::X.Y.Z
 
 ##### Related Documents
+
 - [QA Plan](QA-Plan) > Test Suite
 - [Test case format](Test-Case-Format)
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
+
 ---
 
 **Process impact:** This is a test suite for manual system testing. It

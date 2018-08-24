@@ -10,16 +10,9 @@ Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions
 are met:
 
-1. Redistributions of these files must retain the above copyright
-notice, this list of conditions and the following disclaimer.  The
-individual template files must retain the copyright footnote whenever
-they are used as templates.
- 
-2. The name "ReadySET" must not be used to endorse or promote
-products derived from this software without prior written
-permission. For written permission, please contact
-jrobbins@jrobbins.org.
- 
+1. Redistributions of these files must retain the above copyright notice, this list of conditions and the following disclaimer. The individual template files must retain the copyright footnote whenever they are used as templates.
+2. The name "ReadySET" must not be used to endorse or promote products derived from this software without prior written permission. For written permission, please contact jrobbins@jrobbins.org.
+
 THIS SOFTWARE IS PROVIDED ``AS IS'' AND ANY EXPRESSED OR IMPLIED
 WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
 MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
@@ -44,7 +37,7 @@ want with them in the context of that project. ***You may even hide the
 template copyright statement***: the best way to do that is to edit the
 file inst.css.
 
-#### Can I modify these templates for use on several projects at my company?   
+#### Can I modify these templates for use on several projects at my company?
 
 Yes, absolutely. You may modify and distribute these templates to
 others, so long as you retain this file and the footnote with the
@@ -56,7 +49,7 @@ If you use the templates and fill in details about a given product,
 go ahead. If you are thinking of making a product that includes the
 templates for use *as templates*, you must retain this file and the
 copyright statement in a visible footnote. An enhanced commercial
-version of these templates, [ReadySETPro](http://www.readysetpro.com/), 
+version of these templates, [ReadySETPro](http://www.readysetpro.com/),
 is already in development
 
 #### Can I combine these templates with other templates or documents?

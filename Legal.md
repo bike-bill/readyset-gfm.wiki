@@ -1,22 +1,28 @@
 ##### Project
+
 ::[PROJECT-NAME](Home)
 
 ##### Internal Release Number
+
 ::X.Y.Z
 
 ##### Release Audience:
+
 - ::General availability release ||
 - ::Customer-specific release: CUSTOMER(S) ||
 - ::Developer release (Internal usage only) ||
 - ::Early access release (Controlled external access)
 
 ##### Intended Product License:
+
 ::Commercial license
 
 ##### Related Documents
+
 - [Project proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
 - [Project Plan](Project-Plan) > [Resource needs](Resource-Needs)
 - [Glossary](Glossary)
+
 ---
 
 **Process impact:** This document outlines legal issues that may affect
@@ -49,10 +55,11 @@ professional counsel for review as needed.*
 | ::Privacy                | ::Cannot collect personal information from minors | ::In compliance | ::We ask for user age before asking for other information |
 | ::Industry certification | ::Game industry rating                            | ::In compliance | ::We follow guidelines for "Everyone" rating              |
 
-##### Possible Status Values
-- In compliance: we are OK to go ahead with this release
-- Waived: we decided not to consider this aspect for this release
-- Violated: we are not conforming. Comment should describe impact.
+> **Possible Status Values**
+>
+> - In compliance: we are OK to go ahead with this release
+> - Waived: we decided not to consider this aspect for this release
+> - Violated: we are not conforming. Comment should describe impact.
 
 ### Legal Issues Checklist
 

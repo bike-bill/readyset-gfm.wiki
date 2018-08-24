@@ -1,14 +1,18 @@
 ##### Project
+
 ::[PROJECT-NAME](Home)
 
 ##### Internal Release Number
+
 ::X.Y.Z
 
 ##### Related Documents
+
 - [QA Plan](QA-Plan) > Test Run Suite
 - [Test suite](Test-Suite)
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
+
 ---
 
 **Process impact:** This is a test run log for manual system testing. A
@@ -19,6 +23,7 @@ degree to which the system has been tested helps to assess progress,
 assess risk, and focus ongoing testing efforts.
 
 *TODO:
+
 - Review the [target audience](Target-and-Benefits),
   [environmental requirements](SRS#environmental), and [possible
   deployments](Design-Architecturel#deployment) to understand the

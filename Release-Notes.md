@@ -4,20 +4,25 @@ information.*
 *TODO: Make sure to use the **product** name and **external** release
 number, not internal information.*
 
-##### Product: 
-::[PRODUCT-NAME](http://www.COMPANY.com/products/PRODUCT-NAME/)                                                                                   
-##### Release Number:
-::X.Y.Z                                                                                                                
+##### Product
 
-##### Release Date:  
-::YEAR/MONTH/DAY                                                                                             
+::[PRODUCT-NAME](http://www.COMPANY.com/products/PRODUCT-NAME/)                                   
 
-##### Customer Support:
+##### Release Number
+
+::X.Y.Z                                                                                           
+
+##### Release Date
+
+::YEAR/MONTH/DAY
+
+##### Customer Support
+
 ::For more information or support, please visit our 
 [website](http://www.COMPANY.com/products/PRODUCT-NAME/) or email us 
 at <support@COMPANY.com>
 
---- 
+---
 
 ### Introduction
 
@@ -93,7 +98,7 @@ information can be helpful.*
 #### ::Manifest
 
 ::This release consists of the following items:
-    
+
 - ::Release notes (this file)
 - ::Installation instructions / Quick start guide
 - ::Product installer binary
@@ -102,33 +107,33 @@ information can be helpful.*
 
 ### ::Minimum System Requirements
 
-#### ::System Processor:
+#### ::System Processor
 
 ::800MHz
-    
-#### ::System Memory:
+
+#### ::System Memory
 
 ::256MB
-    
-#### ::Free Disk Space:
+
+#### ::Free Disk Space
 
 ::10MB
-    
-#### ::Operating System:
+
+#### ::Operating System
 
 ::Windows 2000, Windows XP, Mac OS X, Linux (kernel 2.4)
-    
-#### ::Networking:
+
+#### ::Networking
 
 ::Internet access
- 
-#### ::Existing Software:
+
+#### ::Existing Software
 
 - ::Standard e-mail client
 - ::Popular web browser (IE6, NN7)
 - ::SuperWaveEdit(TM) 2.0.2 (Needed for custom playback modes)
 
-#### ::Version Compatibility:
+#### ::Version Compatibility
 
 ::Files saved by earlier versions of this product may be used with
 this version. However, wave files saved in version W.Y.Z, must be

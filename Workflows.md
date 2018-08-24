@@ -1,4 +1,5 @@
 ### By Activity
+
 1. Project Planning
    1. [Home](Home)
    2. [Proposal](Proposal)
@@ -40,6 +41,7 @@
    4. [Software Development Methodology](SDM)
 
 ### By Suggested Sequence
+
 1. Step 1
    1. [Home](Home)
    2. [Proposal](Proposal)
@@ -82,24 +84,25 @@
    1. [Status Report](Status-Report)
 
 ### All Templates
-1.  [Summary](Summary)
-2.  [Home](Home)
-3.  [Proposal](Proposal)
-    - [Target and Benefits](Target-and-Benefits)
-4.  [Project Plan](Project-Plan)
-    - [Resource needs](Resource-Needs)
-5.  [QA Plan](QA-Plan)
-    - [Test Suite](Test-Suite)
-    - [Test Case Format](Test-Case-Format)
-    - [Test Cases](Test-Cases)
-    - [Review Meeting Notes](Review-Meeting-Notes)
-6.  [Legal Issues](Legal)
-7.  [User Needs](User-Needs)
-    - [Interview Notes](Interview-Notes)
-8.  [Software Requirements Specification](SRS)
-    - [Use Case Suite](Use-Case-Suite)
-    - [Feature Set](Feature-Set)
-9.  [Glossary](Glossary)
+
+1. [Summary](Summary)
+2. [Home](Home)
+3. [Proposal](Proposal)
+   - [Target and Benefits](Target-and-Benefits)
+4. [Project Plan](Project-Plan)
+   - [Resource needs](Resource-Needs)
+5. [QA Plan](QA-Plan)
+   - [Test Suite](Test-Suite)
+   - [Test Case Format](Test-Case-Format)
+   - [Test Cases](Test-Cases)
+   - [Review Meeting Notes](Review-Meeting-Notes)
+6. [Legal Issues](Legal)
+7. [User Needs](User-Needs)
+   - [Interview Notes](Interview-Notes)
+8. [Software Requirements Specification](SRS)
+   - [Use Case Suite](Use-Case-Suite)
+   - [Feature Set](Feature-Set)
+9. [Glossary](Glossary)
 10. [Design](Design)
     - [Architecture Worksheet](Design-Architecture)
     - [Source and Build](Design-Src-Org)
@@ -116,8 +119,9 @@
 18. [Status Report](Status-Report)
 19. [Software Development Methodology](SDM)
 
-### How to download these templates:
+### How to download these templates
+
 - [Download template archive](http://readyset.tigris.org/servlets/ProjectDocumentList), or
 - Use CVS to [check out](http://readyset.tigris.org/servlets/ProjectSource) project
   "readyset" or clone from [ReadySet GFM](https://github.com/bike-bill/readyset-gfm.wiki.git) 
-  on Github. 
+  on Github.

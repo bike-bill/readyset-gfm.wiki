@@ -2,18 +2,22 @@
 **product** name and **external** release number, not internal
 information.*
 
-##### Product:
+##### Product
+
 ::[PRODUCT-NAME](http://www.COMPANY.com/products/PRODUCT-NAME/)
 
-##### Release Number:
+##### Release Number
+
 ::X.Y.Z
 
-##### Release Date:
+##### Release Date
+
 ::YEAR/MONTH/DAY
 
-##### Customer Support:
+##### Customer Support
+
 ::For more information or support, please visit our 
-[website](http://www.COMPANY.com/products/PRODUCT-NAME/) or email 
+[website](http://www.COMPANY.com/products/PRODUCT-NAME/) or email
 us at <support@COMPANY.com>
 
 ---

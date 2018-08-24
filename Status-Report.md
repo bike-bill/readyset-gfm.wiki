@@ -6,15 +6,19 @@ available.*
 examples are given, you should select/edit only one.*
 
 ##### Project
+
 ::[PROJECT-NAME](Home)
 
-##### Status Report Date:
+##### Status Report Date
+
 ::YEAR/MONTH/DAY
 
-##### Next Internal Release Number:
+##### Next Internal Release Number
+
 ::X.Y.Z
 
-##### Release Date:
+##### Release Date
+
 - ::Original estimate: YEAR/MONTH/DAY
 - ::Current estimate: YEAR/MONTH/DAY
 - ::Change Since Last Report: No change
@@ -22,24 +26,29 @@ examples are given, you should select/edit only one.*
 - ::Change Since Last Report: Saved 4 days
 
 ##### Open Issues (needing development):
+
 - ::[17 defects](ISSUE-TRACKER-QUERY)
-- ::[8 enhancements]()
+- ::[8 enhancements](#)
 
 ##### Resolved Issues (pending verification):
-- ::[0 defects]()
-- ::[2 enhancements]()
+
+- ::[0 defects](#)
+- ::[2 enhancements](#)
 
 ##### Closed Issues:
-- ::[34 defects]()
-- ::[3 enhancements]()
+
+- ::[34 defects](#)
+- ::[3 enhancements](#)
 
 ##### Resources used this period:
+
 - ::PERSON-NAME: 18 hours.
 - ::PERSON-NAME: 15 hours.
 - ::PERSON-NAME: 10 hours.
 - ::PERSON-NAME: 12 hours.
 
 ##### Status Summary:
+
 - ::Project completed. This is the final status report.
 - ::Low risk. Project on track.
 - ::Medium risk. Problems are being dealt with.
@@ -47,9 +56,11 @@ examples are given, you should select/edit only one.*
 - ::Project canceled. This is the final status report.
 
 ##### Related Documents
+
 - [Project plan](Project-Plan) > [Resource needs](Resource-Needs)
 - [QA plan](QA-Plan)
 - [Glossary](Glossary)
+
 ---
 
 **Process impact:** This helps keep stakeholders informed of project
@@ -67,75 +78,11 @@ words.
 
 ::Two major problems have been uncovered...
 
-<!-- End Markdown content -->
-</xmp>
-
-<div w3-include-html="_words-of-wisdom.html"></div>
-<div w3-include-html="_footer.html"></div>
-
-<script>
-    w3IncludeHTML();
-</script>
-
-<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
-<!-- Include it AFTER strapdown -->
-<script src="assets/strapdown/strapdown-topbar.min.js"></script>
-<!-- Include it AFTER EVERYTHING -->
-<script src="assets/logo.js"></script>
-<script src="assets/themeswitcher.js"></script>
-
-</body>
-</html>
-
-
-the way through the project plan, and
-<!-- End Markdown content -->
-</xmp>
-
-<div w3-include-html="_words-of-wisdom.html"></div>
-<div w3-include-html="_footer.html"></div>
-
-<script>
-    w3IncludeHTML();
-</script>
-
-<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
-<!-- Include it AFTER strapdown -->
-<script src="assets/strapdown/strapdown-topbar.min.js"></script>
-<!-- Include it AFTER EVERYTHING -->
-<script src="assets/logo.js"></script>
-<script src="assets/themeswitcher.js"></script>
-
-</body>
-</html>
-
-
-schedule...
-<!-- End Markdown content -->
-</xmp>
-
-<div w3-include-html="_words-of-wisdom.html"></div>
-<div w3-include-html="_footer.html"></div>
-
-<script>
-    w3IncludeHTML();
-</script>
-
-<script src="http://strapdownjs.com/v/0.2/strapdown.js"></script>
-<!-- Include it AFTER strapdown -->
-<script src="assets/strapdown/strapdown-topbar.min.js"></script>
-<!-- Include it AFTER EVERYTHING -->
-<script src="assets/logo.js"></script>
-<script src="assets/themeswitcher.js"></script>
-
-</body>
-</html>
-
-
+::We are approximately 30% of the way through the project plan, and running about 2 days ahead of schedule...
 
 ::The reason for the change in estimated release date is...
 
-::To stay on schedule, we have slipped enhancements [issue92](ISSUE-TRACKER-URL), 
+::To stay on schedule, we have slipped enhancements [issue92](ISSUE-TRACKER-URL),
 [issue 101](ISSUE-TRACKER-URL), and [issue 129](ISSUE-TRACKER-URL) to a later
 release. These issues were selected because ...
 

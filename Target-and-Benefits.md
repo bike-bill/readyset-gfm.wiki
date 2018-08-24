@@ -1,13 +1,17 @@
 ##### Project
+
 ::[PROJECT-NAME](Home)
 
 ##### Internal Release Number
+
 ::X.Y.Z
 
 ##### Related Documents
+
 - [Proposal](Proposal) > Target Audience and Benefits
 - [Project proposal](Proposal) > [User needs](User-Needs)
 - [Glossary](Glossary)
+
 ---
 
 **Process impact:** This document helps identify potential customers and
@@ -72,9 +76,9 @@ products. Benefits to the development organization should be listed in
 &lt;ol> tag), otherwise use bullet lists (the HTML &lt;ul> tag).*
 
 - ::Increases play-value
-  -  ::Many players enjoy games more when they play as a team.
-  -  ::Clans can greatly extend the time that a player plays one game,
-     thus reducing the expense of buying new games.
+  - ::Many players enjoy games more when they play as a team.
+  - ::Clans can greatly extend the time that a player plays one game,
+    thus reducing the expense of buying new games.
 - ::Improves customer population
   1. ::Clan players often encourage their friends to play the same
      game, which gives game vendors more revenue.
@@ -85,36 +89,36 @@ products. Benefits to the development organization should be listed in
   3. ::Clans attract the more experienced players who can give better
      feedback to game vendors.
 - ::Reduces current costs
-  -  ::Reduced staffing costs
-  -  ::Reduced training costs
-  -  ::Reduced maintenance costs
-  -  ::Reduced infrastructure costs
-  -  ::Makes current processes more efficient
-  -  ::Avoids penalty clauses of current contracts
+  - ::Reduced staffing costs
+  - ::Reduced training costs
+  - ::Reduced maintenance costs
+  - ::Reduced infrastructure costs
+  - ::Makes current processes more efficient
+  - ::Avoids penalty clauses of current contracts
 - ::Opens new business opportunities
-  -  ::Opens new sales opportunities
-  -  ::Improves sales success rate or size
-  -  ::Opens partnership opportunities
-  -  ::Triggers bonus clauses current contracts
+  - ::Opens new sales opportunities
+  - ::Improves sales success rate or size
+  - ::Opens partnership opportunities
+  - ::Triggers bonus clauses current contracts
 - ::Satisfies stakeholders
-  -  ::Satisfies shareholders
-  -  ::Satisfies partners
-  -  ::Satisfies management or executives
-  -  ::Satisfies government regulation or corporate policy
-  -  ::Improves morale
+  - ::Satisfies shareholders
+  - ::Satisfies partners
+  - ::Satisfies management or executives
+  - ::Satisfies government regulation or corporate policy
+  - ::Improves morale
 - ::Helps take advantage of changing marketplace
-  -  ::Reduced inventory or need for advance planning
-  -  ::Speeds time-to-market
-  -  ::Optimizes supply chain
-  -  ::Reduces fixed costs
+  - ::Reduced inventory or need for advance planning
+  - ::Speeds time-to-market
+  - ::Optimizes supply chain
+  - ::Reduces fixed costs
 - ::Type of benefit
   1. ::Most valuable benefit
   2. ::Benefit
   3. ::Benefit
 - ::Type of benefit
-  -  ::Benefit
-  -  ::Benefit
-  -  ::Benefit
+  - ::Benefit
+  - ::Benefit
+  - ::Benefit
 
 ### Potential Downside
 
@@ -123,11 +127,11 @@ system? List as above. Note, these are not risks to the success of your
 implementation, assume that you build the system as specified on time.*
 
 - ::Privacy
-  -  ::When players opt into clans, they also opt into receiving
-     marketing information from game vendors. Usually this is a good
-     thing if the players are interested, but it can also
-     be annoying.
-  -  ::Cheaters will be publicly named as cheaters and blocked from
+  - ::When players opt into clans, they also opt into receiving
+    marketing information from game vendors. Usually this is a good
+    thing if the players are interested, but it can also
+    be annoying.
+  - ::Cheaters will be publicly named as cheaters and blocked from
      game servers, thus they lose the ability to play/cheat.
 - ::Type of downside
   1. ::Worst downside

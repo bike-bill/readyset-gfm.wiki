@@ -3,19 +3,24 @@ questions. In cases where multiple answers are already written, delete
 those answers that do not apply.*
 
 ##### Project
+
 ::[PROJECT-NAME](Home)
 
 ##### Internal Release Number
+
 ::X.Y.Z
 
-##### External release number:
+##### External release number
+
 ::X.Y.Z
 
-##### Release audience:
+##### Release audience
+
 - ::General availability release
 - ::Customer-specific release: CUSTOMER(S)
 - ::Developer release (Internal usage only)
 - ::Early access release (Controlled external access)
+
 ---
 
 **Process impact:** The process of working through this checklist helps

@@ -1,18 +1,23 @@
 ##### Project
+
 ::[PROJECT-NAME](Home)
 
 ##### Internal Release Number
+
 ::X.Y.Z
 
 ##### Project Time-frame:
+
 ::START-DATE - END-DATE
 
 ##### Related Documents
+
 - [Project proposal](Proposal)
 - [Project plan](Project-Plan)
 - [QA plan](QA-Plan)
 - [Software development methodology](SDM)
 - [Glossary](Glossary)
+
 ---
 
 **Process impact:** Based on the project plan and the worksheet below,

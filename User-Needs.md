@@ -1,13 +1,17 @@
 ##### Project
+
 ::[PROJECT-NAME](Home)
 
-##### Attached worksheets:
+##### Attached worksheets
+
 - User needs > [Interview notes](interview-notes.html)
 
 ##### Related Documents
+
 - [Project proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
 - [Software requirements specification](SRS)
 - [Glossary](Glossary)
+
 ---
 
 **Process impact:** The statement of user needs documents and explains
@@ -59,6 +63,7 @@ fun with the least effort. This website must be familiar to players
 who have used other sites, but it must also be better.
 
 #### What is the system's physical environment?
+
 :: This system is a web server that will run on a machine in a
 co-located data center with 24x7 monitoring, UPS,
 air-conditioning, etc. Users of this system are typically at
@@ -154,18 +159,23 @@ communication took place via email, link to it in the archive or paste
 it here.*
 
 #### ::DATE, INTERVIEWEE
+
 ::[interview with INTERVIEWEE](interview-notes.html)
 
-#### ::DATE, INTERVIEWEE
+#### ::DATE-1, INTERVIEWEE
+
 ::NOTES FROM INTERVIEW...(pasted here)
 
-#### ::DATE, INTERVIEWEE
+#### ::DATE-2, INTERVIEWEE
+
 ::NOTES FROM INTERVIEW...(pasted here)
 
-#### ::DATE, PARTICIPANTS
+#### ::DATE-3, PARTICIPANTS
+
 ::NOTES FROM BRAINSTORMING SESSION...(pasted here)
 
-#### ::DATE, PARTICIPANTS
+#### ::DATE-4, PARTICIPANTS
+
 ::[email from INTERVIEWEE](LINK-TO-ARCHIVE)
 
 ### User Stories
@@ -179,6 +189,7 @@ assumptions about details of the system, instead focus on the users.
 Note the source of each user story.*
 
 #### ::invited-to-join
+
 :: John has gotten pretty good at SuperShooter by playing on public
 servers about 8 hours a week for the last 3 weeks. John has chatted
 with Bob about strategies and they have enjoyed some duels. Bob is a
@@ -187,18 +198,22 @@ private server Friday nights. Bob invites John to visit the RedDawn
 website and join. (Source: [INTERVIEWEE](interview-notes.html))
 
 #### finding-the-tournament
+
 :: Bob is visiting his friend. He tries to use his friend's computer to
 log onto the RedDawn SuperShooter tournament. But, he does not
 remember the exact name of the server. So, he visits the RedDawn
 clan website to find that information. (Source: PERSON-NAME)
 
-#### STORYNAME1
+#### STORY-NAME-1
+
 :: PARAGRAPH
 
-#### STORYNAME2
+#### STORY-NAME-2
+
 :: PARAGRAPH
 
-#### STORYNAME3
+#### STORY-NAME-3
+
 :: PARAGRAPH
 
 ### Performance and Capacity Needs

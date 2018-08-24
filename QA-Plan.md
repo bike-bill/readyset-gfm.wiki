@@ -3,23 +3,28 @@ questions. In cases where multiple answers are already written, delete
 those answers that do not apply.*
 
 ##### Project
+
 ::[PROJECT-NAME](Home)
 
 ##### Internal Release Number:
+
 ::X.Y.Z
 
 ##### Release Audience:
+
 - ::General availability release ||
 - ::Customer-specific release: CUSTOMER(S) ||
 - ::Developer release (Internal usage only) ||
 - ::Early access release (Controlled external access)
 
 ##### Attached Worksheets:
+
 - QA plan > [Review meeting notes](Review-Meeting-Notes)
 - QA plan > [System test case suite](Test-Suite)
 - QA plan > [System test runs](Test-Run-Suite)
 
 ##### Related Documents
+
 - [Software Requirements Specification](SRS)
 - [Design](Design)
 - [Project plan](Project-Plan)
@@ -76,6 +81,7 @@ on the following components and aspects:
 - ::FEATURE-2
 
 #### What is the summary of this plan?
+
 ::In this release we will continue to use development practices that
 support all of our quality goals, but we will focus on functional
 correctness and robustness. We will do that with the following major

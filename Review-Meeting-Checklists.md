@@ -1,14 +1,15 @@
 # Review Meeting Checklists
+
 ---
 
-### Checklists for Types of Artifacts
+## Checklists for Types of Artifacts
 
 - ::[Checklists for peer reviews](http://processimpact.com/pr_goodies.shtml) 
   by Karl E. Wiegers
 - ::[Checklists for UML design](http://www.modelingstyle.info/) 
   by Scott W. Ambler
 
-### Style Guides
+## Style Guides
 
 - ::[Sun's java style guide](http://java.sun.com/docs/codeconv/html/CodeConvTOC.doc.html)
 - ::[Sun's javadoc guide](http://java.sun.com/j2se/javadoc/writingdoccomments/)

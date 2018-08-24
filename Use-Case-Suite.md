@@ -1,10 +1,13 @@
 ##### Project
+
 ::[PROJECT-NAME](Home)
 
 ##### Internal Release Number
+
 ::X.Y.Z
 
 ##### Related Documents
+
 - [SRS](SRS) > Use Case Suite
 - [Project proposal](Proposal) > [User needs](User-Needs)
 - [SRS](SRS) > [Feature set](Feature-Set)
@@ -12,6 +15,7 @@
 - ::LINK TO USE CASE DIAGRAM
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
+
 ---
 
 **Process impact:** A use case suite is simply a table of contents for
@@ -53,8 +57,7 @@ cases, explicitly mark it "N/A". Otherwise, mark it "TODO".*
   - ::[UC-20](Use-Cases#UC-20) Enroll in course
   - ::[UC-21](Use-Cases#UC-21) Drop course
 - ::Scalability and availability
-  - ::N/A: These features are completely automated and internal, users
-    never interact with them
+  - ::N/A: These features are completely automated and internal, users never interact with them
 - ::Facilities management
   - ::[UC-30](Use-Cases#UC-30) View room description
   - ::[UC-31](Use-Cases#UC-31) Assign course to room

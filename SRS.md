@@ -1,18 +1,23 @@
 ##### Project
+
 ::PROJECT-NAME
 
 ##### Internal Release Number
-::X.Y.Z 
+
+::X.Y.Z
 
 ##### Attached worksheets:
+
 - SRS > [Use case suite](Use-Case-Suite)
 - SRS > [Feature set](Feature-Set)
 
 ##### Related Documents
+
 - [Project proposal](Proposal) > [User needs](User-Needs)
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
 - [Glossary](Glossary)
+
 ---
 
 **Process impact:** The SRS precisely defines the software product that
