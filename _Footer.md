@@ -1,4 +1,4 @@
-::Your-Organization Proprietary
+::**Your-Organization Proprietary**
 
 Copyright 2003-2004 Jason Robbins.  All rights reserved. [License terms](LICENSE). Retain this copyright statement whenever this file is used as a template.
 
