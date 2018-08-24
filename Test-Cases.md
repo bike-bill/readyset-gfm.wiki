@@ -61,7 +61,7 @@ test@user@nospam.com, empty}
 **Purpose:**
 
 ::Test that a user who has been locked out by a moderator, cannot
-log in, They should see a message indicating that they were locked
+log in, They should see a messagaddede indicating that they were locked
 out.
 
 **Prerequisite:**
@@ -88,6 +88,8 @@ out.
 **Notes and Questions:**
 
 - ::Does this work without browser cookies?
+
+---
 
 ### unique-test-case-id1: Test Case Title
 
@@ -179,6 +181,8 @@ values are written in set notation, one per line. E.g.:
 - ::NOTE
 - ::QUESTION
 
+---
+
 ### unique-test-case-id3: Test Case Title
 
 **Purpose:**
@@ -268,6 +272,8 @@ values are written in set notation, one per line. E.g.:
 
 - ::NOTE
 - ::QUESTION
+
+---
 
 ### unique-test-case-id5: Test Case Title
 
