@@ -123,5 +123,5 @@
 
 - [Download template archive](http://readyset.tigris.org/servlets/ProjectDocumentList), or
 - Use CVS to [check out](http://readyset.tigris.org/servlets/ProjectSource) project
-  "readyset" or clone from [ReadySet GFM](https://github.com/bike-bill/readyset-gfm.wiki.git) 
+  "readyset" or clone from [ReadySet GFM](https://github.com/bike-bill/readyset-gfm.wiki) 
   on Github.
