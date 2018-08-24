@@ -53,6 +53,8 @@ Steps to carry out the test. See step formating rules below.
 - ::NOTE
 - ::QUESTION
 
+---
+
 ### Format of test steps
 
 Each step can be written very tersely using the following keywords:
