@@ -15,9 +15,9 @@ The test cases should be written in enough detail that they could be
 given to a new team member who would be able to quickly start to carry
 out the tests and find defects.
 
-### unique-test-case-id: Test Case Title
-
 ---
+
+### unique-test-case-id: Test Case Title
 
 **Purpose:**
 
