@@ -1,4 +1,4 @@
-TODO: Check for [words of wistom](https://github.com/bike-bill/readyset-gfm) for additional advice on this template.
+TODO: Check for [words of wisdom](https://github.com/bike-bill/readyset-gfm/wiki/Words-of-Wisdom) for additional advice on this template.
 
 ::**Your-Organization Proprietary**
 
