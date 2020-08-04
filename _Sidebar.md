@@ -2,4 +2,4 @@
 * [Summary](Summary)
 * [Project Plan](Project-Plan)
 * [Workflows](Workflows)
-* [Words of Wisdom](https://github.com/bike-bill/readyset-gfm/wiki/Words-of-Wisdom)
+* [Words of Wisdom](Words-of-Wisdom)
