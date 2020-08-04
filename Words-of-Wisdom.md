@@ -8,7 +8,7 @@ The following pages contain specific tips and advice on each template.
 
 ## Project kick-off
 
-* Project proposal
+* [Project proposal](https://github.com/bike-bill/readyset-gfm/wiki/Words-of-Wisdom:Proposal)
 * Target audience & benefits
 * User needs & stories
 * Interview notes
