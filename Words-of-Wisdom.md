@@ -1,7 +1,8 @@
+The original [ReadySET Pro](http://readysetpro.com) words of wisdom are [here](http://www.readysetpro.com/words-of-wisdom).
+
 # Template List
 
 ***
-
 
 The following pages contain specific tips and advice on each template.
 
