@@ -1,5 +1,7 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ### Mission and Scope
 
+<!-- markdownlint-disable-next-line MD036 -->
 *TODO: Answer these questions in your own words by filling in each*
 
 #### What problem does this project address?

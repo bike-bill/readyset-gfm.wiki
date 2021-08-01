@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 **Process impact:** This file as a dictionary of standard terms defined
 as they are used across projects. Individual projects should not need to
 edit this file. Writing out the definitions of terms and acronyms here

@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::PROJECT-NAME
@@ -70,7 +71,7 @@ consider estimated effort and risk.*
 ### Features by Release and Risk
 
 - ::Release 1.0
-  - ::[F-00](Features#f-00_site_configurtion) Safe : Site configuration
+  - ::[F-00](Features#f-00_site_configuration) Safe : Site configuration
   - ::[F-01](Features#f-01_user_registration) Safe : User registration
   - ::[F-21](Features#f-21_feature_name) Safe : NAME OF FEATURE
   - ::[F-31](Features#f-31_feature_name) 1-Risk : NAME OF FEATURE

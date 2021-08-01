@@ -1,14 +1,19 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
+
 ::[PROJECT-NAME](Home)
 
-##### Release(s):
+##### Internal Release Number
+
 ::X.Y.Z
 
 ##### Related Documents
+
 - [Software Requirements Specification](SRS)
 - [Release notes](Release-Notes)
 - [FAQ](FAQ)
 - [Glossary](Glossary)
+
 ---
 
 **Process impact:** This document is a brief and fairly technical
@@ -198,11 +203,11 @@ Do these implementation notes provide enough information for operations engineer
 
 - ::Yes, these notes have been reviewed by the operations team and
   requested changes have been incorporated.
-- ::No, these notes only summarize parts of a larger 
-  [operations manual](LINK-TO-OPERTIONS-MANUAL).
+- ::No, these notes only summarize parts of a larger
+  [operations manual](LINK-TO-OPERATIONS-MANUAL).
 - ::No, a member of the development team is available on-call whenever
-  the operations team may need help. This is listed in the 
-  [Resource Needs](Resource-Needs) document and in the 
+  the operations team may need help. This is listed in the
+  [Resource Needs](Resource-Needs) document and in the
   [on-call schedule](LINK-TO-ON-CALL-SCHEDULE).
 
 Have these implementation notes been communicated to the operations and development teams and other stakeholders?
@@ -210,6 +215,6 @@ Have these implementation notes been communicated to the operations and developm
 - ::Yes, everyone has had a chance to review them. Feedback is welcome.
 - ::Yes, it has been posted to the project website.
 - ::No, some developers or operations engineers are not aware of
-  this document. This is a risk that is noted in the 
-  [Risk Management](Project-Plan#risk-management) section of the 
+  this document. This is a risk that is noted in the
+  [Risk Management](Project-Plan#risk-management) section of the
   [Project Plan](Project-Plan).
