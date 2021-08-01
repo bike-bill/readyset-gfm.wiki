@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 *TODO: This template is not done yet. Feel free to contribute your ideas.*
 
 This document defines the artifacts the team creates during your software
@@ -9,8 +10,8 @@ the software development workflow.
 
 | Read By \ Written By   | Everyone        | Project Manager | Product Manager | Dev Team | QA Team | Tech Writer | Tech Support | Operations | Sales |
 |------------------------|-----------------|-----------------|-----------------|----------|---------|-------------|--------------|------------|-------|
-| ::Everyone             | [SDM](SDM)      |                 |                 |          |         |             |              |            |       |
-| ::Project Manager      |                 |                 |                 |          |         |             |              |            |       |
+| ::Everyone             | (Release-Checklist),[SDM](SDM)      |                 |                 |          |         |             |              |            |       |
+| ::Project Manager      | (Status-Report)                |                 |                 |          |         |             |              |            |       |
 | ::Dev Team             |                 |                 |                 |          |         |             |              |            |       |
 | ::QA Team              |                 |                 |                 |          |         |             |              |            |       |
 | ::Tech Writer          |                 |                 |                 |          |         |             |              |            |       |
