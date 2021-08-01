@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::PROJECT-NAME
@@ -51,7 +52,7 @@ made from other documents, issues, and email messages.*
 ### C-01: COMPONENT NAME
 
 **Description:**
- 
+
 ::DESCRIPTION
 
 **Environmental Constraints:**

@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::PROJECT-NAME
@@ -49,5 +50,5 @@ How well do these mechanisms support the achievement of your goals?
 
 ::Yes, everyone understands. Feedback is welcome.
 
-::No, this is a risk that is noted in the 
+::No, this is a risk that is noted in the
 [Risk Management](Project-Plan#Risk-Management) section.

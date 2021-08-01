@@ -10,8 +10,8 @@ the software development workflow.
 
 | Read By \ Written By   | Everyone        | Project Manager | Product Manager | Dev Team | QA Team | Tech Writer | Tech Support | Operations | Sales |
 |------------------------|-----------------|-----------------|-----------------|----------|---------|-------------|--------------|------------|-------|
-| ::Everyone             | (Release-Checklist),[SDM](SDM)      |                 |                 |          |         |             |              |            |       |
-| ::Project Manager      | (Status-Report)                |                 |                 |          |         |             |              |            |       |
+| ::Everyone             | [Release-Checklist],[SDM](SDM)      |                 |                 |          |         |             |              |            |       |
+| ::Project Manager      | [Status-Report]                |                 |                 |          |         |             |              |            |       |
 | ::Dev Team             |                 |                 |                 |          |         |             |              |            |       |
 | ::QA Team              |                 |                 |                 |          |         |             |              |            |       |
 | ::Tech Writer          |                 |                 |                 |          |         |             |              |            |       |

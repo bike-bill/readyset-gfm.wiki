@@ -1,10 +1,14 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
+
 ::PROJECT-NAME
 
 ##### Internal Release Number
+
 ::X.Y.Z
 
 ##### Related Documents
+
 - [Design](Design) > Design Persistence
 - ::LINKS TO RELEVANT STANDARDS
 - ::LINKS TO OTHER DOCUMENTS
@@ -17,6 +21,7 @@
 features. Some example text is provided. Add or delete text as needed.*
 
 #### What are the most important facts that a developer should know about persistent data storage in this system?
+
 ::PARAGRAPH OR BULLETS
 
 #### What are the ranked goals for persistence in this system?

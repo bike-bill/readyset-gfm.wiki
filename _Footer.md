@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 **TODO:** Check for [words of wisdom](Words-of-Wisdom) for additional advice on this template.
 
 ::**Your-Organization Proprietary**
