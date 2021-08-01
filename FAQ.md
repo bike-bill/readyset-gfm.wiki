@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 *TODO: Answer these common questions. Some sample answers are provided
 for you. Add new questions and new sections to fit the needs of your
 users.*
@@ -62,45 +63,44 @@ OSX, Linux.
 
 ### SECTION NAME
 
-#### ::QUESTION?
+#### ::QUESTION-1?
 
 ::ANSWER.
 
-#### ::QUESTION?
+#### ::QUESTION-2?
 
 ::ANSWER.
 
-#### ::QUESTION?
+#### ::QUESTION-3?
 
 ::ANSWER.
 
-#### ::QUESTION?
+#### ::QUESTION-4?
 
 ::ANSWER.
 
 ### Troubleshooting
 
-#### ::I see an error message "ERROR-MESSAGE". What's wrong?
+#### I see an error message "::ERROR-MESSAGE". What's wrong?
 
 ::ANSWER.
 
-#### ::I can't do COMMON-TASK. What's wrong?
+#### I can't do ::COMMON-TASK. What's wrong?
 
 ::ANSWER.
 
 ### Other Questions
 
-
-#### ::My question is not on this page. How do I find the answer?
+#### My question is not on this page. How do I find the answer?
 
 ::First read the [user guide](user-guide) and other
 on-line help. Your question may have already been asked and
-answered, to find it: search the project [mail archives](#) and
-[issue tracking system](#). If you still don't find it, you can ask
-the question on the [users' mailing list](#) or the [developers'
-mailing list](#) or you can [enter an issue](#).
+answered, to find it: search the project [mail archives](::tbd) and
+[issue tracking system](::tbd). If you still don't find it, you can ask
+the question on the [users' mailing list](::tbd) or the [developers'
+mailing list](::tbd) or you can [enter an issue](::tbd).
 
-#### ::Where should I send comments on this FAQ?
+#### Where should I send comments on this FAQ?
 
-::You can write to [EMAIL-ADDRESS](mailto:#) or any of the developers
-on the [developers' mailing list](mailto:#).
+::You can write to [EMAIL-ADDRESS](::mailto:#) or any of the developers
+on the [developers' mailing list](::mailto:#).
