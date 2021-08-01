@@ -1,3 +1,5 @@
+
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::[PROJECT-NAME](Home)
@@ -30,8 +32,8 @@
 
 ### Documents and Code Reviewed at this Meeting
 
-- ::[Feature list section of requirements](#)
-- ::[Multi-user section of requirements](#)
+- ::[Feature list section of requirements](#tbd)
+- ::[Multi-user section of requirements](#tbd)
 - ::[Hello.java](/source/browse/PROJECT-NAME/src/Hello.java)
 - ::[HelloStream.java](/source/browse/PROJECT-NAME/src/HelloStream.java)
 - ::[HelloPanel.java](/source/browse/PROJECT-NAME/src/HelloPanel.java)

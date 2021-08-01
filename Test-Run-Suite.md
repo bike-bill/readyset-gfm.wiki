@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::[PROJECT-NAME](Home)
@@ -26,7 +27,7 @@ assess risk, and focus ongoing testing efforts.
 
 - *Review the [target audience](Target-and-Benefits),
   [environmental requirements](SRS#environmental), and [possible
-  deployments](Design-Architecturel#deployment) to understand the
+  deployments](Design-Architecture#deployment) to understand the
   set of possible system configurations that could be tested.*
 - *Use a table or list to describe that set of possible configurations.
   Mark each possibility with Pending, N/A, or Waived.*

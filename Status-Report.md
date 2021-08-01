@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 *TODO: Copy this file for each status report. Fill in the information
 below. Email a notification to stakeholders when this report is made
 available.*
@@ -25,29 +26,29 @@ examples are given, you should select/edit only one.*
 - ::Change Since Last Report: Slipped 2 days
 - ::Change Since Last Report: Saved 4 days
 
-##### Open Issues (needing development):
+##### Open Issues (needing development)
 
 - ::[17 defects](ISSUE-TRACKER-QUERY)
-- ::[8 enhancements](#)
+- ::[8 enhancements](#tbd)
 
-##### Resolved Issues (pending verification):
+##### Resolved Issues (pending verification)
 
-- ::[0 defects](#)
-- ::[2 enhancements](#)
+- ::[0 defects](#tbd)
+- ::[2 enhancements](#tbd)
 
-##### Closed Issues:
+##### Closed Issues
 
-- ::[34 defects](#)
-- ::[3 enhancements](#)
+- ::[34 defects](#tbd)
+- ::[3 enhancements](#tbd)
 
-##### Resources used this period:
+##### Resources used this period
 
 - ::PERSON-NAME: 18 hours.
 - ::PERSON-NAME: 15 hours.
 - ::PERSON-NAME: 10 hours.
 - ::PERSON-NAME: 12 hours.
 
-##### Status Summary:
+##### Status Summary
 
 - ::Project completed. This is the final status report.
 - ::Low risk. Project on track.
@@ -110,7 +111,7 @@ possible.*
 
 - ::Fix [issue 130](ISSUE-TRACKER-URL)
 - ::Fix [issue 133](ISSUE-TRACKER-URL)
-- ::Verify [issue 102](ISSUE-TRACKER-URL), [issue 103](ISSUE-TRACKER-URL), 
+- ::Verify [issue 102](ISSUE-TRACKER-URL), [issue 103](ISSUE-TRACKER-URL),
     [issue 107](ISSUE-TRACKER-URL), and [issue 109](ISSUE-TRACKER-URL)
 - ::Conduct regular team meeting: Tuesday, 1 hour
 - ::Conduct review meeting: Wednesday, 2 hours

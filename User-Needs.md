@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::[PROJECT-NAME](Home)
@@ -44,7 +45,7 @@ will be hyper-linked from here.
 ### Environment
 
 *TODO: Briefly describe various aspects of the environment where the
-software will be used. Describe the environment as it *is* or *will be*,
+software will be used. Describe the environment as it \*is\* or \*will be\*,
 not what you would wish it to become. The text below gives a few
 examples.*
 
@@ -182,7 +183,7 @@ it here.*
 
 *TODO: Write brief user stories to explain how various actors would
 interact with the system (directly and indirectly) to accomplish a
-real-world goal. User stories are *not* use cases: user stories are
+real-world goal. User stories are \*not\* use cases: user stories are
 brief (3-5 sentences) paragraphs that describe one specific scenario in
 concrete terms. In this description of user needs, do not make
 assumptions about details of the system, instead focus on the users.

@@ -1,4 +1,4 @@
-
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Related Documents
 
 - [QA Plan](QA-Plan) > [Test Suite](Test-Suite) > Test Case Format

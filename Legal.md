@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::[PROJECT-NAME](Home)
@@ -6,14 +7,14 @@
 
 ::X.Y.Z
 
-##### Release Audience:
+##### Release Audience
 
 - ::General availability release ||
 - ::Customer-specific release: CUSTOMER(S) ||
 - ::Developer release (Internal usage only) ||
 - ::Early access release (Controlled external access)
 
-##### Intended Product License:
+##### Intended Product License
 
 ::Commercial license
 

@@ -1,5 +1,4 @@
-##### Project
-
+<!-- markdownlint-disable-next-line MD041 -->##### Project
 ::[PROJECT-NAME](Home)
 
 ##### Internal Release Number

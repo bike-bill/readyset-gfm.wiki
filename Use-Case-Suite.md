@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::[PROJECT-NAME](Home)
@@ -30,9 +32,9 @@ visible blanks on this page if you are missing use cases. E.g., see
 "Scalability and availability". Choose one or more of the organizations
 show below.*
 
-*TIP: Refer back to the user stories in your [user needs](User-Needs) 
-document. Use them for ideas and make sure that you cover all of them. 
-Remember that use cases are more precise than user stories, and there 
+*TIP: Refer back to the user stories in your [user needs](User-Needs)
+document. Use them for ideas and make sure that you cover all of them.
+Remember that use cases are more precise than user stories, and there
 may be several use cases for a given user story.*
 
 *TIP: The use case suite can be organized into nested lists according to

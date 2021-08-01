@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::[PROJECT-NAME](Home)
@@ -187,8 +188,8 @@ values are written in set notation, one per line. E.g.:
 
 **Purpose:**
 
-::Short sentence or two about the aspect of the system is 
-being tested. If this gets too long, break the test case 
+::Short sentence or two about the aspect of the system is
+being tested. If this gets too long, break the test case
 up or put more information into the feature descriptions.
 
 **Prerequisite:**

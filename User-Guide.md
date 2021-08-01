@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 *TODO: Fill in information on this product. Make sure to use the
 **product** name and **external** release number, not internal
 information.*
@@ -16,7 +17,7 @@ information.*
 
 ##### Customer Support
 
-::For more information or support, please visit our 
+::For more information or support, please visit our
 [website](http://www.COMPANY.com/products/PRODUCT-NAME/) or email
 us at <support@COMPANY.com>
 

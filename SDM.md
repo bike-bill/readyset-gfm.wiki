@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 *TODO: This template is not done yet. Feel free to contribute your ideas.*
 
 A Software Development Methodology is always specific to a given

@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::PROJECT-NAME
@@ -6,7 +7,7 @@
 
 ::X.Y.Z
 
-##### Attached worksheets:
+##### Attached worksheets
 
 - SRS > [Use case suite](Use-Case-Suite)
 - SRS > [Feature set](Feature-Set)
@@ -249,8 +250,8 @@ Details:
 
 - ::The system will store all data in a standard SQL database, where
   it can be accessed by other programs.
-- ::The system will store all data in an XML file, using a 
+- ::The system will store all data in an XML file, using a
   [standard DTD](LINK-TO-STANDARD).
-- ::The system will read and write valid .XYZ files used by 
+- ::The system will read and write valid .XYZ files used by
   OTHER APPLICATION
 - ::DETAIL

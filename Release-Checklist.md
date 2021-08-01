@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 *TODO: For each release, copy this file and fill in answers to the
 questions. In cases where multiple answers are already written, delete
 those answers that do not apply.*

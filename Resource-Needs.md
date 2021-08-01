@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::[PROJECT-NAME](Home)
@@ -6,7 +7,7 @@
 
 ::X.Y.Z
 
-##### Project Time-frame:
+##### Project Time-frame
 
 ::START-DATE - END-DATE
 

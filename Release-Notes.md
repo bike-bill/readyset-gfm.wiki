@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 *TODO: For each release, copy this file and fill in the needed
 information.*
 
@@ -6,11 +7,11 @@ number, not internal information.*
 
 ##### Product
 
-::[PRODUCT-NAME](http://www.COMPANY.com/products/PRODUCT-NAME/)                                   
+::[PRODUCT-NAME](http://www.COMPANY.com/products/PRODUCT-NAME/)
 
 ##### Release Number
 
-::X.Y.Z                                                                                           
+::X.Y.Z
 
 ##### Release Date
 
@@ -18,8 +19,8 @@ number, not internal information.*
 
 ##### Customer Support
 
-::For more information or support, please visit our 
-[website](http://www.COMPANY.com/products/PRODUCT-NAME/) or email us 
+::For more information or support, please visit our
+[website](http://www.COMPANY.com/products/PRODUCT-NAME/) or email us
 at <support@COMPANY.com>
 
 ---
@@ -149,13 +150,13 @@ prior to generating the report, if you notice that they are incorrect.
 You may exclude or summarize changes that might give away valuable
 proprietary information.*
 
-- ::FIX [09823](#) Screen frozen when caps-lock is on
-- ::FIX [09912](#) Static heard while downloading
-- ::FIX [10923](#) Repeat-mode cannot play more than 99 times
-- ::ENHANCEMENT [08237](#) Scratch DJ-mode
-- ::ENHANCEMENT [08238](#) Chill DJ-mode
-- ::ENHANCEMENT [08259](#) Retro stereo-mode
-- ::ENHANCEMENT [10202](#) Techno-mode
+- ::FIX [09823](#tbd) Screen frozen when caps-lock is on
+- ::FIX [09912](#tbd) Static heard while downloading
+- ::FIX [10923](#tbd) Repeat-mode cannot play more than 99 times
+- ::ENHANCEMENT [08237](#tbd) Scratch DJ-mode
+- ::ENHANCEMENT [08238](#tbd) Chill DJ-mode
+- ::ENHANCEMENT [08259](#tbd) Retro stereo-mode
+- ::ENHANCEMENT [10202](#tbd) Techno-mode
 
 ### Known Problems and Workarounds
 
@@ -164,11 +165,11 @@ defects discovered in this release, or in previous releases that are
 still not resolved. Include information on workarounds from the issues.
 Otherwise, same as above.*
 
-- ::DEFECT [07293](#) Player skips on very loud playback.
+- ::DEFECT [07293](#tbd) Player skips on very loud playback.
   - ::WORKAROUND: Limit volume to settings 1 through 9.
-- ::DEFECT [10509](#) Cannot switch directly from random play mode to
+- ::DEFECT [10509](#tbd) Cannot switch directly from random play mode to
     Internet play-list.
-  - ::WORKAROUND: Switch to local play-list first. Click [here](#) for
+  - ::WORKAROUND: Switch to local play-list first. Click [here](#tbd) for
       detailed instructions.
-- ::DEFECT [10589](#) Static heard while booting
-- ::DEFECT [10944](#) Repeat-mode cannot play more than 999 times
+- ::DEFECT [10589](#tbd) Static heard while booting
+- ::DEFECT [10944](#tbd) Repeat-mode cannot play more than 999 times

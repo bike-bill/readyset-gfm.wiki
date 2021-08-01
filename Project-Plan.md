@@ -1,12 +1,13 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::[PROJECT-NAME](Home)
 
-##### Project Time-frame:
+##### Project Time-frame
 
 ::START-DATE - END-DATE
 
-##### Attached worksheets:
+##### Attached worksheets
 
 - Plan > [Resource Needs](Resource-Needs)
 

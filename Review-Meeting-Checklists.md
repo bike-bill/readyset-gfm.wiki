@@ -4,9 +4,9 @@
 
 ## Checklists for Types of Artifacts
 
-- ::[Checklists for peer reviews](http://processimpact.com/pr_goodies.shtml) 
+- ::[Checklists for peer reviews](http://processimpact.com/pr_goodies.shtml)
   by Karl E. Wiegers
-- ::[Checklists for UML design](http://www.modelingstyle.info/) 
+- ::[Checklists for UML design](http://www.modelingstyle.info/)
   by Scott W. Ambler
 
 ## Style Guides

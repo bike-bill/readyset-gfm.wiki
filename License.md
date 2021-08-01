@@ -1,4 +1,4 @@
-
+<!-- markdownlint-disable-next-line MD041 -->
 Do not modify or delete this file. This file describes the license under
 which you may use the ReadySET templates.
 
@@ -62,7 +62,7 @@ same license.
 
 No, but it would be very welcome. Even if you don't modify the
 templates, you can share your "words of wisdom". For more
-information on contributing, see the 
+information on contributing, see the
 [ReadySET home page](http://readyset.tigris.org/).
 
 #### ReadySET seems too good to be true. What is the catch? Why would anyone buy a commercial version?

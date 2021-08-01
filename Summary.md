@@ -1,6 +1,7 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ### Mission and Scope
 
-*TODO: Answer these questions in your own words. This is condensed 
+*TODO: Answer these questions in your own words. This is condensed
 from the project [Home](Home).*
 
 #### What problem does this project address?
@@ -35,7 +36,7 @@ functionality and a wider set of testers.
 ### Resources and schedule
 
 *TODO: Briefly describe the project resources and schedule. This is
-condensed from the [project plan](Project-Plan), [resource needs](Resource-Needs), 
+condensed from the [project plan](Project-Plan), [resource needs](Resource-Needs),
 and [legal issues](legal.html) documents.*
 
 #### What are the deadlines for this project?
@@ -66,10 +67,10 @@ and [legal issues](legal.html) documents.*
 
 ### Requirements
 
-*TODO: Briefly describe the most important system requirements. This is 
-condensed from the [user needs](User-Needs), 
-[interview notes](interview-notes.html), [SRS](SRS), 
-[use case suite](Use-Case-Suite), 
+*TODO: Briefly describe the most important system requirements. This is
+condensed from the [user needs](User-Needs),
+[interview notes](interview-notes.html), [SRS](SRS),
+[use case suite](Use-Case-Suite),
 and [feature set](Feature-Set) documents.*
 
 #### Who are the project stakeholders?
@@ -102,7 +103,7 @@ worksheets.*
 1. ::Correctness
    - ::This design correctly matches the
      given requirements.
-2. ::Feasibility 
+2. ::Feasibility
    - ::This design can be implemented and tested with the
      planned amount of time and effort.
 3. ::Understandability
@@ -207,18 +208,18 @@ Where is the user documentation?
 the team would not already know them. This is condensed from the
 [glossary](Glossary) documents.*
 
-##### ::TECHNICAL TERM 1
+#### ::TECHNICAL TERM 1
 
 ::DEFINITION
 
-##### ::TECHNICAL TERM 2
+#### ::TECHNICAL TERM 2
 
 ::DEFINITION
 
-##### ::TECHNICAL TERM 3
+#### ::TECHNICAL TERM 3
 
 ::DEFINITION
 
-##### ::TECHNICAL TERM 4
+#### ::TECHNICAL TERM 4
 
 ::DEFINITION

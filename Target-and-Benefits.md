@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::[PROJECT-NAME](Home)
@@ -33,7 +34,7 @@ examples. Delete them and answer in your own words.*
 
 ::Open source development tools for SQL database design.
 
-#### What is the target market for this product? Include specific defining characteristics.
+#### What is the target market for this product? Include specific defining characteristics?
 
 ::Experienced console game players age 13-35 who enjoy first-person
 shooter games with detailed character animation models and
@@ -43,22 +44,22 @@ cinematic segments.
 games, and other content to high-end phones and who are concerned
 about the potential for viruses.
 
-#### What is the size of the total available market? Cite references for facts.
+#### What is the size of the total available market? Cite references for facts?
 
-::10,000 users \[[magazine article](#)\].
+::10,000 users \[[magazine article](#tbd)\].
 
-::$10M, growing annually at 4% \[[industry analyst](#)\].
+::$10M, growing annually at 4% \[[industry analyst](#tbd)\].
 
 #### What are some other customer options or leading products that address the same needs?
 
-- ::[Competitor 1](#)
-- ::[Competitor 2](#)
-- ::[Do-it-yourself solutions](#)
+- ::[Competitor 1](#tbd)
+- ::[Competitor 2](#tbd)
+- ::[Do-it-yourself solutions](#tbd)
 
 #### Are there any known customers for this product?
 
-- ::[MegaCorp, corporate I.T. department](#)
-- ::[Worldwide Global Corporation](#)
+- ::[MegaCorp, corporate I.T. department](#tbd)
+- ::[Worldwide Global Corporation](#tbd)
 - ::Our own in-house application software developers and server
   operations team
 - ::Our own marketing, sales, and customer support departments
