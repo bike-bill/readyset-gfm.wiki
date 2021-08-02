@@ -40,9 +40,9 @@ assess risk, and focus ongoing testing efforts.
 
 | OS \ Browser   | IE                                       | Firefox                          | Safari                           | Chrome    | other   |
 |----------------|------------------------------------------|----------------------------------|----------------------------------|-----------|---------|
-| ::Windows      | ::[Passed](Test-Runs#TR-01)         | ::[Passed](Test-Runs#TR-02) | ::N/A                            | ::Pending | ::N/A   |
-| ::Linux        | ::N/A                                    | ::[Passed](Test-Runs#TR-03) | ::Pending                        | ::Pending | ::N/A   |
-| ::Mac          | ::[FAILED](Test-Runs#TR-10)         | ::Pending                        | ::[Passed](Test-Runs#TR-11) | ::Pending | ::N/A   |
+| ::Windows      | ::[Passed](Test-Runs#TR-01)              | ::[Passed](Test-Runs#TR-02)      | ::N/A                            | ::Pending | ::N/A   |
+| ::Linux        | ::N/A                                    | ::[Passed](Test-Runs#TR-03)      | ::Pending                        | ::Pending | ::N/A   |
+| ::Mac          | ::[FAILED](Test-Runs#TR-10)              | ::Pending                        | ::[Passed](Test-Runs#TR-11)      | ::Pending | ::N/A   |
 | ::iOS          | ::N/A                                    | ::N/A                            | ::Pending                        | ::N/A     | ::N/A   |
 | ::Android      | ::N/A                                    | ::N/A                            | ::Pending                        | ::Pending | ::N/A   |
 
