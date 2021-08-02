@@ -9,7 +9,7 @@ The following pages contain specific tips and advice on each template.
 ## Project kick-off
 
 * [Project proposal](Words-of-Wisdom-Proposal)
-* Target audience & benefits
+* [Target audience & benefits](Words-of-Wisdom-Target-and-Benefits)
 * User needs & stories
 * Interview notes
 * [All-in-one project summary](Words-of-Wisdom-All-in-One-Project-Summary)
