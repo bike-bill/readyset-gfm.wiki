@@ -12,7 +12,7 @@ The following pages contain specific tips and advice on each template.
 * Target audience & benefits
 * User needs & stories
 * Interview notes
-* All-in-one project summary
+* [All-in-one project summary](Words-of-Wisdom-All-in-One-Project-Summary)
 
 ## Project Reference Information
 
