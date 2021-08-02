@@ -10,15 +10,15 @@ The following pages contain specific tips and advice on each template.
 
 * [Project proposal](Words-of-Wisdom-Proposal)
 * [Target audience & benefits](Words-of-Wisdom-Target-and-Benefits)
-* User needs & stories
-* Interview notes
+* [User needs & stories](Words-of-Wisdom-User-Needs-and-Stories)
+* [Interview notes](Words-of-Wisdom-Interview-Notes)
 * [All-in-one project summary](Words-of-Wisdom-All-in-One-Project-Summary)
 
 ## Project Reference Information
 
-* Project overview
-* Glossary / Data dictionary
-* Software development method
+* [Project overview](Words-of-Wisdom-Project-Overview)
+* [Glossary / Data dictionary](Words-of-Wisdom-Glossary-and-Data-Dictionary)
+* [Software development method](Words-of-Wisdom-Software-Development-Method)
 
 ## System requirements
 
