@@ -16,7 +16,7 @@ Use the interview checklist document to help plan these questions. Use the inter
 
 ### Action Items
 
-Note any action items that result from this interview. These include following up to answer questions that could not be answered during the interview. Make sure to 
+Note any action items that result from this interview. These include following up to answer questions that could not be answered during the interview. Make sure to
 track any actions items in your issue tracking tool.
 
 ### Other Interview Notes
