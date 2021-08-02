@@ -5,6 +5,7 @@
 ### What are the business problem, scope, and goal of this project?
 
 Normally, the project idea is described in the proposal. This document simply links to it.
+
 Customization: if you are not using the propsal template, copy and paste relevant prompts and sample answers from that template here and remove the link.
 
 ### Who will sponsor, manage, and lead the project?
@@ -65,6 +66,7 @@ List the deliverables that will be produced during this release cycle. Include b
 ### Schedule for this Release
 
 Use this grid to plan the number of hours needed for each task in each week. Keep in mind the dependencies between tasks and the availability of each resource.
+
 Customization: you may wish to use a spreadsheet or MS project plan instead of this table. In that case, you may still find the reusable sample text useful in that format.
 
 ### Risk Management

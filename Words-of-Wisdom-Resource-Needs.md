@@ -1,11 +1,19 @@
 # Resource Needs
 
-Line-by-line Instructions
-Project Time-frame
+## Line-by-line Instructions
+
+### Project Time-frame
+
 INSTRUCTIONS
-Human Resource Needs
+
+### Human Resource Needs
+
 INSTRUCTIONS
-Capital Needs
+
+### Capital Needs
+
 INSTRUCTIONS
-Resource Needs Checklist
+
+### Resource Needs Checklist
+
 INSTRUCTIONS
