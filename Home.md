@@ -1,4 +1,6 @@
 <!-- markdownlint-disable-next-line MD041 -->
+## Project Overview
+
 ### Mission and Scope
 
 <!-- markdownlint-disable-next-line MD036 -->
