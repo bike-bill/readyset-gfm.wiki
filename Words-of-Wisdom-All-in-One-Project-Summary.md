@@ -60,7 +60,7 @@ Link to UML design documents or other design documents. Consider the detailed de
 
 ### What are your ranked quality goals?
 
-Think about the importance of each of the sample quality goals to your project. Add, delete, or edit them to fit your project. Order them from most important to 
+Think about the importance of each of the sample quality goals to your project. Add, delete, or edit them to fit your project. Order them from most important to
 least important. Explicitly setting the quality goals will help you in making and evaluating QA decisions.
 
 ### What QA activities will you use?
