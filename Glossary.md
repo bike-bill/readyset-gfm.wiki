@@ -96,7 +96,7 @@ credits needed?
 
 ### T
 
-#### ::Term1D-DIAGRAM
+#### ::Term1
 
 ::Definition1
 

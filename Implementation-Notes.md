@@ -156,7 +156,7 @@ engineers when the system is being run in an ASP production environment._
 
 1. ::STEP 1
 2. ::STEP 2
-3. ::STEP 3D-DIAGRAM
+3. ::STEP 3
 
 #### Reload Config Files
 

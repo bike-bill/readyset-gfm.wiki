@@ -7,7 +7,7 @@ helps keep other documents more concise and easy to edit. Check the
 updates.
 
 <!-- markdownlint-disable-next-line link-fragments -->
-Jump to: [General](#general-terms) | [Computer science & technology](#computer-science-and-technology-terms) | [Process](#process-terms) | [Software development tools](#development-tool-terms) | [Requirements](#requirements-terms) | [Design](#design-terms) | [Design goals terms](#desigD-DIAGRAMn-goals-terms) | [QA terms](#qa-terms) | [QA goals terms](#qa-goals-terms) | [Additional terms](#additional-standard-terms)| [Project terms](Glossary)
+Jump to: [General](#general-terms) | [Computer science & technology](#computer-science-and-technology-terms) | [Process](#process-terms) | [Software development tools](#development-tool-terms) | [Requirements](#requirements-terms) | [Design](#design-terms) | [Design goals terms](#design-goals-terms) | [QA terms](#qa-terms) | [QA goals terms](#qa-goals-terms) | [Additional terms](#additional-standard-terms)| [Project terms](Glossary)
 
 ## General Terms
 
@@ -91,7 +91,7 @@ server in order to invoke an operation on the server-side.
 
 ### Change Control Board (CCB)
 
-A group of people who review proposed changes toD-DIAGRAM the project
+A group of people who review proposed changes to the project
 requirements and/or source code to accept or reject changes in each
 particular release. Proposed changes are usually rejected if they
 introduce too much risk or would trigger additional effort (e.g.,
@@ -387,10 +387,9 @@ this document.
 
 Is the data in the system a true representation of the real world?
 Any system that contains initial data or gathers data about the real
-D-DIAGRAM
-D-DIAGRAM
-D-DIAGRAM
-D-DIAGRAM
+world should be sure that the data is factually correct. E.g., a tax
+preparation program should embody correct and up-to-date facts about
+tax law.
 
 ### Usability > Understandability and Readability
 
