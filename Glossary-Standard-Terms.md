@@ -3,7 +3,7 @@
 as they are used across projects. Individual projects should not need to
 edit this file. Writing out the definitions of terms and acronyms here
 helps keep other documents more concise and easy to edit. Check the
-[ReadySET glossary](http://readyset.tigris.org/templates/glossary-std.html) for
+[ReadySET glossary](https://web.archive.org/web/20200702035436/http://readyset.tigris.org/templates/glossary-std.html) for
 updates.
 
 <!-- markdownlint-disable-next-line link-fragments -->
