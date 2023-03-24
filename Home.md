@@ -1,11 +1,9 @@
 <!-- markdownlint-disable-next-line first-line-h1 -->
-
 ## Project Overview
 
 ### Mission and Scope
 
 <!-- markdownlint-disable-next-line no-emphasis-as-header -->
-
 _TODO: Answer these questions in your own words by filling in each_
 
 #### What problem does this project address?
@@ -22,7 +20,7 @@ _TODO: Answer these questions in your own words by filling in each_
 
 #### What development methodology is being used?
 
-::See our [software development methodology](sdm) document.
+::See our [software development methodology](SDM) document.
 
 #### Where should a new team member start?
 
