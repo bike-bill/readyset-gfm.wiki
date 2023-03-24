@@ -1,4 +1,5 @@
-<!-- markdownlint-disable-next-line MD041 -->
+<!-- markdownlint-disable-next-line first-line-h1 -->
+
 ##### Related Documents
 
 - [QA Plan](QA-Plan) > [Test Suite](Test-Suite) > Test Case Format
@@ -29,7 +30,7 @@ Assumptions that must be met before the test case can be run. E.g., &quot;logged
 
 **Test Data:**
 
-List of variables and their possible values used in the test case. You can list specific values or describe value ranges. The test case should be performed once for each *combination* of values. These values are written in set notation, one per line. E.g.:
+List of variables and their possible values used in the test case. You can list specific values or describe value ranges. The test case should be performed once for each _combination_ of values. These values are written in set notation, one per line. E.g.:
 
 - ::loginID = {Valid loginID, invalid loginID, valid email, invalid email, empty}
 - ::password = {valid, invalid, empty}
@@ -123,8 +124,8 @@ the end of the test case.
 steps of the named test case and then continue on to the next step
 of this test case.
 
-*Every test case must include a verify step at the end so that the
+_Every test case must include a verify step at the end so that the
 expected output is very clear. A test case can have multiple verify
 steps in the middle or at the end. Having multiple verify steps can be
 useful if you want a smaller number of long tests rather than a large
-number of short tests.*
+number of short tests._

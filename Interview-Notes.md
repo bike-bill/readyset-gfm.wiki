@@ -1,4 +1,5 @@
-<!-- markdownlint-disable-next-line MD041 -->
+<!-- markdownlint-disable-next-line first-line-h1 -->
+
 ##### Project
 
 ::[PROJECT-NAME](Home)
@@ -27,9 +28,9 @@
 
 ---
 
-*TODO: Copy this file once for each interview. Fill in the details. Link
+_TODO: Copy this file once for each interview. Fill in the details. Link
 to this file from the "Notes from Interviews and Brainstorming" section
-of user-needs.md.*
+of user-needs.md._
 
 **Process impact:** Planning questions for interviews with stakeholders
 is key to effective requirements gathering. Good requirements are needed
@@ -39,9 +40,9 @@ documentation on [user needs](User-Needs) are referred to when the
 
 ### Interview Questions and Answers
 
-*TODO: Before the interview, plan the questions you will ask. Afterwords,
+_TODO: Before the interview, plan the questions you will ask. Afterwords,
 type up the answers you received and any additional questions and
-answers, and any new follow-up questions.*
+answers, and any new follow-up questions._
 
 #### ::How did you learn about the need for this product?
 
@@ -77,8 +78,8 @@ answers, and any new follow-up questions.*
 
 ### New Questions and Action Items
 
-*TODO: Often early interviews will raise more questions than they answer.
-Note these new questions and what you must do to find the answer.*
+_TODO: Often early interviews will raise more questions than they answer.
+Note these new questions and what you must do to find the answer._
 
 - ::Can we do X?
 - ::Do we support Y?
@@ -88,11 +89,11 @@ Note these new questions and what you must do to find the answer.*
 
 ### Other Interview Notes
 
-*TODO: Note anything else that came out of the interview, either
+_TODO: Note anything else that came out of the interview, either
 explicitly or implicitly. Remember to confirm things that you picked up
 implicitly if there is any doubt. E.g., make a note if the interviewee
 uses an unusual meaning for a certain term. Add links to any documents
-provided to you by the interviewee.*
+provided to you by the interviewee._
 
 - ::NOTE
 - ::NOTE

@@ -1,4 +1,5 @@
-<!-- markdownlint-disable-next-line MD041 -->
+<!-- markdownlint-disable-next-line first-line-h1 -->
+
 ##### Project
 
 ::[PROJECT-NAME](Home)
@@ -30,14 +31,14 @@
 this release. Failure to carefully consider these issues may put the
 development organization at risk for legal action.
 
-*TODO: Fill in the information above and below. Add or remove rows as
+_TODO: Fill in the information above and below. Add or remove rows as
 needed. Use the worksheet to help identify legal issues. Seek
-professional counsel for review as needed.*
+professional counsel for review as needed._
 
 ### Ownership of Intellectual Property
 
 | Component                  | Owner        | License              | Status                                        | Comments                                                       |
-|----------------------------|--------------|----------------------|-----------------------------------------------|----------------------------------------------------------------|
+| -------------------------- | ------------ | -------------------- | --------------------------------------------- | -------------------------------------------------------------- |
 | ::Product name             | ::Us         | ::Trademark          | ::Registration pending                        | ::We must use "(TM)", not "(R)"                                |
 | ::Database                 | ::VENDOR     | ::Commercial license | ::In compliance, paid normal fee              | ::Limits us to 2 CPUs/server                                   |
 | ::Encryption library       | ::VENDOR     | ::Commercial license | ::In compliance, signed partnership agreement |                                                                |
@@ -51,7 +52,7 @@ professional counsel for review as needed.*
 ### Regulatory Compliance
 
 | Type                     | Regulation                                        | Status          | Comments                                                  |
-|--------------------------|---------------------------------------------------|-----------------|-----------------------------------------------------------|
+| ------------------------ | ------------------------------------------------- | --------------- | --------------------------------------------------------- |
 | ::Export                 | ::Strong encryption exports must be declared      | ::In compliance | ::We will not distribute out of country                   |
 | ::Privacy                | ::Cannot collect personal information from minors | ::In compliance | ::We ask for user age before asking for other information |
 | ::Industry certification | ::Game industry rating                            | ::In compliance | ::We follow guidelines for "Everyone" rating              |
@@ -68,9 +69,9 @@ The goal of this checklist is to help expose legal issues that might
 otherwise be missed. It does not help with the actual management of
 legal issues.
 
-*TODO: Answer the questions below. If multiple sample answers are
+_TODO: Answer the questions below. If multiple sample answers are
 provided, delete the ones that do not apply. Edit any provided answers
-as needed.*
+as needed._
 
 #### Does the development organization hold trademarks on the product name and any other names used in marketing the product?
 

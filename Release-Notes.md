@@ -1,9 +1,10 @@
-<!-- markdownlint-disable-next-line MD041 -->
-*TODO: For each release, copy this file and fill in the needed
-information.*
+<!-- markdownlint-disable-next-line first-line-h1 -->
 
-*TODO: Make sure to use the **product** name and **external** release
-number, not internal information.*
+_TODO: For each release, copy this file and fill in the needed
+information._
+
+_TODO: Make sure to use the **product** name and **external** release
+number, not internal information._
 
 ##### Product
 
@@ -32,7 +33,7 @@ The following sections describe the release in detail and provide
 late-breaking or other information that supplements the main
 documentation.
 
-*TODO: Consider using one of the following example paragraphs.*
+_TODO: Consider using one of the following example paragraphs._
 
 ::This is a developer release for internal evaluation only. Please report
 any issues via the internal issue tracker.
@@ -70,11 +71,11 @@ this release.
 
 ### What's New?
 
-*TODO: Briefly list major user-visible enhancements. Or, note that
+_TODO: Briefly list major user-visible enhancements. Or, note that
 nothing major has been added. Technical issues should only be mentioned
 if this is a reusable software component that will be used to build
 larger products. Do not include issue numbers. Links to detailed
-information can be helpful.*
+information can be helpful._
 
 - ::Added 4 new play-back modes
 - ::Increased play-back speed by as much as 30%
@@ -85,16 +86,16 @@ information can be helpful.*
 
 ### Installation and Upgrade Notes
 
-*TODO: Fill in these sections. The text here is only an example.*
+_TODO: Fill in these sections. The text here is only an example._
 
 #### ::Installation
 
 ::See the [installation instructions](Installation-Guide) for full details.
-  Please note that in this release, ...
+Please note that in this release, ...
 
 ::IMPORTANT: You must completely uninstall any previous "developer
-  release" or "early access" version of this product before installing
-  this release.
+release" or "early access" version of this product before installing
+this release.
 
 #### ::Manifest
 
@@ -142,13 +143,13 @@ updated by using the WaveUpgrade utility.
 
 ### Recent Changes
 
-*TODO: Query your public issue tracking system to produce a report of
+_TODO: Query your public issue tracking system to produce a report of
 changes in this release. Include the issue number, type, and one-line
 summary. Include issues that were highlighted in the "What's New?"
 section above. You may revise one-line summaries in the issue tracker,
 prior to generating the report, if you notice that they are incorrect.
 You may exclude or summarize changes that might give away valuable
-proprietary information.*
+proprietary information._
 
 - ::FIX [09823](#tbd) Screen frozen when caps-lock is on
 - ::FIX [09912](#tbd) Static heard while downloading
@@ -160,16 +161,16 @@ proprietary information.*
 
 ### Known Problems and Workarounds
 
-*TODO: Query your public issue tracking system to produce a report of
+_TODO: Query your public issue tracking system to produce a report of
 defects discovered in this release, or in previous releases that are
 still not resolved. Include information on workarounds from the issues.
-Otherwise, same as above.*
+Otherwise, same as above._
 
 - ::DEFECT [07293](#tbd) Player skips on very loud playback.
   - ::WORKAROUND: Limit volume to settings 1 through 9.
 - ::DEFECT [10509](#tbd) Cannot switch directly from random play mode to
-    Internet play-list.
+  Internet play-list.
   - ::WORKAROUND: Switch to local play-list first. Click [here](#tbd) for
-      detailed instructions.
+    detailed instructions.
 - ::DEFECT [10589](#tbd) Static heard while booting
 - ::DEFECT [10944](#tbd) Repeat-mode cannot play more than 999 times

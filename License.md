@@ -1,4 +1,5 @@
-<!-- markdownlint-disable-next-line MD041 -->
+<!-- markdownlint-disable-next-line first-line-h1 -->
+
 Do not modify or delete this file. This file describes the license under
 which you may use the ReadySET templates.
 
@@ -33,8 +34,8 @@ POSSIBILITY OF SUCH DAMAGE.
 
 Yes, absolutely. Once you fill in the template with detailed
 information about a specific project, you are free to do what you
-want with them in the context of that project. ***You may even hide the
-template copyright statement***: the best way to do that is to edit the
+want with them in the context of that project. **_You may even hide the
+template copyright statement_**: the best way to do that is to edit the
 file inst.css.
 
 #### Can I modify these templates for use on several projects at my company?
@@ -47,7 +48,7 @@ copyright statement clearly visible in each file.
 
 If you use the templates and fill in details about a given product,
 go ahead. If you are thinking of making a product that includes the
-templates for use *as templates*, you must retain this file and the
+templates for use _as templates_, you must retain this file and the
 copyright statement in a visible footnote. An enhanced commercial
 version of these templates, [ReadySETPro](http://www.readysetpro.com/),
 is already in development

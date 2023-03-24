@@ -1,5 +1,4 @@
 {
-    "markdownlint.config": {
-        "MD026": { "punctuation": "?" }
-    }
+  "markdownlint.config": {},
+  "cSpell.words": ["JDBC"]
 }

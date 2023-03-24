@@ -1,4 +1,5 @@
-<!-- markdownlint-disable-next-line MD041 -->
+<!-- markdownlint-disable-next-line first-line-h1 -->
+
 ##### Project
 
 ::PROJECT-NAME
@@ -19,10 +20,10 @@
 
 ### Overview
 
-*TODO: Answer the questions below to help you define your source code
+_TODO: Answer the questions below to help you define your source code
 organization and build process. Some example text is provided. Add or
 delete text as needed. E.g., not all projects try to be platform
-independent.*
+independent._
 
 #### What are the most important facts that a developer should know about this source code organization and build system?
 
@@ -40,12 +41,12 @@ projects at the Apache Software Foundation.
 
 ### Key Directories and Files in Developer Working Copies
 
-*TODO: Describe the purpose of each directory that will appear in a
+_TODO: Describe the purpose of each directory that will appear in a
 developer's work copy, also include any files that are important to the
-overall structure or build process.*
+overall structure or build process._
 
 | Path                                 | VC    | Description                                                                     |
-|--------------------------------------|-------|---------------------------------------------------------------------------------|
+| ------------------------------------ | ----- | ------------------------------------------------------------------------------- |
 | ::build.xml                          | ::Yes | ::Build file                                                                    |
 | ::build.properties                   | ::Yes | ::Build properties file                                                         |
 | ::src/                               | ::Yes | ::Source code                                                                   |
@@ -68,11 +69,11 @@ overall structure or build process.*
 
 ### Build Targets
 
-*TODO: Describe the build targets that developers will use in daily
-development. The examples below should fit most projects.*
+_TODO: Describe the build targets that developers will use in daily
+development. The examples below should fit most projects._
 
 | Target              | Description                                                                                                                                                                                                                        |
-|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ::compile = default | ::Compiles Java source code and creates .class files under the "build" directory.                                                                                                                                                  |
 | ::dist              | ::Packages the system for distribution/deployment to servers or end users. Specifically, it creates .war archive of compiled classes and configuration files.                                                                      |
 | ::install           | ::Places executable code into location where it will actually be executed. Specifically, it copies .war file into Tomcat's webapps directory for use. You must then restart Tomcat or use the "reload" link in the Tomcat Manager. |
@@ -81,11 +82,11 @@ development. The examples below should fit most projects.*
 
 ### Build Configuration Options
 
-| Property       | Description                                                                                                                                                                                                                  |
-|----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ::app.name     | ::The name of this application. This should be one short word. Used in the name of resulting package files.  Specifically, the .war file. And, it will be used to access the application via <http://localhost:8080/APP.NAME/> |
-| ::app.version  | ::Version number of this release. Used in the name of resulting package files. Specifically, the .war file.                                                                                                                  |
-| ::webapps.path | ::Path to the Tomcat "webapps" directory. Defaults to C:\Program Files\Apache Group\Tomcat 4.1\webapps\                                                                                                                      |
+| Property       | Description                                                                                                                                                                                                                   |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ::app.name     | ::The name of this application. This should be one short word. Used in the name of resulting package files. Specifically, the .war file. And, it will be used to access the application via <http://localhost:8080/APP.NAME/> |
+| ::app.version  | ::Version number of this release. Used in the name of resulting package files. Specifically, the .war file.                                                                                                                   |
+| ::webapps.path | ::Path to the Tomcat "webapps" directory. Defaults to C:\Program Files\Apache Group\Tomcat 4.1\webapps\                                                                                                                       |
 
 ::These build system properties can be modified by editing the
 build.properties file.

@@ -1,4 +1,5 @@
-<!-- markdownlint-disable-next-line MD041 -->
+<!-- markdownlint-disable-next-line first-line-h1 -->
+
 ##### Project
 
 ::PROJECT-NAME
@@ -17,7 +18,7 @@
 
 ### Overview
 
-*TODO: Answer the questions below to help you design needed security features. Some example text is provided. Add or delete text as needed.*
+_TODO: Answer the questions below to help you design needed security features. Some example text is provided. Add or delete text as needed._
 
 #### What are the most important facts that a developer should know about the security of this system?
 

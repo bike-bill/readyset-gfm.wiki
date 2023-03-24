@@ -1,4 +1,5 @@
-<!-- markdownlint-disable-next-line MD041 -->##### Project
+<!-- markdownlint-disable-next-line first-line-h1 -->##### Project
+
 ::[PROJECT-NAME](Home)
 
 ##### Internal Release Number
@@ -14,8 +15,8 @@
 
 ---
 
-*TODO: Use this file to record the results of each test run. Or, use your
-issue tracking tool to plan and track test runs.*
+_TODO: Use this file to record the results of each test run. Or, use your
+issue tracking tool to plan and track test runs._
 
 ### TR-00: Test Run
 

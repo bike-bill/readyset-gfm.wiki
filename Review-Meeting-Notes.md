@@ -1,5 +1,5 @@
+<!-- markdownlint-disable-next-line first-line-h1 -->
 
-<!-- markdownlint-disable-next-line MD041 -->
 ##### Project
 
 ::[PROJECT-NAME](Home)
@@ -40,8 +40,8 @@
 
 ### Meeting Minutes
 
-*TODO: Fill in the information above and write a brief summary of what
-happened at the meeting. The text below is just a sample.*
+_TODO: Fill in the information above and write a brief summary of what
+happened at the meeting. The text below is just a sample._
 
 ::We started on time with 3 members and the other team members arrived
 shortly thereafter.
