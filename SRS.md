@@ -1,4 +1,5 @@
-<!-- markdownlint-disable-next-line MD041 -->
+<!-- markdownlint-disable-next-line first-line-h1 -->
+
 ##### Project
 
 ::PROJECT-NAME
@@ -30,8 +31,8 @@ and validated by activities outlined in the [QA plan](QA-Plan).
 
 ### Introduction
 
-*TODO: Provide a brief overview of this release of the product. You can
-copy text from the project proposal, paste it here, and shorten it.*
+_TODO: Provide a brief overview of this release of the product. You can
+copy text from the project proposal, paste it here, and shorten it._
 
 ::PARAGRAPH
 
@@ -60,8 +61,8 @@ Details:
 
 ### Non-Functional Requirements
 
-*TODO: Describe the non-functional requirements for this release. Some
-examples are provided below.*
+_TODO: Describe the non-functional requirements for this release. Some
+examples are provided below._
 
 #### What are the usability requirements?
 
@@ -199,10 +200,10 @@ Details:
 
 ### Environmental Requirements
 
-*TODO: Describe the environmental requirements for this release.
+_TODO: Describe the environmental requirements for this release.
 Environmental requirements describe the larger system of hardware,
 software, and data that this product must work within. Some examples are
-provided below.*
+provided below._
 
 #### What are the system hardware requirements?
 

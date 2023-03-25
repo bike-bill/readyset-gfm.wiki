@@ -1,11 +1,12 @@
-<!-- markdownlint-disable-next-line MD041 -->
-*TODO: Answer these common questions. Some sample answers are provided
-for you. Add new questions and new sections to fit the needs of your
-users.*
+<!-- markdownlint-disable-next-line first-line-h1 -->
 
-*TIP: This FAQ is for end users, you may want to write FAQ's for other
+_TODO: Answer these common questions. Some sample answers are provided
+for you. Add new questions and new sections to fit the needs of your
+users._
+
+_TIP: This FAQ is for end users, you may want to write FAQ's for other
 types of stakeholders such as potential customers, open source
-contributors, members of a developers' network, or administrators.*
+contributors, members of a developers' network, or administrators._
 
 ### General Information
 

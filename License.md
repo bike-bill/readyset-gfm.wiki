@@ -1,5 +1,4 @@
-<!-- markdownlint-disable-next-line MD041 -->
-
+<!-- markdownlint-disable-next-line first-line-h1 -->
 Do not modify or delete this file. This file describes the license under
 which you may use the ReadySET templates.
 

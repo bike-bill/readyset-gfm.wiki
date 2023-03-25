@@ -1,10 +1,10 @@
-<!-- markdownlint-disable-next-line MD041 -->
+<!-- markdownlint-disable-next-line first-line-h1 -->
 ## Project Overview
 
 ### Mission and Scope
 
-<!-- markdownlint-disable-next-line MD036 -->
-*TODO: Answer these questions in your own words by filling in each*
+<!-- markdownlint-disable-next-line no-emphasis-as-header -->
+_TODO: Answer these questions in your own words by filling in each_
 
 #### What problem does this project address?
 
@@ -20,7 +20,7 @@
 
 #### What development methodology is being used?
 
-::See our [software development methodology](sdm) document.
+::See our [software development methodology](SDM) document.
 
 #### Where should a new team member start?
 
@@ -28,9 +28,9 @@
 
 ### Status
 
-*TODO: Briefly describe the status of this project. E.g., what phase are
+_TODO: Briefly describe the status of this project. E.g., what phase are
 you in? And, what is your next major milestone? Detailed project status
-is written in the status reports, not here.*
+is written in the status reports, not here._
 
 ::We have completed our second beta release and are currently working on
 adding more of the functionality described in our product
@@ -41,8 +41,8 @@ functionality and a wider set of testers.
 
 ### Project Documents
 
-|By Activity    |Documents                                                                                                                                                                                               |
-|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| By Activity   | Documents                                                                                                                                                                                              |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Inception:    | [Home](Home), [Project Proposal](Proposal), [Target Audience and Benefits](Target-and-Benefits), [Statement of User Needs](User-Needs)                                                                 |
 | Reference:    | [Glossary](Glossary), [Software Development Methodology](SDM), [Document Cross Reference](Document-Cross-Ref), [All-in-one project summary](Summary)                                                   |
 | Elaboration:  | [Project Plan](Project-Plan), [Software Requirements Specification](SRS), [Feature Set](Feature-Set), [Use Case Suite](Use-Case-Suite), [Design](Design), [QA Plan](QA-Plan), [Test Suite](Test-Suite) |
@@ -50,12 +50,12 @@ functionality and a wider set of testers.
 | Transition:   | [Install / Quick Start](Installation-Guide), [Demo Script](Demo-Script), [Release notes](Release-Notes), [Release checklist](Release-Checklist), [Post Mortem](Post-Mortem)                            |
 | Continuous:   | [Status Report](Status-Report)                                                                                                                                                                         |
 
-|By Audience          |Documents                                                                                                                                                                                                                                                                                                                   |
-|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| For Everyone:       | [Home](Home), [Project Proposal](Proposal), [Target Audience and Benefits](Target-and-Benefits), [Statement of User Needs](User-Needs), [Software Requirements Specification](SRS), [Project Plan](Project-plan), [Release Checklist](Release-Checklist), [Glossary](Glossary) |
-| For Management:     | [Project Resource Needs](Resource-Needs), [Status Report](Status-Report)                                                                                                                                                                                                       |
-| For Developers:     | [Design](Design), [Review Meeting Notes](Review-Meeting-Notes), [Software Development Methodology](SDM)                                                                                                                                                                        |
-| For QA:             | [QA Plan](QA-Plan)                                                                                                                                                                                                                                                             |
-| For End Users:      | [Install / Quick start](Installation-Guide), [User Guide](User-Guide), [Release Notes](Release-Notes)                                                                                                                                                                          |
-| For Support and Ops:| [Implementation Notes](Implementation-Notes), [FAQ / Troubleshooting Guide](FAQ)                                                                                                                                                                                               |
-| For Sales/Legal:    | [Demo Script](Demo-Script), [Legal Issues](Legal)                                                                                                                                                                                                                              |
+| By Audience          | Documents                                                                                                                                                                                                                                                                      |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| For Everyone:        | [Home](Home), [Project Proposal](Proposal), [Target Audience and Benefits](Target-and-Benefits), [Statement of User Needs](User-Needs), [Software Requirements Specification](SRS), [Project Plan](Project-plan), [Release Checklist](Release-Checklist), [Glossary](Glossary) |
+| For Management:      | [Project Resource Needs](Resource-Needs), [Status Report](Status-Report)                                                                                                                                                                                                       |
+| For Developers:      | [Design](Design), [Review Meeting Notes](Review-Meeting-Notes), [Software Development Methodology](SDM)                                                                                                                                                                        |
+| For QA:              | [QA Plan](QA-Plan)                                                                                                                                                                                                                                                             |
+| For End Users:       | [Install / Quick start](Installation-Guide), [User Guide](User-Guide), [Release Notes](Release-Notes)                                                                                                                                                                          |
+| For Support and Ops: | [Implementation Notes](Implementation-Notes), [FAQ / Troubleshooting Guide](FAQ)                                                                                                                                                                                               |
+| For Sales/Legal:     | [Demo Script](Demo-Script), [Legal Issues](Legal)                                                                                                                                                                                                                              |

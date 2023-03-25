@@ -1,4 +1,5 @@
-<!-- markdownlint-disable-next-line MD041 -->
+<!-- markdownlint-disable-next-line first-line-h1 -->
+
 ##### Project
 
 ::[PROJECT-NAME](Home)
@@ -23,34 +24,34 @@ have been tested and those that have not. Clearly understanding the
 degree to which the system has been tested helps to assess progress,
 assess risk, and focus ongoing testing efforts.
 
-*TODO:*
+_TODO:_
 
-- *Review the [target audience](Target-and-Benefits),
+- _Review the [target audience](Target-and-Benefits),
   [environmental requirements](SRS#environmental), and [possible
   deployments](Design-Architecture#deployment) to understand the
-  set of possible system configurations that could be tested.*
-- *Use a table or list to describe that set of possible configurations.
-  Mark each possibility with Pending, N/A, or Waived.*
-- *Track each test run with an issue in the issue tracker or an item in
-  the [test-runs](Test-Runs) document.*
-- *Periodically review the set of possible system configurations to
-  identify any additional needed test runs.*
+  set of possible system configurations that could be tested._
+- _Use a table or list to describe that set of possible configurations.
+  Mark each possibility with Pending, N/A, or Waived._
+- _Track each test run with an issue in the issue tracker or an item in
+  the [test-runs](Test-Runs) document._
+- _Periodically review the set of possible system configurations to
+  identify any additional needed test runs._
 
 ### ::Test Runs by Operating System and Browser
 
-| OS \ Browser   | IE                                       | Firefox                          | Safari                           | Chrome    | other   |
-|----------------|------------------------------------------|----------------------------------|----------------------------------|-----------|---------|
-| ::Windows      | ::[Passed](Test-Runs#TR-01)              | ::[Passed](Test-Runs#TR-02)      | ::N/A                            | ::Pending | ::N/A   |
-| ::Linux        | ::N/A                                    | ::[Passed](Test-Runs#TR-03)      | ::Pending                        | ::Pending | ::N/A   |
-| ::Mac          | ::[FAILED](Test-Runs#TR-10)              | ::Pending                        | ::[Passed](Test-Runs#TR-11)      | ::Pending | ::N/A   |
-| ::iOS          | ::N/A                                    | ::N/A                            | ::Pending                        | ::N/A     | ::N/A   |
-| ::Android      | ::N/A                                    | ::N/A                            | ::Pending                        | ::Pending | ::N/A   |
+| OS \ Browser | IE                          | Firefox                     | Safari                      | Chrome    | other |
+| ------------ | --------------------------- | --------------------------- | --------------------------- | --------- | ----- |
+| ::Windows    | ::[Passed](Test-Runs#TR-01) | ::[Passed](Test-Runs#TR-02) | ::N/A                       | ::Pending | ::N/A |
+| ::Linux      | ::N/A                       | ::[Passed](Test-Runs#TR-03) | ::Pending                   | ::Pending | ::N/A |
+| ::Mac        | ::[FAILED](Test-Runs#TR-10) | ::Pending                   | ::[Passed](Test-Runs#TR-11) | ::Pending | ::N/A |
+| ::iOS        | ::N/A                       | ::N/A                       | ::Pending                   | ::N/A     | ::N/A |
+| ::Android    | ::N/A                       | ::N/A                       | ::Pending                   | ::Pending | ::N/A |
 
 ### ::Test Runs by Locale
 
-*TIP: Use this outline to guide the testing of internationalized
+_TIP: Use this outline to guide the testing of internationalized
 applications. Each locale indicates a native language as well as formats
-for presenting money, dates, times, etc.*
+for presenting money, dates, times, etc._
 
 - ::English US: [Passed](Test-Runs#TR-00)
 - ::English UK: [Passed](Test-Runs#TR-01)
@@ -64,10 +65,10 @@ for presenting money, dates, times, etc.*
 
 ### ::Test Runs by Hardware Configuration
 
-*TIP: Use this outline for products that depend on specific hardware.
+_TIP: Use this outline for products that depend on specific hardware.
 E.g., a disk crash recovery product would depend on the type of drive, a
 game might depend on processor speed and graphics cards, other products
-might depend on memory or other hardware specs.*
+might depend on memory or other hardware specs._
 
 - ::PCs
   - ::IDE drive: Pending

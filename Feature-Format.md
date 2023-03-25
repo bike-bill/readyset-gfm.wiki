@@ -1,4 +1,5 @@
-<!-- markdownlint-disable-next-line MD041 -->
+<!-- markdownlint-disable-next-line first-line-h1 -->
+
 ##### Project
 
 ::[PROJECT-NAME](Home)
@@ -19,8 +20,8 @@ feature specification template into your [Features](Features)
 document. This file itself should not be edited to hold specific
 features.
 
-*TODO: Copy and paste this feature specification template as many times
-as needed in your [Features](Features) document.*
+_TODO: Copy and paste this feature specification template as many times
+as needed in your [Features](Features) document._
 
 ---
 

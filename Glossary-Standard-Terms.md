@@ -1,12 +1,12 @@
-<!-- markdownlint-disable-next-line MD041 -->
+<!-- markdownlint-disable-next-line first-line-h1 -->
 **Process impact:** This file as a dictionary of standard terms defined
 as they are used across projects. Individual projects should not need to
 edit this file. Writing out the definitions of terms and acronyms here
 helps keep other documents more concise and easy to edit. Check the
-[ReadySET glossary](https://web.archive.org/web/20200701142616/http://readyset.tigris.org/templates/glossary-std.html) for
+[ReadySET glossary](https://web.archive.org/web/20200702035436/http://readyset.tigris.org/templates/glossary-std.html) for
 updates.
 
-Jump to: [General](#general-terms) | [Computer science & technology](#computer-science-and-technology-terms) | [Process](#process-terms) | [Software development tools](#development-tool-terms) | [Requirements](#requirements-terms) | [Design](#design-terms) | [Design goals terms](#design-goals-terms) | [QA terms](#qa-terms) | [QA goals terms](#qa-goals-terms) | [Additional terms](#additional-standard-terms)| [Project terms](Glossary)
+Jump to: [General](#general-terms) | [Computer science & technology](#computer-science-and-technology-terms) | [Process](#process-terms) | [Software development tools](#development-tool-terms) | [Requirements](#requirements-terms) | [Design](#design-terms) | [Design goals terms](#desigD-DIAGRAMn-goals-terms) | [QA terms](#qa-terms) | [QA goals terms](#qa-goals-terms) | [Additional terms](#additional-standard-terms)| [Project terms](Glossary)
 
 ## General Terms
 
@@ -137,8 +137,8 @@ than "10.1" or "11".
 
 ### Release Number
 
-The term "release number" by itself refers to an
-[external release number](#external-release-number). Users normally are not aware
+The term "release number" by itself refers to an 
+[external release number](#external_release_number). Users normally are not aware
 of the existence of any internal release numbers.
 
 ## Development Tool Terms
@@ -386,8 +386,11 @@ this document.
 
 Is the data in the system a true representation of the real world?
 Any system that contains initial data or gathers data about the real
-
-### Usability > Understandability and Readability
+D-DIAGRAM
+D-DIAGRAM
+D-DIAGRAM
+D-DIAGRAM
+#### Usability > Understandability and Readability
 
 Users need to understand the system to use it. The basic metaphor
 should be understandable and appropriate to user tasks. Some defects
