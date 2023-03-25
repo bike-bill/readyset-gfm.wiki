@@ -31,9 +31,9 @@ file.*
 **Prerequisite:**
 ::Project is set up
 
-_TODO: Copy and paste this use case template as many times as needed in
+*TODO: Copy and paste this use case template as many times as needed in
 your [Use Cases](Use-Cases) document. Only use those fields that
-are not the same as the default for all use cases._
+are not the same as the default for all use cases.*
 
 ---
 
