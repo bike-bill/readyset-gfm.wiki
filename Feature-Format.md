@@ -42,7 +42,7 @@ Description:
 
 Precise Details:
 
-- ::LOGICAL CONSTRAINT  
+- ::LOGICAL CONSTRAINT
 - ::LOGICAL CONSTRAINT
 
 Notes and Questions:
@@ -79,6 +79,6 @@ Notes and Questions:
 
 For more information on advice, see:
 
-- Words of wisdom on [feature sets](http://readyset.tigris.org/words-of-wisdom/feature-set.html).
+- Words of wisdom on [feature sets](https://web.archive.org/web/20200701142616/http://readyset.tigris.org/words-of-wisdom/feature-set.html).
 
-- Words of wisdom on [feature specifications](http://readyset.tigris.org/words-of-wisdom/features.html).
+- Words of wisdom on [feature specifications](https://web.archive.org/web/20200701142616/http://readyset.tigris.org/words-of-wisdom/features.html).

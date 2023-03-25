@@ -1,4 +1,5 @@
 <!-- markdownlint-disable-next-line MD041 -->
+
 ### By Activity
 
 1. Project Planning
@@ -122,7 +123,7 @@
 
 ### How to download these templates
 
-- [Download template archive](http://readyset.tigris.org/servlets/ProjectDocumentList), or
-- Use CVS to [check out](http://readyset.tigris.org/servlets/ProjectSource) project
+- [Download template archive](https://web.archive.org/web/20200701142616/http://readyset.tigris.org/servlets/ProjectDocumentList), or
+- Use CVS to [check out](https://web.archive.org/web/20200701142616/http://readyset.tigris.org/servlets/ProjectSource) project
   "readyset" or clone from [ReadySet GFM](https://github.com/bike-bill/readyset-gfm/wiki)
   on Github.
