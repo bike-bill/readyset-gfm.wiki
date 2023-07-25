@@ -1,4 +1,7 @@
 {
   "markdownlint.config": {},
-  "cSpell.words": ["JDBC"]
+  "cSpell.words": [
+    "Burndown",
+    "JDBC"
+  ]
 }
