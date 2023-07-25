@@ -16,65 +16,65 @@
 ### Table of Contents
 
 1. [Introduction](SDM#1-introduction)
-   1.1 [Purpose](SDM#11-purpose)
-   1.2 Scope
-   1.3 Audience
-   1.4 Document Overview
+   - 1.1 [Purpose](SDM#11-purpose)
+   - 1.2 Scope
+   - 1.3 Audience
+   - 1.4 Document Overview
 
 2. Scrum Overview
-   1. What is Scrum?
-   2. Scrum Roles
-   3. Scrum Artifacts
-   4. Scrum Events
+   - 2.1 What is Scrum?
+   - 2.2 Scrum Roles
+   - 2.3 Scrum Artifacts
+   - 2.4 Scrum Events
 
 3. Scrum Team Establishment
-   1. Team Formation
-   2. Roles and Responsibilities
-   3. Team Composition
+   -3.1 Team Formation
+   -3.2 Roles and Responsibilities
+   -3.3 Team Composition
 
 4. Scrum Process Flow
-   1. Product Backlog Management
-   2. Sprint Planning
-   3. Daily Stand-up
-   4. Sprint Review
-   5. Sprint Retrospective
+   - 4.1 Product Backlog Management
+   - 4.2 Sprint Planning
+   - 4.3 Daily Stand-up
+   - 4.4 Sprint Review
+   - 4.5 Sprint Retrospective
 
 5. Scrum Ceremonies and Artifacts
-   1. Sprint Backlog
-   2. Definition of Done
-   3. Burndown Charts
-   4. Product Increment
-   5. User Stories and Acceptance Criteria
+   - 5.1 Sprint Backlog
+   - 5.2 Definition of Done
+   - 5.3 Burndown Charts
+   - 5.4 Product Increment
+   - 5.5 User Stories and Acceptance Criteria
 
 6. Scrum Practices
-   1. Sprint Length
-   2. Definition of Ready
-   3. Definition of Ready
-   4. Sprint Backlog Refinement
-   5. Release Management
+   - 6.1 Sprint Length
+   - 6.2 Definition of Ready
+   - 6.3 Definition of Ready
+   - 6.4 Sprint Backlog Refinement
+   - 6.5 Release Management
 
 7. Monitoring and Metrics
-   1. Velocity
-   2. Sprint Burndown
-   3. Release Burndown
-   4. Cumulative Flow Diagram
-   5. Sprint Retrospective Actions
+   - 7.1 Velocity
+   - 7.2 Sprint Burndown
+   - 7.3 Release Burndown
+   - 7.4 Cumulative Flow Diagram
+   - 7.5 Sprint Retrospective Actions
 
 8. Communication and Collaboration
-   1. Daily Stand-up Guidelines
-   2. Sprint Review Guidelines
-   3. Sprint Retrospective Guidelines
-   4. Collaborative Tools
+   - 8.1 Daily Stand-up Guidelines
+   - 8.2 Sprint Review Guidelines
+   - 8.3 Sprint Retrospective Guidelines
+   - 8.4 Collaborative Tools
 
 9. Scrum in the Organization
-   1. Integrating Scrum with Existing Processes
-   2. Scrum and Project Management
-   3. Scrum and Product Management
+   - 9.1 Integrating Scrum with Existing Processes
+   - 9.2 Scrum and Project Management
+   - 9.3 Scrum and Product Management
 
 10. Conclusion
-    1. Summary
-    2. Continuous Improvement
-    3. Acknowledgments
+    - 10.1 Summary
+    - 10.2 Continuous Improvement
+    - 10.3 Acknowledgments
 
 ### 1. Introduction
 
