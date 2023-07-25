@@ -15,11 +15,11 @@
 
 ### Table of Contents
 
-1. Introduction
-   1. Purpose of the Document
-   2. Scope
-   3. Audience
-   4. Document Overview
+1. [Introduction](SDM#1-introduction)
+   1.1 [Purpose](SDM#1-1-purpose)
+   1.2 Scope
+   1.3 Audience
+   1.4 Document Overview
 
 2. Scrum Overview
    1. What is Scrum?
@@ -78,7 +78,7 @@
 
 ### 1. Introduction
 
-#### 1.1 Purpose of the Document
+#### 1.1 Purpose
 
 The purpose of this document is to provide a comprehensive guide on how our software development team will use Scrum as the chosen methodology for product development. It outlines the roles, processes, ceremonies, and practices that the team will follow to ensure effective project delivery.
 
