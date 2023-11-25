@@ -163,7 +163,7 @@ The Definition of Ready (DoR) outlines the criteria that a Product Backlog item 
 
 ## 5.4 Sprint Backlog Refinement
 
-Sprint Backlog Refinement, also known as Backlog Grooming, is an ongoing practice where the Scrum Team collaboratively reviews and updates the items in the Sprint Backlog. This includes adding detail, estimates, and order to items, as well as removing or reprioritizing items based on changing circumstances. Sprint Backlog Refinement sessions contribute to a more accurate understanding of the work and help ensure that the team is well-prepared for upcoming Sprint Planning sessions.
+Sprint Backlog Refinement, also known as Backlog Grooming, is an ongoing practice where the Scrum Team collaboratively reviews and updates the items in the Sprint Backlog. This includes adding detail, estimates, and order to items, as well as removing or re-prioritizing items based on changing circumstances. Sprint Backlog Refinement sessions contribute to a more accurate understanding of the work and help ensure that the team is well-prepared for upcoming Sprint Planning sessions.
 
 ## 5.5 Release Management
 
