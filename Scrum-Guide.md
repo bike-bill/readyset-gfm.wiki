@@ -1,4 +1,4 @@
-# The 2020 Scrum Guide ™ &trade;
+# The 2020 Scrum Guide &trade;
 
 ## Table of Contents
 
@@ -324,6 +324,6 @@ The Scrum Guide documents Scrum as developed, evolved, and sustained for 30-plus
 
 The complete history of Scrum is described elsewhere. To honor the first places where it was tried and proven, we recognize Individual Inc., Newspage, Fidelity Investments, and IDX (now GE Medical).
 
-> © 2020 Ken Schwaber and Jeff Sutherland
+> @copy; 2020 Ken Schwaber and Jeff Sutherland
 
 > This publication is offered for license under the Attribution Share-Alike license of Creative Commons, accessible at <https://creativecommons.org/licenses/by-sa/4.0/legalcode> and also described in summary form at <https://creativecommons.org/licenses/by-sa/4.0/>. By utilizing this Scrum Guide, you acknowledge and agree that you have read and agree to be bound by the terms of the Attribution Share-Alike license of Creative Commons.
