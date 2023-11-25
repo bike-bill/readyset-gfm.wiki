@@ -1,5 +1,9 @@
 # The 2020 Scrum Guide &trade;
 
+## Related Documents
+
+- [SDM](SDM)
+
 ## Table of Contents
 
 - Purpose of the Scrum Guide

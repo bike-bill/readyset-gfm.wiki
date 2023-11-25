@@ -2,7 +2,7 @@
 
 ## Related Documents
 
--[SDM](SDM)
+- [SDM](SDM)
 - [The Scrum Guide &trade;](https://www.scrumguides.org/scrum-guide.html)
 - [The Scrum Guide &trade; (*local version*)](Scrum-Guide)
 - [The Agile Manifesto](https://agilemanifesto.org)
