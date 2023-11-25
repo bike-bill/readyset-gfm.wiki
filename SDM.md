@@ -169,15 +169,15 @@ Sprint Backlog Refinement, also known as Backlog Grooming, is an ongoing practic
 
 Release Management in Scrum involves planning and coordinating the delivery of increments to the product. Here are key considerations for effective Release Management:
 
-    - **Release Planning:** Collaboratively plan releases, aligning them with business goals and priorities. Identify the features to be included, set timelines, and consider any marketing or documentation requirements.
+  - **Release Planning:** Collaboratively plan releases, aligning them with business goals and priorities. Identify the features to be included, set timelines, and consider any marketing or documentation requirements.
 
-    - **Increment Integration:** Ensure that completed increments are seamlessly integrated into a coherent and marketable product. This involves validating that the increment aligns with the defined Definition of Done and meets the necessary quality standards.
+  - **Increment Integration:** Ensure that completed increments are seamlessly integrated into a coherent and marketable product. This involves validating that the increment aligns with the defined Definition of Done and meets the necessary quality standards.
 
-    - **Stakeholder Communication:** Maintain transparent communication with stakeholders throughout the release process. Keep them informed about the progress, expected timelines, and any adjustments to the release plan.
+  - **Stakeholder Communication:** Maintain transparent communication with stakeholders throughout the release process. Keep them informed about the progress, expected timelines, and any adjustments to the release plan.
 
-    - **Feedback Incorporation:** Incorporate stakeholder feedback gathered during the Sprint Review into the release plan. This iterative feedback loop ensures that the evolving product aligns with stakeholder expectations and business needs.
+  - **Feedback Incorporation:** Incorporate stakeholder feedback gathered during the Sprint Review into the release plan. This iterative feedback loop ensures that the evolving product aligns with stakeholder expectations and business needs.
 
-    - **Iterative Adjustments:** Embrace the iterative nature of Scrum in Release Management. Be prepared to make adjustments to the release plan based on insights gained from ongoing Sprints and changes in business priorities.
+  - **Iterative Adjustments:** Embrace the iterative nature of Scrum in Release Management. Be prepared to make adjustments to the release plan based on insights gained from ongoing Sprints and changes in business priorities.
 
 Release Management in Scrum is not a one-time event but a continuous process that aligns development efforts with business objectives. It ensures that the product increments delivered are not only functional and of high quality but also meet the strategic goals of the organization.
 
