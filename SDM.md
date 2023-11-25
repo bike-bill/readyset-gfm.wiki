@@ -10,12 +10,12 @@
 
 ## Table of Contents
 
-- [1 Introduction]()
-  - 1.1 What is Scrum?
-  - 1.2 Scrum Principles and Values
-- 2 Scrum Team
-  - 2.1 Scrum Team Roles and Responsibilities
-  - 2.2 Self-Organizing and Cross-Functional Teams
+- [1 Introduction](#1-introduction)
+  - [1.1 What is Scrum?](#11-what-is-scrum)
+  - [1.2 Scrum Principles and Values](#12-scrum-principles-and-values)
+- [2 Scrum Team](#2-scrum-team)
+  - [2.1 Scrum Team Roles and Responsibilities](#21-scrum-team-roles-and-responsibilities)
+  - [2.2 Self-Organizing and Cross-Functional Teams](#22-self-organizing-and-cross-functional-teams)
 - 3 Scrum Process Flow
   - 3.1 Product Backlog Management
   - 3.2 Sprint Planning
