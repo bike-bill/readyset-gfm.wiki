@@ -1,6 +1,6 @@
 # The 2020 Scrum Guide &trade;
 
-## Related Documents
+#### Related Documents
 
 - [SDM](SDM)
 
