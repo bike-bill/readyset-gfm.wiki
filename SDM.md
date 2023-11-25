@@ -3,7 +3,7 @@
 ## Related Documents
 
 - [The Scrum Guide](https://www.scrumguides.org/scrum-guide.html)
-- [The Scrum Guide *local version*](Scrum-Guide)
+- [The Scrum Guide (*local version*)](Scrum-Guide)
 - [The Agile Manifesto](https://agilemanifesto.org)
 - [Agile Documentation: Methodology & Best Practices](https://document360.com/blog/agile-documentation)
 - [What is Agile Scrum Methodology?](https://www.inflectra.com/Methodologies/Scrum.aspx)
