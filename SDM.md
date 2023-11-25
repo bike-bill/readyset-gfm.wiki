@@ -1,5 +1,11 @@
 # Software Development Methodologies
 
+## Related Documents
+
+- [SDM - Scrum](SDM-Scrum)
+- [The Scrum Guide &trade;](https://www.scrumguides.org/scrum-guide.html)
+- [The Scrum Guide &trade; (*local version*)](Scrum-Guide)
+
 Software development methodologies are approaches or frameworks that provide guidance and structure to the software development process. They help teams organize tasks, set priorities, and collaborate effectively to deliver high-quality software. Here's an overview of some of the most popular software development methodologies:
 
 ## 1. Waterfall Model
@@ -21,6 +27,8 @@ Agile is an overarching methodology that emphasizes flexibility and collaboratio
 ### 2.1 Scrum
 
 Scrum is an Agile framework that organizes work into time-boxed iterations called sprints, usually two to four weeks long. It includes roles like Scrum Master, Product Owner, and the Development Team. Daily stand-up meetings and sprint reviews enhance communication and transparency.
+
+See [SDM - Scrum](SDM-Scrum) and/or [The Scrum Guide &trade;](Scrum-Guide) for more details.
 
 #### Advantages:
 - Improved collaboration and communication.
