@@ -6,6 +6,8 @@
 - [SDM - Scrum](SDM-Scrum)
 - [The Scrum Guide &trade;](https://www.scrumguides.org/scrum-guide.html)
 - [The Scrum Guide &trade; (*local version*)](Scrum-Guide)
+- [SDM - Kanban](SDM-Kanban)
+- [SDM - DevOps](SDM-DevOps)
 
 Software development methodologies are approaches or frameworks that provide guidance and structure to the software development process. They help teams organize tasks, set priorities, and collaborate effectively to deliver high-quality software. Here's an overview of some of the most popular software development methodologies:
 

@@ -1,5 +1,9 @@
 # Software Development Methodology: DevOps
 
+## Related Documents
+
+- [SDM](SDM)
+
 DevOps, short for Development and Operations, is a set of practices that aims to enhance collaboration between development and IT operations teams. The primary goal of DevOps is to shorten the system development life cycle and deliver high-quality software with greater speed and efficiency.
 
 ## Core Principles of DevOps

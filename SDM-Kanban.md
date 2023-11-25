@@ -1,5 +1,9 @@
 # Software Development Methodology: Kanban
 
+## Related Documents
+
+- [SDM](SDM)
+
 Kanban is an Agile framework that emphasizes visualizing work, limiting work in progress, and optimizing flow. It is a flexible and continuous delivery approach that enables teams to adapt to changing priorities and requirements.
 
 ## Core Principles of Kanban
