@@ -35,7 +35,7 @@
   - [5.3 Definition of Ready](#53-definition-of-ready)
   - [5.4 Sprint Backlog Refinement](#54-sprint-backlog-refinement)
   - [5.5 Release Management](#55-release-management)
-- [6](#6-monitoring-and-metrics) 
+- [6 Monitoring and Metrics](#6-monitoring-and-metrics) 
     - [6.1 Velocity](#61-velocity)
     - [6.2 Sprint Burndown](#62-sprint-burndown)
     - [6.3 Release Burndown](#63-release-burndown)
