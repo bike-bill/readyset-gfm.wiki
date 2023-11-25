@@ -2,6 +2,7 @@
 
 ## Related Documents
 
+- [SDM - Waterfall](SDM-Waterfall)
 - [SDM - Scrum](SDM-Scrum)
 - [The Scrum Guide &trade;](https://www.scrumguides.org/scrum-guide.html)
 - [The Scrum Guide &trade; (*local version*)](Scrum-Guide)
@@ -11,6 +12,8 @@ Software development methodologies are approaches or frameworks that provide gui
 ## 1. Waterfall Model
 
 The Waterfall model is a linear and sequential approach to software development. It consists of distinct phases, such as requirements, design, implementation, testing, deployment, and maintenance. Each phase must be completed before moving on to the next, making it less flexible but easier to manage.
+
+See [SDM - Waterfall](SDM-Waterfall) for more details.
 
 ### Advantages:
 - Simple and easy to understand.
@@ -43,6 +46,8 @@ See [SDM - Scrum](SDM-Scrum) and/or [The Scrum Guide &trade;](Scrum-Guide) for m
 
 Kanban is another Agile framework that is focused on visualizing work on a Kanban board and managing the flow of work through various stages. It provides flexibility in terms of task prioritization and continuous delivery.
 
+See [SDM - Kanban](SDM-Kanban) for more details.
+
 #### Advantages:
 - Visual representation of work items for easy tracking.
 - Flexibility to adapt to changing priorities.
@@ -55,6 +60,8 @@ Kanban is another Agile framework that is focused on visualizing work on a Kanba
 ## 3. DevOps
 
 DevOps is a set of practices that aims to shorten the system development life cycle and provide continuous delivery with high software quality. It emphasizes collaboration between development and operations teams, automation, and continuous monitoring.
+
+See [SDM - DevOps](SDM-DevOps) for more details.
 
 ### Advantages:
 - Faster and more reliable delivery of software.

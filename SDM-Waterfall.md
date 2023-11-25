@@ -1,4 +1,4 @@
-# Waterfall Software Development Methodology
+# Software Development Methodology: Waterfall
 
 The Waterfall model is a traditional and linear approach to software development. It follows a sequential order of phases, with each phase serving as the foundation for the next. Unlike iterative methodologies, Waterfall has a structured and inflexible flow.
 
