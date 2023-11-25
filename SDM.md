@@ -10,45 +10,46 @@
 
 ## Table of Contents
 
-- [1 Introduction](#1-introduction)
+- [1. Introduction](#1-introduction)
   - [1.1 What is Scrum?](#11-what-is-scrum)
   - [1.2 Scrum Principles and Values](#12-scrum-principles-and-values)
-- [2 Scrum Team](#2-scrum-team)
+- [2. Scrum Team](#2-scrum-team)
   - [2.1 Scrum Team Roles and Responsibilities](#21-scrum-team-roles-and-responsibilities)
-  - [2.2 Self-Organizing and Cross-Functional Teams](#22-self-organizing-and-cross-functional-teams)
-- 3 Scrum Process Flow
-  - 3.1 Product Backlog Management
-  - 3.2 Sprint Planning
-  - 3.3 Daily Scrum
-  - 3.4 Sprint Review
-  - 3.5 Sprint Retrospective
-- 4 Scrum Ceremonies and Artifacts
-  - 4.1 Sprint Backlog
-  - 4.2 Definition of Done
-  - 4.3 Definition of Ready
-  - 4.4 Burndown Charts
-  - 4.5 Product Increment
-  - 4.6 User Stories and Acceptance Criteria
-- 5 Scrum Practices
-  - 5.1 Sprint Length
-  - 5.2 Definition of Ready
-  - 5.3 Sprint Backlog Refinement
-  - 5.4 Release Management
-- 6 Monitoring and Metrics
-  - 6.1 Velocity
-  - 6.2 Sprint Burndown
-  - 6.3 Release Burndown
-  - 6.4 Cumulative Flow Diagram
-  - 6.5 Sprint Retrospective Actions
-- 7 Communication and Collaboration
-  - 7.1 Daily Stand-up Guidelines
-  - 7.2 Sprint Review Guidelines
-  - 7.3 Sprint Retrospective Guidelines
-  - 7.4 Collaborative Tools
-- 8 Scrum in the Organization
-  - 8.1 Integrating Scrum with Existing Processes
-  - 8.2 Scrum and Project Management
-  - 8.3 Scrum and Product Management
+    - [2.1.1 Scrum Master](#211-scrum-master)
+    - [2.1.2 Product Owner](#212-product-owner)
+    - [2.1.3 Development Team](#213-development-team)
+- [3. Scrum Process Flow](#3-scrum-process-flow)
+  - [3.1 Product Backlog Management](#31-product-backlog-management)
+  - [3.2 Sprint Planning](#32-sprint-planning)
+  - [3.3 Daily Scrum](#33-daily-scrum)
+  - [3.4 Sprint Review](#34-sprint-review)
+  - [3.5 Sprint Retrospective](#35-sprint-retrospective)
+- [4. Scrum Ceremonies and Artifacts](#4-scrum-ceremonies-and-artifacts)
+  - [4.1 Sprint Backlog](#41-sprint-backlog)
+  - [4.2 Burndown Charts](#42-burndown-charts)
+  - [4.3 Product Increment](#43-product-increment)
+  - [4.4 User Stories and Acceptance Criteria](#44-user-stories-and-acceptance-criteria)
+- [5. Scrum Practices](#5-scrum-practices)
+  - [5.1 Sprint Length](#51-sprint-length)
+  - [5.2 Definition of Done](#52-definition-of-done)
+  - [5.3 Definition of Ready](#53-definition-of-ready)
+  - [5.4 Sprint Backlog Refinement](#54-sprint-backlog-refinement)
+  - [5.5 Release Management](#55-release-management)
+- [6]() 
+    - [6.1 Velocity](#61-velocity)
+    - [6.2 Sprint Burndown](#62-sprint-burndown)
+    - [6.3 Release Burndown](#63-release-burndown)
+    - [6.4 Cumulative Flow Diagram](#64-cumulative-flow-diagram)
+    - [6.5 Sprint Retrospective Actions](#65-sprint-retrospective-actions)
+- [7. Communication and Collaboration](#7-communication-and-collaboration)
+  - [7.1 Daily Stand-up Guidelines](#71-daily-stand-up-guidelines)
+  - [7.2 Sprint Review Guidelines](#72-sprint-review-guidelines)
+  - [7.3 Sprint Retrospective Guidelines](#73-sprint-retrospective-guidelines)
+  - [7.4 Collaborative Tools](#74-collaborative-tools)
+- [8. Scrum in the Organization](#8-scrum-in-the-organization)
+  - [8.1 Integrating Scrum with Existing Processes](#81-integrating-scrum-with-existing-processes)
+  - [8.2 Scrum and Project Management](#82-scrum-and-project-management)
+  - [8.3 Scrum and Product Management](#83-scrum-and-product-management)
 
 ## 1. Introduction
 
@@ -147,9 +148,9 @@ The Product Increment is the sum of all the completed Product Backlog items from
 User Stories are concise descriptions of desired functionality from an end-user perspective. They are a fundamental part of the Product Backlog and serve as the basis for development. Accompanying each User Story, Acceptance Criteria define the conditions that must be met for the story to be considered complete. Together, User Stories and Acceptance Criteria provide a clear understanding of the features and functionalities that need to be delivered.
 
 
-# 5. Scrum Practices
+## 5. Scrum Practices
 
-## 5.1 Sprint Length
+### 5.1 Sprint Length
 
 Sprint Length is a critical aspect of Scrum and refers to the time-boxed duration of a Sprint. The typical length is two weeks, but it can vary based on the project's needs and the team's preference. Shorter Sprints provide more frequent opportunities for inspection and adaptation, while longer Sprints may be suitable for projects with longer development cycles. Selecting an appropriate Sprint Length is essential for maintaining a balance between delivering value regularly and providing a sustainable pace for the team.
 
@@ -161,11 +162,11 @@ The Definition of Done (DoD) is a set of criteria that defines when a Product Ba
 
 The Definition of Ready (DoR) outlines the criteria that a Product Backlog item must meet before it can be considered for selection in a Sprint during Sprint Planning. It helps ensure that the team has a clear understanding of the work, including detailed requirements, acceptance criteria, and any other necessary information. Establishing a Definition of Ready contributes to more effective Sprint Planning sessions and reduces ambiguity in the selected work.
 
-## 5.4 Sprint Backlog Refinement
+### 5.4 Sprint Backlog Refinement
 
 Sprint Backlog Refinement, also known as Backlog Grooming, is an ongoing practice where the Scrum Team collaboratively reviews and updates the items in the Sprint Backlog. This includes adding detail, estimates, and order to items, as well as removing or re-prioritizing items based on changing circumstances. Sprint Backlog Refinement sessions contribute to a more accurate understanding of the work and help ensure that the team is well-prepared for upcoming Sprint Planning sessions.
 
-## 5.5 Release Management
+### 5.5 Release Management
 
 Release Management in Scrum involves planning and coordinating the delivery of increments to the product. Here are key considerations for effective Release Management:
 
@@ -180,6 +181,8 @@ Release Management in Scrum involves planning and coordinating the delivery of i
   - **Iterative Adjustments:** Embrace the iterative nature of Scrum in Release Management. Be prepared to make adjustments to the release plan based on insights gained from ongoing Sprints and changes in business priorities.
 
 Release Management in Scrum is not a one-time event but a continuous process that aligns development efforts with business objectives. It ensures that the product increments delivered are not only functional and of high quality but also meet the strategic goals of the organization.
+
+## 6 Monitoring and Metrics
 
 ### 6.1 Velocity
 
