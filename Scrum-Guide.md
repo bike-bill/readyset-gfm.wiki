@@ -96,9 +96,7 @@ Adaptation becomes more difficult when the people involved are not empowered or 
 
 Successful use of Scrum depends on people becoming more proficient in living five values:
 
-```markdown
-Commitment, Focus, Openness, Respect, and Courage
-```
+> Commitment, Focus, Openness, Respect, and Courage
 
 The Scrum Team commits to achieving its goals and to supporting each other. Their primary focus is on the work of the Sprint to make the best possible progress toward these goals. The Scrum Team and its stakeholders are open about the work and the challenges. Scrum Team members respect each other to be capable, independent people, and are respected as such by the people with whom they work. The Scrum Team members have the courage to do the right thing, to work on tough problems.
 
@@ -122,12 +120,10 @@ Developers are the people in the Scrum Team that are committed to creating any a
 
 The specific skills needed by the Developers are often broad and will vary with the domain of work. However, the Developers are always accountable for:
 
-```markdown
 - Creating a plan for the Sprint, the Sprint Backlog;
 - Instilling quality by adhering to a Definition of Done;
 - Adapting their plan each day toward the Sprint Goal; and,
 - Holding each other accountable as professionals.
-```
 
 ### Product Owner
 
@@ -135,12 +131,10 @@ The Product Owner is accountable for maximizing the value of the product resulti
 
 The Product Owner is also accountable for effective Product Backlog management, which includes:
 
-```markdown
 - Developing and explicitly communicating the Product Goal;
 - Creating and clearly communicating Product Backlog items;
 - Ordering Product Backlog items; and,
 - Ensuring that the Product Backlog is transparent, visible and understood.
-```
 
 The Product Owner may do the above work or may delegate the responsibility to others. Regardless, the Product Owner remains accountable.
 
@@ -158,30 +152,24 @@ Scrum Masters are true leaders who serve the Scrum Team and the larger organizat
 
 The Scrum Master serves the Scrum Team in several ways, including:
 
-```markdown
 - Coaching the team members in self-management and cross-functionality;
 - Helping the Scrum Team focus on creating high-value Increments that meet the Definition of Done;
 - Causing the removal of impediments to the Scrum Team’s progress; and,
 - Ensuring that all Scrum events take place and are positive, productive, and kept within the timebox.
-```
 
 The Scrum Master serves the Product Owner in several ways, including:
 
-```markdown
 - Helping find techniques for effective Product Goal definition and Product Backlog management;
 - Helping the Scrum Team understand the need for clear and concise Product Backlog items;
 - Helping establish empirical product planning for a complex environment; and,
 - Facilitating stakeholder collaboration as requested or needed.
-```
 
 The Scrum Master serves the organization in several ways, including:
 
-```markdown
 - Leading, training, and coaching the organization in its Scrum adoption;
 - Planning and advising Scrum implementations within the organization;
 - Helping employees and stakeholders understand and enact an empirical approach for complex work; and,
 - Removing barriers between stakeholders and Scrum Teams.
-```
 
 ## Scrum Events
 
@@ -199,12 +187,10 @@ All the work necessary to achieve the Product Goal, including Sprint Planning, D
 
 During the Sprint:
 
-```markdown
 - No changes are made that would endanger the Sprint Goal;
 - Quality does not decrease;
 - The Product Backlog is refined as needed; and,
 - Scope may be clarified and renegotiated with the Product Owner as more is learned.
-```
 
 Sprints enable predictability by ensuring inspection and adaptation of progress toward a Product Goal at least every calendar month. When a Sprint’s horizon is too long the Sprint Goal may become invalid, complexity may rise, and risk may increase. Shorter Sprints can be employed to generate more learning cycles and limit risk of cost and effort to a smaller time frame. Each Sprint may be considered a short project.
 
@@ -275,11 +261,9 @@ Scrum’s artifacts represent work or value. They are designed to maximize trans
 
 Each artifact contains a commitment to ensure it provides information that enhances transparency and focus against which progress can be measured:
 
-```markdown
 - For the Product Backlog it is the Product Goal.
 - For the Sprint Backlog it is the Sprint Goal.
 - For the Increment it is the Definition of Done.
-```
 
 These commitments exist to reinforce empiricism and the Scrum values for the Scrum Team and their stakeholders.
 
@@ -295,9 +279,7 @@ The Developers who will be doing the work are responsible for the sizing. The Pr
 
 The Product Goal describes a future state of the product which can serve as a target for the Scrum Team to plan against. The Product Goal is in the Product Backlog. The rest of the Product Backlog emerges to define “what” will fulfill the Product Goal.
 
-```markdown
 A product is a vehicle to deliver value. It has a clear boundary, known stakeholders, well-defined users or customers. A product could be a service, a physical product, or something more abstract.
-```
 
 The Product Goal is the long-term objective for the Scrum Team. They must fulfill (or abandon) one objective before taking on the next.
 
@@ -351,12 +333,6 @@ The Scrum Guide documents Scrum as developed, evolved, and sustained for 30-plus
 
 The complete history of Scrum is described elsewhere. To honor the first places where it was tried and proven, we recognize Individual Inc., Newspage, Fidelity Investments, and IDX (now GE Medical).
 
-```markdown
-© 2020 Ken Schwaber and Jeff Sutherland
-```
+> © 2020 Ken Schwaber and Jeff Sutherland
 
-This publication is offered for license under the Attribution Share-Alike license of Creative Commons,
-accessible at <https://creativecommons.org/licenses/by-sa/4.0/legalcode> and also described in summary
-form at <https://creativecommons.org/licenses/by-sa/4.0/>. By utilizing this Scrum Guide, you
-acknowledge and agree that you have read and agree to be bound by the terms of the Attribution
-Share-Alike license of Creative Commons.
+> This publication is offered for license under the Attribution Share-Alike license of Creative Commons, accessible at <https://creativecommons.org/licenses/by-sa/4.0/legalcode> and also described in summary form at <https://creativecommons.org/licenses/by-sa/4.0/>. By utilizing this Scrum Guide, you acknowledge and agree that you have read and agree to be bound by the terms of the Attribution Share-Alike license of Creative Commons.
