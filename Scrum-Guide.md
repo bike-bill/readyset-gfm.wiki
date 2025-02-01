@@ -1,4 +1,4 @@
-# The 2020 Scrum Guide &trade;
+# The 2020 Scrum Guide &trade; <!-- omit-in-toc  -->
 
 ##### Related Documents
 
