@@ -1,12 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->##### Project
+# Test Runs
+
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [QA Plan](QA-Plan) > [Test Run Suite](Test-Run-Suite) > Test Runs
 - [Test suit](Test-Suite)
@@ -18,7 +20,7 @@
 _TODO: Use this file to record the results of each test run. Or, use your
 issue tracking tool to plan and track test runs._
 
-### TR-00: Test Run
+## TR-00: Test Run
 
 **Date:**
 
@@ -43,7 +45,7 @@ issue tracking tool to plan and track test runs._
 
 ---
 
-### TR-01: Test Run
+## TR-01: Test Run
 
 **Date:**
 
@@ -68,36 +70,7 @@ issue tracking tool to plan and track test runs._
 
 ---
 
-### TR-02: Test Run
-
-**Date:**
-
-::DATE-TEST-WAS-PERFORMED
-
-**Tested by:**
-
-:: EMAIL-ADDRESS-OF-TEST-ENGINEER
-
-**Location or Configuration:**
-
-::NAME-OF-SERVER | DESCRIPTION-OF-TEST-ENVIRONMENT
-
-**Test Description:**
-
-::Performed all [manual system tests](Test-Cases).
-
-**Test Run Results:**
-
-::Pending | Passed | FAILED
-
-**Notes and Questions:**
-
-- ::NOTE
-- ::QUESTION
-
----
-
-### TR-03: Test Run
+## TR-02: Test Run
 
 **Date:**
 
@@ -126,7 +99,7 @@ issue tracking tool to plan and track test runs._
 
 ---
 
-### TR-10: Test Run
+## TR-03: Test Run
 
 **Date:**
 
@@ -155,7 +128,7 @@ issue tracking tool to plan and track test runs._
 
 ---
 
-### TR-11: Test Run
+## TR-10: Test Run
 
 **Date:**
 
@@ -184,7 +157,7 @@ issue tracking tool to plan and track test runs._
 
 ---
 
-### TR-12: Test Run
+## TR-11: Test Run
 
 **Date:**
 
@@ -213,7 +186,7 @@ issue tracking tool to plan and track test runs._
 
 ---
 
-### TR-13: Test Run
+## TR-12: Test Run
 
 **Date:**
 
@@ -242,7 +215,7 @@ issue tracking tool to plan and track test runs._
 
 ---
 
-### TR-20: Test Run
+## TR-13: Test Run
 
 **Date:**
 
@@ -271,7 +244,36 @@ issue tracking tool to plan and track test runs._
 
 ---
 
-### TR-21: Test Run
+## TR-20: Test Run
+
+**Date:**
+
+::DATE-TEST-WAS-PERFORMED
+
+**Tested by:**
+
+:: EMAIL-ADDRESS-OF-TEST-ENGINEER
+
+**Location or Configuration:**
+
+::NAME-OF-SERVER | DESCRIPTION-OF-TEST-ENVIRONMENT
+
+**Test Description:**
+
+::Performed all [manual system tests](Test-Cases).
+
+**Test Run Results:**
+
+::Pending | Passed | FAILED
+
+**Notes and Questions:**
+
+- ::NOTE
+- ::QUESTION
+
+---
+
+## TR-21: Test Run
 
 **Date:**
 

@@ -1,13 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
-##### Project
+# Test Cases
+
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 [QA Plan](QA-Plan) > [Test Suite](Test-Suite) > Test Cases
 [System test case format](Test-Case-Format)
@@ -16,7 +17,7 @@
 
 ---
 
-### login-1: Normal User Login
+## login-1: Normal User Login
 
 **Purpose:**
 
@@ -57,7 +58,7 @@ test@user@nospam.com, empty}
 
 ---
 
-### login-2: Locked-out User Login
+## login-2: Locked-out User Login
 
 **Purpose:**
 
@@ -92,7 +93,7 @@ out.
 
 ---
 
-### unique-test-case-id1: Test Case Title
+## unique-test-case-id1: Test Case Title
 
 **Purpose:**
 
@@ -138,7 +139,7 @@ values are written in set notation, one per line. E.g.:
 
 ---
 
-### unique-test-case-id2: Test Case Title
+## unique-test-case-id2: Test Case Title
 
 **Purpose:**
 
@@ -184,7 +185,7 @@ values are written in set notation, one per line. E.g.:
 
 ---
 
-### unique-test-case-id3: Test Case Title
+## unique-test-case-id3: Test Case Title
 
 **Purpose:**
 
@@ -230,7 +231,7 @@ values are written in set notation, one per line. E.g.:
 
 ---
 
-### unique-test-case-id4: Test Case Title
+## unique-test-case-id4: Test Case Title
 
 **Purpose:**
 
@@ -276,7 +277,7 @@ values are written in set notation, one per line. E.g.:
 
 ---
 
-### unique-test-case-id5: Test Case Title
+## unique-test-case-id5: Test Case Title
 
 **Purpose:**
 
@@ -322,7 +323,7 @@ values are written in set notation, one per line. E.g.:
 
 ---
 
-### unique-test-case-id6: Test Case Title
+## unique-test-case-id6: Test Case Title
 
 **Purpose:**
 ::Short sentence or two about the aspect of the system is

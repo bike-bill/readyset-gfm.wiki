@@ -1,13 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
-##### Project
+# Feature Format
+
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [SRS](SRS) > [Feature Set](Feature-Set) > Feature Specification Format
 
@@ -24,7 +25,7 @@ as needed in your [Features](Features) document._
 
 ---
 
-### ::F-00: FEATURE NAME
+## ::F-00: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -54,7 +55,7 @@ Notes and Questions:
 
 ---
 
-### Feature Attribute Values
+## Feature Attribute Values
 
 - Priority
   - Essential: The system could not or would never be used without this feature. It would be much harder to test, document, or package the product without this feature.
@@ -75,7 +76,7 @@ Notes and Questions:
   - Safe: Implementing this feature as specified is just a matter of time and effort, there is no real risk of failure.
   - A "risk factor" is a task or fact that is currently in doubt, but that must turn out well in order for the feature to be successfully implemented. See tips on managing risk below.
 
-### Further Information
+## Further Information
 
 For more information on advice, see:
 

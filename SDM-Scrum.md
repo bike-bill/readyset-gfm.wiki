@@ -1,6 +1,6 @@
 # Software Development Methodology: Scrum
 
-##### Related Documents
+**Related Documents**
 
 - [SDM](SDM)
 - [The Scrum Guide &trade;](https://www.scrumguides.org/scrum-guide.html)

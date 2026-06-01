@@ -1,14 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Target and Benefits
 
-##### Project
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [Proposal](Proposal) > Target Audience and Benefits
 - [Project proposal](Proposal) > [User needs](User-Needs)
@@ -22,12 +22,12 @@ requirements. The list of benefits gives the sales team information on
 how to sell the product, and highlights important use cases and test
 cases.
 
-### Target Audience
+## Target Audience
 
 _TODO: Fill in the information above and below. Provided answers are only
 examples. Delete them and answer in your own words._
 
-#### What market segment is this product in?
+### What market segment is this product in?
 
 ::Console video games. Specifically, first-person shooters.
 
@@ -35,7 +35,7 @@ examples. Delete them and answer in your own words._
 
 ::Open source development tools for SQL database design.
 
-#### What is the target market for this product? Include specific defining characteristics?
+### What is the target market for this product? Include specific defining characteristics?
 
 ::Experienced console game players age 13-35 who enjoy first-person
 shooter games with detailed character animation models and
@@ -45,19 +45,19 @@ cinematic segments.
 games, and other content to high-end phones and who are concerned
 about the potential for viruses.
 
-#### What is the size of the total available market? Cite references for facts?
+### What is the size of the total available market? Cite references for facts?
 
 ::10,000 users \[[magazine article](#tbd)\].
 
 ::$10M, growing annually at 4% \[[industry analyst](#tbd)\].
 
-#### What are some other customer options or leading products that address the same needs?
+### What are some other customer options or leading products that address the same needs?
 
 - ::[Competitor 1](#tbd)
 - ::[Competitor 2](#tbd)
 - ::[Do-it-yourself solutions](#tbd)
 
-#### Are there any known customers for this product?
+### Are there any known customers for this product?
 
 - ::[MegaCorp, corporate I.T. department](#tbd)
 - ::[Worldwide Global Corporation](#tbd)
@@ -65,7 +65,7 @@ about the potential for viruses.
   operations team
 - ::Our own marketing, sales, and customer support departments
 
-### Benefits to Customers
+## Benefits to Customers
 
 _TODO: List high-level benefits that this product will provide. For each,
 identify the type of customer or user that will benefit. Each benefit
@@ -122,7 +122,7 @@ _TIP: If you can rank benefits by value, use numbered lists (the HTML
   - ::Benefit
   - ::Benefit
 
-### Potential Downside
+## Potential Downside
 
 _TODO: Could anyone be harmed or put at a disadvantage because of your
 system? List as above. Note, these are not risks to the success of your

@@ -1,15 +1,16 @@
-<!-- markdownlint-disable MD033 -->
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Test Suite
 
-##### Project
+<!-- markdownlint-disable MD033 -->
+
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [QA Plan](QA-Plan) > Test Suite
 - [Test case format](Test-Case-Format)
@@ -45,7 +46,7 @@ cases than you have written yet, mark it "TODO". If one cell or list
 item contains many tests, break that section out into its own table, as
 done for the enrollment feature below._
 
-### Test Cases by Business Object and Operation
+## Test Cases by Business Object and Operation
 
 <!-- Hint: turn off word wrapping to edit this big table -->
 
@@ -56,7 +57,7 @@ done for the enrollment feature below._
 | ::Room       | <ul><li>::[room-add-1](Test-Cases#room-add-1)</li><li>::[room-add-2](Test-Cases#room-add-2)</li></ul>                                                                 | ::[room-list-1](Test-Cases#room-list-1)       | ::TODO                                                                                                                                                                            | ::TODO                                           | ::TODO                                                                                                                        | ::N/A                                                                                                     |
 | ::Instructor | ::[inst-add-1](Test-Cases#inst-add-1)                                                                                                                                 | ::N/A                                         | ::[inst-edit-1](Test-Cases#inst-edit-1)                                                                                                                                           | ::[inst-delete-1](Test-Cases#inst-delete-1)      | ::N/A                                                                                                                         | <ul><li>::[inst-eval-1](Test-Cases#inst-eval-1)</li><li>::[inst-eval-2](Test-Cases#inst-eval-2)</li></ul> |
 
-### ::Test Cases for Enrolling in Courses
+## ::Test Cases for Enrolling in Courses
 
 | ::Course \ Student | ::New Freshman                                      | ::Senior                                            | ::Any Honors                                        | ::Other                                                                                                                                 |
 | ------------------ | --------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
@@ -64,7 +65,7 @@ done for the enrollment feature below._
 | ::Non-Major        | [::enroll-priority-2](Test-Cases#enroll-priority-2) | [::enroll-priority-1](Test-Cases#enroll-priority-1) | [::enroll-priority-1](Test-Cases#enroll-priority-1) | <ul><li>[::enroll-1](Test-Cases#enroll-1)</li><li>[::enroll-2](Test-Cases#enroll-2)</li><li>[::enroll-3](Test-Cases#enroll-3)</li></ul> |
 | ::Honors Course    | [::enroll-priority-1](Test-Cases#enroll-priority-1) | [::enroll-priority-1](Test-Cases#enroll-priority-1) | [::enroll-priority-1](Test-Cases#enroll-priority-1) | [::enroll-restricted-1](Test-Cases#enroll-restricted-1)                                                                                 |
 
-### Test Cases by Feature Priority
+## Test Cases by Feature Priority
 
 _TODO: Use this outline to make sure that high priority features are
 adequately tested. List features by priority, and then list the test
@@ -72,31 +73,31 @@ cases for each feature. If a feature needs more test cases, note that
 with "TODO"._
 
 - Essential
-  - ::[F-01](features#F-01):
+  - ::[F-01](Features#F-01):
     ::[student-add-1](Test-Cases#student-add-1)
     ::[student-add-2](Test-Cases#student-add-2)
     ::[student-add-3](Test-Cases#student-add-3)
-  - ::[F-02](features#F-02): [enroll-1](Test-Cases#enroll-1)
+  - ::[F-02](Features#F-02): [enroll-1](Test-Cases#enroll-1)
     ::[enroll-2](Test-Cases#enroll-2)
     ::[enroll-3](Test-Cases#enroll-3)
     ::[enroll-priority-1](Test-Cases#enroll-priority-1)
     ::[enroll-priority-2](Test-Cases#enroll-priority-2)
     ::[enroll-restricted-1](Test-Cases#enroll-restricted-1)
 - Expected
-  - ::[F-22](features#F-22):
+  - ::[F-22](Features#F-22):
     ::[student-search-1](Test-Cases#student-search-1)
     ::[student-search-2](Test-Cases#student-search-2)
     ::[course-search-1](Test-Cases#course-search-1)
-  - ::[F-23](features#F-23):
+  - ::[F-23](Features#F-23):
     ::[room-add-1](Test-Cases#room-add-1)
     ::[room-add-2](Test-Cases#room-add-2)
     ::[room-edit-1](Test-Cases#room-edit-1) TODO
 - Desired
-  - ::[F-31](features#F-31):
+  - ::[F-31](Features#F-31):
     ::[inst-eval-1](Test-Cases#inst-eval-1)
     ::[inst-eval-2](Test-Cases#inst-eval-2)
 
-### Test Cases by Use Case Priority
+## Test Cases by Use Case Priority
 
 _TODO: Use this outline to make sure that high priority use cases are
 adequately tested. List use cases by priority, and then list the test

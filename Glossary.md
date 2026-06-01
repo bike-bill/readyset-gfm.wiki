@@ -1,4 +1,5 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Glossary
+
 **Process impact:** This file as a dictionary of terms defined as they
 are used during the project. Writing out the definitions of terms and
 acronyms here helps keep other documents more concise and precise. A

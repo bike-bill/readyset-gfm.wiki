@@ -1,25 +1,25 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Legal Issues
 
-##### Project
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Release Audience
+**Release Audience**
 
 - ::General availability release ||
 - ::Customer-specific release: CUSTOMER(S) ||
 - ::Developer release (Internal usage only) ||
 - ::Early access release (Controlled external access)
 
-##### Intended Product License
+**Intended Product License**
 
 ::Commercial license
 
-##### Related Documents
+**Related Documents**
 
 - [Project proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
 - [Project Plan](Project-Plan) > [Resource needs](Resource-Needs)
@@ -35,7 +35,7 @@ _TODO: Fill in the information above and below. Add or remove rows as
 needed. Use the worksheet to help identify legal issues. Seek
 professional counsel for review as needed._
 
-### Ownership of Intellectual Property
+## Ownership of Intellectual Property
 
 | Component                  | Owner        | License              | Status                                        | Comments                                                       |
 | -------------------------- | ------------ | -------------------- | --------------------------------------------- | -------------------------------------------------------------- |
@@ -49,7 +49,7 @@ professional counsel for review as needed._
 | ::Other data               | ::Us         | ::Copyrighted        | ::In compliance                               |                                                                |
 | ::Special algorithm patent | ::Us         | ::Patent pending     | ::In compliance                               | ::Patent search done, patent application submitted             |
 
-### Regulatory Compliance
+## Regulatory Compliance
 
 | Type                     | Regulation                                        | Status          | Comments                                                  |
 | ------------------------ | ------------------------------------------------- | --------------- | --------------------------------------------------------- |
@@ -63,7 +63,7 @@ professional counsel for review as needed._
 > - Waived: we decided not to consider this aspect for this release
 > - Violated: we are not conforming. Comment should describe impact.
 
-### Legal Issues Checklist
+## Legal Issues Checklist
 
 The goal of this checklist is to help expose legal issues that might
 otherwise be missed. It does not help with the actual management of
@@ -73,39 +73,39 @@ _TODO: Answer the questions below. If multiple sample answers are
 provided, delete the ones that do not apply. Edit any provided answers
 as needed._
 
-#### Does the development organization hold trademarks on the product name and any other names used in marketing the product?
+### Does the development organization hold trademarks on the product name and any other names used in marketing the product?
 
 ::Yes. Make sure to defend your ownership.
 
 ::No. Make sure not to impinge on the trademarks of others.
 
-#### Does the development organization hold or license patents on intellectual property that is used in the product?
+### Does the development organization hold or license patents on intellectual property that is used in the product?
 
 ::Yes. Make sure to defend your ownership.
 
 ::No. Make sure not to impinge on the patents of others.
 
-#### Does the development organization hold or license copyrights on source code that is used in the product?
+### Does the development organization hold or license copyrights on source code that is used in the product?
 
 ::Yes. Make sure to defend your ownership.
 
 ::No. Make sure not to impinge on the patents of others.
 
-#### For each component in the product, is that component being used in a way that complies with its license?
+### For each component in the product, is that component being used in a way that complies with its license?
 
 ::Fill in details in table above.
 
-#### For each piece of copyrighted data in the product, is that data being used in a way that complies with its license?
+### For each piece of copyrighted data in the product, is that data being used in a way that complies with its license?
 
 ::Fill in details in table above.
 
-#### Was any component or data produced by another organization under contract?
+### Was any component or data produced by another organization under contract?
 
 ::Yes. Review the contract details for ownership and licensing.
 
 ::No. No action required.
 
-#### Does the product use technologies that are under export control?
+### Does the product use technologies that are under export control?
 
 ::Yes. But, we have no plans to export.
 
@@ -113,13 +113,13 @@ as needed._
 
 ::No. No action required.
 
-#### Does the product need to meet industry-specific regulations?
+### Does the product need to meet industry-specific regulations?
 
 ::Yes. Take steps to meet them. Specifically...
 
 ::No. No action needed.
 
-#### Does the product satisfy corporate policies (e.g., on privacy and security)?
+### Does the product satisfy corporate policies (e.g., on privacy and security)?
 
 ::Yes. Describe how each policy is satisfied..
 

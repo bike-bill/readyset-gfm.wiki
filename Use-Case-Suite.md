@@ -1,15 +1,16 @@
-<!-- markdownlint-disable MD033 -->
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Use Case Suite
 
-##### Project
+<!-- markdownlint-disable MD033 -->
+
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [SRS](SRS) > Use Case Suite
 - [Project proposal](Proposal) > [User needs](User-Needs)
@@ -44,7 +45,7 @@ tables that consider two aspects at a time, e.g., business objects vs.
 actor. If a certain section of the tree or table does not need use
 cases, explicitly mark it "N/A". Otherwise, mark it "TODO"._
 
-### Use Cases by Functional Area
+## Use Cases by Functional Area
 
 - ::User account management
   - ::[UC-00](Use-Cases#UC-00) Configure the site
@@ -76,7 +77,7 @@ cases, explicitly mark it "N/A". Otherwise, mark it "TODO"._
   - ::[UC-90](Use-Cases#UC-90) NAME OF USE CASE
   - ::[UC-91](Use-Cases#UC-91) NAME OF USE CASE
 
-### Use Cases by Stakeholder
+## Use Cases by Stakeholder
 
 This information is shown in the [use case diagram](LINK-TO-DIAGRAM),
 but it is shown here as a list or table so that missing use cases are
@@ -111,7 +112,7 @@ more noticeable.
   - ::[UC-90](Use-Cases#UC-90) NAME OF USE CASE
   - ::[UC-91](Use-Cases#UC-91) NAME OF USE CASE
 
-### Use Cases by Priority
+## Use Cases by Priority
 
 - Essential
   - ::[UC-00](Use-Cases#UC-00) Configure the site
@@ -137,7 +138,7 @@ more noticeable.
   - ::[UC-90](Use-Cases#UC-90) NAME OF USE CASE
   - ::[UC-91](Use-Cases#UC-91) NAME OF USE CASE
 
-### Use Cases by Business Object and Actor
+## Use Cases by Business Object and Actor
 
 <!-- Hint: turn off text wrap for this large table -->
 

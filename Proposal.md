@@ -1,22 +1,21 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Proposal
 
-##### Project
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Project Time-frame
+**Project Time-frame** 
 
 ::2003/1/16 to 2003/3/19
 
-##### Summary
-
+**Summary**
 ::2-4 SENTENCE SUMMARY
 
-##### Attached Worksheets
+**Attached Worksheets**
 
 Project Proposal > [Target audience and benefits](Target-and-Benefits)
 
-##### Related Documents
+**Related Documents**
 
 - [Project plan](Project-Plan) > [Resource needs](Resource-Needs)
 - [Glossary](Glossary)
@@ -29,14 +28,14 @@ approve work on this project. A clear and precise project plan helps set
 expectations that will be used later to evaluate the success of the
 project.
 
-### Background and Motivation
+## Background and Motivation
 
 _TODO: Replace the example text below with text that describes your
 project. What are the needs or problems that you are trying to address?
 Why do these needs (still) exist? Why are these problems worth solving?
 Who is the customer? Write 2-4 paragraphs._
 
-#### What is the setting and history behind this project?
+### What is the setting and history behind this project?
 
 ::Video games were originally designed and built as stand-alone
 systems with the user playing against the machine. Although many
@@ -48,7 +47,7 @@ prolonged period. This is important to video game vendors because it
 can result in increased revenue and extend the sales life of
 their products.
 
-#### What is the problem to be addressed?
+### What is the problem to be addressed?
 
 ::There are 100 million users on the Internet, and hundreds of
 websites dedicated to video game playing teams, called "clans". If
@@ -57,7 +56,7 @@ takes a lot of their time. There is a need for a faster way for
 users to find high quality clan websites that interest them and that
 will allow them to join.
 
-#### What are some current approaches to this problem?
+### What are some current approaches to this problem?
 
 ::Users can tell each other about clan websites, but that is not
 scalable because it depends on manual steps by people who may not be
@@ -68,7 +67,7 @@ always out of date and do not rate the quality of the websites.
 - ::[Example of current manually maintained clan website](#tbd)
 - ::[Link to existing competitor](#tbd)
 
-#### Why is this problem worth solving or worth solving better?
+### Why is this problem worth solving or worth solving better?
 
 ::A better clan directory service would be valuable because it could
 greatly increase player satisfaction and allow them to spend more
@@ -77,7 +76,7 @@ directory would cause players to use that website rather than the
 existing directories. The benefit to us could come in the form of
 revenue from advertising and service fees from video game vendors.
 
-#### How will this product be better than previous approaches?
+### How will this product be better than previous approaches?
 
 ::We add innovative new features. Our affiliate directory will be
 larger an more detailed. We will offer built-in tools for managing
@@ -97,7 +96,7 @@ as sales, marketing, partnerships, support, training, etc. The
 product will have some simple built-in "hooks" that leverage
 those advantages.
 
-#### Where is there more information on this problem?
+### Where is there more information on this problem?
 
 ::The following pages provide additional background and motivation:
 
@@ -105,14 +104,14 @@ those advantages.
 - ::[Industry analysis's report on massive-multi-player game market](#tbd)
 - ::[Quotes from game players](#tbd)
 
-### Goal
+## Goal
 
-#### What is the goal of this project?
+### What is the goal of this project?
 
 ::This project will produce an engine for clan directory websites that
 allows players to quickly find, evaluate, and join clans.
 
-#### What are the defining features and benefits of this product?
+### What are the defining features and benefits of this product?
 
 - ::Reusable website engine with functionality for creating,
   editing, deleting, searching, categorizing, browsing, rating,
@@ -128,7 +127,7 @@ allows players to quickly find, evaluate, and join clans.
   proper permissions to edit, delete, or join a clan. This will
   prevent cheating or the submission of false information.
 
-#### Where are other documents that further explain the goal of this project?
+### Where are other documents that further explain the goal of this project?
 
 - ::[Mock-up](LINK-TO-MOCKUP)
 - ::[Early user stories](LINK-TO-EARLY-STORIES)
@@ -136,7 +135,7 @@ allows players to quickly find, evaluate, and join clans.
 - ::[Comparison to existing competitors](LINK-TO-COMPARISON)
 - ::[Draft feature list](LINK-TO-DRAFT-FEATURES)
 
-### Scope
+## Scope
 
 _TODO: Replace the sample text below with a clear statement of the scope
 of your project. What are the high-level things that you plan to do, and
@@ -168,7 +167,7 @@ application that help build a good gaming community.
 | ::Keeping track of which users are in which clans                                      | ::Tracking all user activity on the site and producing custom reports                                                                                                                                     |
 | ::Displaying advertisements to visitors. Billing advertisers for impressions.          | ::Automatically selecting ads that fit the visitor's interests. On-line management of advertising or real-time reporting to advertisers. Participating in existing banner advertising affiliate networks. |
 
-### Deliverables
+## Deliverables
 
 _TODO: Briefly list project deliverables. When you are done, what will
 you deliver to the customer? This can be copied from the draft project
@@ -180,9 +179,9 @@ plan and simplified to reduce technical detail._
 - ::On-line help for end users
 - ::Command-line advertising configuration tool and report generator
 
-### Risks and Rewards
+## Risks and Rewards
 
-#### What are the main risks of this project?
+### What are the main risks of this project?
 
 1. ::There is a potential conflict between the goals of a
    high-quality appearance and one that is completely customizable.
@@ -206,7 +205,7 @@ plan and simplified to reduce technical detail._
    of functional enhancements that can be individually slipped to
    later releases if needed.
 
-#### What are the main rewards if this project succeeds?
+### What are the main rewards if this project succeeds?
 
 ::If we accomplish the elements of our plan, our clan directory
 website engine will replace existing clan directory websites and
@@ -216,7 +215,7 @@ challenges above will determine time to market, the speed of
 adoption, the amount of web traffic, and thus the generated revenue
 over time.
 
-### Project Plan
+## Project Plan
 
 See attached draft of [project plan](Project-Plan)
 and [resource needs](Resource-Needs).

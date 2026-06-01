@@ -1,14 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Security Worksheet
 
-##### Project
+**Project**
 
 ::PROJECT-NAME
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [Design](Design) > Design Security
 - ::LINKS TO RELEVANT STANDARDS
@@ -16,24 +16,24 @@
 
 ---
 
-### Overview
+## Overview
 
 _TODO: Answer the questions below to help you design needed security features. Some example text is provided. Add or delete text as needed._
 
-#### What are the most important facts that a developer should know about the security of this system?
+### What are the most important facts that a developer should know about the security of this system?
 
 ::PARAGRAPH OR BULLETS
 
-#### What are the ranked goals for security in this system?
+### What are the ranked goals for security in this system?
 
 1. ::[Data security](Glossary-Standard-Terms#data_security)
 2. ::[Intrusion prevention](Glossary-Standard-Terms#intrusion_prevention)
 3. ::[Abuse prevention](Glossary-Standard-Terms#abuse_prevention)
 4. ::[Auditability](Glossary-Standard-Terms#auditability)
 
-### Security Mechanisms
+## Security Mechanisms
 
-#### What physical security mechanisms will be used?
+### What physical security mechanisms will be used?
 
 - ::Servers will be kept in a locked room with door code known only
   to administrators.
@@ -43,7 +43,7 @@ _TODO: Answer the questions below to help you design needed security features. S
   be removed).
 - ::Backup tapes are stored in a locked cabinet in a locked room.
 
-#### What network security mechanisms will be used?
+### What network security mechanisms will be used?
 
 - ::A firewall device limits access to specific network ports (e.g.,
   port 80 for web server access).
@@ -62,7 +62,7 @@ _TODO: Answer the questions below to help you design needed security features. S
 - ::All network communication takes place over a LAN that does not
   have any connections to the Internet.
 
-#### What operating system security will be used?
+### What operating system security will be used?
 
 - ::Operating system user accounts will never be created on the
   servers, other than those needed by the application itself.
@@ -81,7 +81,7 @@ _TODO: Answer the questions below to help you design needed security features. S
   system so that the data is protected if the media itself is
   stolen or somehow accessed.
 
-#### What application security mechanisms will be used?
+### What application security mechanisms will be used?
 
 - ::Values input into every field are validated before use
 - ::Usernames and passwords are required for access
@@ -120,25 +120,25 @@ _TODO: Answer the questions below to help you design needed security features. S
 - ::The HTML generation layer will be responsible for preventing cross-site-scripting (XSS) attacks.
 - ::The application will prevent Cross-Site Request Forgery (CSRF) attacks. It will do this by performing updates to the database only after a POST, and checking that the referring page was served by the system for every POST. Browsers that do not report HTTP-Referrer will not be supported.
 
-### Security Checklist
+## Security Checklist
 
-#### Protection of data: To what extent has this been achieved?
-
-::2-4 SENTENCES
-
-#### Prevention of intrusion: To what extent has this been achieved?
+### Protection of data: To what extent has this been achieved?
 
 ::2-4 SENTENCES
 
-#### Prevention of abuse: To what extent has this been achieved?
+### Prevention of intrusion: To what extent has this been achieved?
 
 ::2-4 SENTENCES
 
-#### Accountability/auditing: To what extent has this been achieved?
+### Prevention of abuse: To what extent has this been achieved?
 
 ::2-4 SENTENCES
 
-#### Have these security mechanisms been communicated to the development team and other stakeholders?
+### Accountability/auditing: To what extent has this been achieved?
+
+::2-4 SENTENCES
+
+### Have these security mechanisms been communicated to the development team and other stakeholders?
 
 ::Yes, everyone understands. Feedback is welcome.
 

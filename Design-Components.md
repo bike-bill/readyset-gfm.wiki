@@ -1,13 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
-##### Project
+# Components Worksheet
+
+**Project**
 
 ::PROJECT-NAME
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [Design](Design) > [Architecture](Design-Architecture) > Design Components
 - ::LINKS TO RELEVANT STANDARDS
@@ -33,7 +34,7 @@ made from other documents, issues, and email messages._
 
 ---
 
-### C-00: COMPONENT NAME
+## C-00: COMPONENT NAME
 
 **Description:**
 
@@ -49,7 +50,7 @@ made from other documents, issues, and email messages._
 
 ---
 
-### C-01: COMPONENT NAME
+## C-01: COMPONENT NAME
 
 **Description:**
 
@@ -65,7 +66,7 @@ made from other documents, issues, and email messages._
 
 ---
 
-### C-10: COMPONENT NAME
+## C-10: COMPONENT NAME
 
 **Description:**
 
@@ -81,7 +82,7 @@ made from other documents, issues, and email messages._
 
 ---
 
-### C-11: COMPONENT NAME
+## C-11: COMPONENT NAME
 
 **Description:**
 
@@ -97,7 +98,7 @@ made from other documents, issues, and email messages._
 
 ---
 
-### C-12: COMPONENT NAME
+## C-12: COMPONENT NAME
 
 **Description:**
 
@@ -113,7 +114,7 @@ made from other documents, issues, and email messages._
 
 ---
 
-### C-20: COMPONENT NAME
+## C-20: COMPONENT NAME
 
 **Description:**
 

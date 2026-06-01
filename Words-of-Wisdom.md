@@ -1,4 +1,5 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Words of Wisdom
+
 The original [ReadySET Pro](http://readysetpro.com) words of wisdom are [here](http://www.readysetpro.com/words-of-wisdom).
 
 ***

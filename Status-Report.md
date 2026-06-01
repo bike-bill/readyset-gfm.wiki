@@ -1,4 +1,4 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Status Report
 
 _TODO: Copy this file for each status report. Fill in the information
 below. Email a notification to stakeholders when this report is made
@@ -7,57 +7,49 @@ available._
 _TODO: Edit the rows in the following table. In some rows, multiple
 examples are given, you should select/edit only one._
 
-##### Project
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Status Report Date
-
+**Status Report Date**
 ::YEAR/MONTH/DAY
 
-##### Next Internal Release Number
-
+**Next Internal Release Number**
 ::X.Y.Z
 
-##### Release Date
-
+**Release Date**
 - ::Original estimate: YEAR/MONTH/DAY
 - ::Current estimate: YEAR/MONTH/DAY
 - ::Change Since Last Report: No change
 - ::Change Since Last Report: Slipped 2 days
 - ::Change Since Last Report: Saved 4 days
 
-##### Open Issues (needing development)
-
+**Open Issues (needing development)**
 - ::[17 defects](ISSUE-TRACKER-QUERY)
 - ::[8 enhancements](#tbd)
 
-##### Resolved Issues (pending verification)
-
+**Resolved Issues (pending verification)**
 - ::[0 defects](#tbd)
 - ::[2 enhancements](#tbd)
 
-##### Closed Issues
-
+**Closed Issues**
 - ::[34 defects](#tbd)
 - ::[3 enhancements](#tbd)
 
-##### Resources used this period
-
+**Resources used this period**
 - ::PERSON-NAME: 18 hours.
 - ::PERSON-NAME: 15 hours.
 - ::PERSON-NAME: 10 hours.
 - ::PERSON-NAME: 12 hours.
 
-##### Status Summary
-
+**Status Summary**
 - ::Project completed. This is the final status report.
 - ::Low risk. Project on track.
 - ::Medium risk. Problems are being dealt with.
 - ::High risk. Advice from management and stakeholders needed.
 - ::Project canceled. This is the final status report.
 
-##### Related Documents
+**Related Documents**
 
 - [Project plan](Project-Plan) > [Resource needs](Resource-Needs)
 - [QA plan](QA-Plan)
@@ -70,7 +62,7 @@ status so that they may correctly set expectations. Reasoned
 explanations of slight changes in schedule are much better than major
 unexplained slips.
 
-### Detailed Status
+## Detailed Status
 
 TODO: Provide 1-4 paragraphs describing what has happened on this
 project. The text below is just an example, replace it with your own
@@ -88,7 +80,7 @@ words.
 [issue 101](ISSUE-TRACKER-URL), and [issue 129](ISSUE-TRACKER-URL) to a later
 release. These issues were selected because ...
 
-### Risk Management
+## Risk Management
 
 _TODO: List 3-10 of the top project risks that are still outstanding.
 This list may be an **updated** copy from [project plan](Project-Plan.html#Risk-Management)
@@ -103,7 +95,7 @@ or a previous status report._
 - ::There may be a mis-alignment of stakeholder goals or expectations.
   HOW TO AVOID/MITIGATE?
 
-### Upcoming Activity
+## Upcoming Activity
 
 _TODO: Provide a few bullets describing what you will do between now and
 the next status report. The text below is just an example, replace it
@@ -122,7 +114,7 @@ possible._
 - ::Revise our integration procedure
 - ::Release version X.Y.Z
 
-### Tracking to Plan
+## Tracking to Plan
 
 _TODO: Copy the Work Breakdown Structure from the [project plan](Project-Plan) and paste it here.
 Add a new column for actual effort spent so far by all team members._

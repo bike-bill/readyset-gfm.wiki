@@ -1,4 +1,4 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Document Cross Reference
 
 _TODO: This template is not done yet. Feel free to contribute your ideas._
 
@@ -7,7 +7,7 @@ development process. Documenting artifact types helps define the inputs and
 outputs of each development task. The producer/consumer matrix helps document
 the software development workflow.
 
-### Artifact Producer / Consumer Matrix
+## Artifact Producer / Consumer Matrix
 
 | Read By \ Written By | Everyone                                           | Project Manager                                                          | Product Manager                                      | Dev Team                                                                                 | QA Team                                                      | Tech Writer                                              | Tech Support   | Operations | Sales                      |
 | -------------------- | -------------------------------------------------- | ------------------------------------------------------------------------ | ---------------------------------------------------- | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------ | -------------------------------------------------------- | -------------- | ---------- | -------------------------- |

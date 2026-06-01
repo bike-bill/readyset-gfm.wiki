@@ -1,13 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
-##### Project
+# Features
+
+**Project**
 
 ::PROJECT-NAME
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [SRS](SRS) > [Feature Set](Feature-Set) > Features
 - [Feature format](Feature-Format)
@@ -40,7 +41,7 @@ unambiguous. E.g.,_
 
 ---
 
-### ::F-00: Site Configuration
+## ::F-00: Site Configuration
 
 Priority: ::Essential
 
@@ -67,7 +68,7 @@ Notes and Questions:
 
 ---
 
-### ::F-01: User registration
+## ::F-01: User registration
 
 Priority: **::Essential**
 
@@ -103,7 +104,7 @@ Notes and Questions:
 
 ---
 
-### ::F-02: FEATURE NAME
+## ::F-02: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -130,7 +131,7 @@ Notes and Questions:
 
 ---
 
-### ::F-03: FEATURE NAME
+## ::F-03: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -158,7 +159,7 @@ Notes and Questions:
 
 ---
 
-### ::F-10: FEATURE NAME
+## ::F-10: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -186,7 +187,7 @@ Notes and Questions:
 
 ---
 
-### ::F-11: FEATURE NAME
+## ::F-11: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -214,7 +215,7 @@ Notes and Questions:
 
 ---
 
-### ::F-12: FEATURE NAME
+## ::F-12: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -242,7 +243,7 @@ Notes and Questions:
 
 ---
 
-### ::F-13: FEATURE NAME
+## ::F-13: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -270,7 +271,7 @@ Notes and Questions:
 
 ---
 
-### ::F-20: FEATURE NAME
+## ::F-20: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -298,7 +299,7 @@ Notes and Questions:
 
 ---
 
-### ::F-21: FEATURE NAME
+## ::F-21: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -326,7 +327,7 @@ Notes and Questions:
 
 ---
 
-### ::F-22: FEATURE NAME
+## ::F-22: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -354,7 +355,7 @@ Notes and Questions:
 
 ---
 
-### ::F-23: FEATURE NAME
+## ::F-23: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -382,7 +383,7 @@ Notes and Questions:
 
 ---
 
-### ::F-30: FEATURE NAME
+## ::F-30: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -410,7 +411,7 @@ Notes and Questions:
 
 ---
 
-### ::F-31: FEATURE NAME
+## ::F-31: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -438,7 +439,7 @@ Notes and Questions:
 
 ---
 
-### ::F-32: FEATURE NAME
+## ::F-32: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 
@@ -466,7 +467,7 @@ Notes and Questions:
 
 ---
 
-### ::F-33: FEATURE NAME
+## ::F-33: FEATURE NAME
 
 Priority: ::Essential | Expected | Desired | Optional
 

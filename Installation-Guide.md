@@ -1,39 +1,36 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Installation / Quick Start Guide
 
 _TODO: Fill in information about this product. Make sure to use the
 **product** name and **external** release number, not internal
 information._
 
-##### Product
-
+**Product**
 ::PRODUCT-NAME
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Release Date
-
+**Release Date**
 ::YEAR/MONTH/DAY
 
-##### Customer Support
-
+**Customer Support**
 :: For more information or support, please visit our
 [website](::http://www.COMPANY.com/products/PRODUCT-NAME/) or
 email us at <::support@COMPANY.com>
 
 ---
 
-### Introduction
+## Introduction
 
 ::This document describes how to install and get started with
 PRODUCT-NAME.
 
-### Minimal System Requirements
+## Minimal System Requirements
 
 ::System requirements are described in the [release notes](Release-Notes).
 
-### Installation
+## Installation
 
 _TODO: Give detailed installation instructions. Make sure to test these
 instructions by doing them yourself on a target machine._
@@ -42,7 +39,7 @@ _TIP: For development releases, or products that are reusable components
 rather than end-user applications, you should include information on
 needed development and bugging tools, e.g., Ant and JUnit._
 
-#### What other software must be installed first?
+### What other software must be installed first?
 
 ::Before you can install this product, you must install the following
 packages:
@@ -52,7 +49,7 @@ packages:
 - ::[MySQL database](http://mysql.com/)
 - ::[OTHER PACKAGES](http://)
 
-#### How do I install PRODUCT-NAME?
+### How do I install PRODUCT-NAME?
 
 :: Please follow these steps
 
@@ -62,7 +59,7 @@ packages:
 3. ::STEP
 4. ::STEP
 
-#### How can I uninstall PRODUCT-NAME?
+### How can I uninstall PRODUCT-NAME?
 
 1. ::STEP
 2. ::STEP
@@ -70,17 +67,17 @@ packages:
 3. ::STEP
 4. ::STEP
 
-#### What if I encounter problems?
+### What if I encounter problems?
 
 ::Please see the troubleshooting section in the [FAQ](FAQ).
 
-### Getting Started
+## Getting Started
 
 _TODO: Briefly describe how the user would accomplish one or two of the
 main use cases for new users. For development releases or reusable
 components, include instructions on running unit tests._
 
-#### How can I run post-install unit tests?
+### How can I run post-install unit tests?
 
 1. :Compile the source code by typing "ant"
 2. :Run unit tests by typing "ant test"
@@ -88,7 +85,7 @@ components, include instructions on running unit tests._
    - ::A detailed test report for any failed tests will be
      in build/test-out.
 
-#### ::How can I quickly get started using PRODUCT-NAME?
+### ::How can I quickly get started using PRODUCT-NAME?
 
 1. ::STEP
 2. ::STEP

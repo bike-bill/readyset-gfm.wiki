@@ -1,13 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
-##### Project
+# Demo Script
+
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [Project proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
 - [SRS](SRS) > [Use case suite](Use-Case-Suite)
@@ -16,18 +17,18 @@
 
 ---
 
-### Demo Planning
+## Demo Planning
 
 *TODO: Think through your goals for this demo.*
 
-#### Who is the target audience for this demo?
+### Who is the target audience for this demo?
 
 - ::Investors and potential investors
 - ::Potential customers
 - ::Management, other developers, or partners
 - ::End users as part of training
 
-#### What is your main goal for this demo?
+### What is your main goal for this demo?
 
 - ::To convince the audience to make a decision and take action. E.g., a
   sales call.
@@ -37,7 +38,7 @@
 - ::To provide evidence of progress. E.g., showing your boss that you
   are done with the UI.
 
-#### What main points will you use to achieve your goal?
+### What main points will you use to achieve your goal?
 
 - ::This product automates much of the user's task, thus increasing
   productivity and cutting costs.
@@ -51,13 +52,13 @@
 - ::We have build 7 out of 10 features, and it turns out that one of
   the remaining features cannot possibly work like the others.
 
-#### How much time is available to present the demo?
+### How much time is available to present the demo?
 
 - ::10 minutes, no questions
 - ::10 minutes, plus questions
 - ::30 minutes, including questions
 
-#### What equipment and setup is needed to give the demo?
+### What equipment and setup is needed to give the demo?
 
 - ::One person. Any computer with a web browser.
 - ::One person. Any computer where we can install from CD or
@@ -66,7 +67,7 @@
   pre-installed, a wireless networking base station, and a hand-held
   with a wireless networking card.
 
-### Demo Script
+## Demo Script
 
 *TODO: Outline the steps of the demo. Plan out what you will do and say.
 Practice three times to make sure that all system features actually work
@@ -77,7 +78,7 @@ being shown at each step? Is the demo too fast? Too slow? Too long? Are
 you interested? What are your questions or concerns? Do you strongly
 disagree with any points?*
 
-#### ::Beginning
+### ::Beginning
 
 - ::SET EXPECTATIONS
 - ::SET THE STAGE
@@ -85,7 +86,7 @@ disagree with any points?*
   - ::DEMO STEP
   - ::DEMO STEP
 
-#### ::Middle
+### ::Middle
 
 - ::KEY POINT
   - ::DEMO STEP
@@ -97,7 +98,7 @@ disagree with any points?*
   - ::DEMO STEP
   - ::DEMO STEP
 
-#### ::Ending
+### ::Ending
 
 - ::FINAL POINT
   - ::DEMO STEP
@@ -105,7 +106,7 @@ disagree with any points?*
 - ::CONCLUSION OR SUMMARY
 - ::CALL-TO-ACTION OR NEXT-STEPS
 
-### Anticipated Questions
+## Anticipated Questions
 
 *TODO: Write down a few common questions that you expect to be asked, and
 good answers.*
@@ -113,32 +114,32 @@ good answers.*
 *TIP: You can leave some less critical points out of the demo and only
 use them if someone asks a question.*
 
-#### ::How does this compare to OTHER-PRODUCT?
+### ::How does this compare to OTHER-PRODUCT?
 
 ::ANSWER
 
-#### ::What happens if you do X or Y?
+### ::What happens if you do X or Y?
 
 ::It would do Z.
 
-#### ::When will your product be ready?
+### ::When will your product be ready?
 
 - ::We have announced a release date of July 17th.
 - ::We are planning a release this Winter, but no specific date has
   been set.
 - ::We have not announced a release date yet.
 
-### Demo Checklist
+## Demo Checklist
 
 *TODO: Use the following questions to help you evaluate your demo.*
 
-#### Are you making the right points in the right order?
+### Are you making the right points in the right order?
 
 ::Yes, we feel that we will accomplish our goals.
 
 ::No, we need to better prioritize our points.
 
-#### Can it be presented in the available time?
+### Can it be presented in the available time?
 
 ::Yes, we could even add more or finish early.
 
@@ -150,7 +151,7 @@ fewer points.
 
 ::No, we need to change the available time.
 
-#### Do all system features actually work as needed?
+### Do all system features actually work as needed?
 
 ::Yes, everything is finished and working.
 
@@ -162,7 +163,7 @@ something fails.
 ::No, we need to quickly fix the system and/or change the demo to make
 our points without exposing defects.
 
-#### Does the demo end effectively?
+### Does the demo end effectively?
 
 ::Yes, viewers will be satisfied and convinced.
 
@@ -170,7 +171,7 @@ our points without exposing defects.
 small but complete story, and that audience members understand our
 key points.
 
-#### Does the demo raise questions that it does not answer?
+### Does the demo raise questions that it does not answer?
 
 ::No, the demo is very complete.
 

@@ -1,14 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Design
 
-##### Project
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Attached Worksheets
+**Attached Worksheets**
 
 - Design > [Architecture Worksheet](Design-Architecture)
 - Design > [Source Organization and Build Worksheet](Design-Src-Org)
@@ -17,7 +17,7 @@
 - Design > [Persistent Storage Worksheet](Design-Persistence)
 - Design > [Security Worksheet](Design-Security)
 
-##### Related Documents
+**Related Documents**
 
 - [SRS](SRS) > [Use case suite](Use-Case-Suite)
 - [SRS](SRS) > [Feature set](Feature-Set)
@@ -33,20 +33,20 @@ This design document describes a system that will satisfy the requirements of th
 
 _TODO: Fill in the sections below. Add ore remove items as needed for your project._
 
-### Introduction
+## Introduction
 
-#### How is this design document organized?
+### How is this design document organized?
 
 This main page describes the system design in terms of packages,
 classes, relationships, and behavior. Several attached worksheets
 address specific aspects of the overall system design, such as user
 interface and database design.
 
-#### What are the most important facts that a developer should know about this design?
+### What are the most important facts that a developer should know about this design?
 
 ::PARAGRAPH or BULLETS
 
-#### What are the prioritized goals of this design?
+### What are the prioritized goals of this design?
 
 1. ::[Correctness](Glossary-Standard-Terms#correctness)
 2. ::[Feasibility](Glossary-Standard-Terms#feasibility)
@@ -57,16 +57,16 @@ interface and database design.
 7. ::[Testability](Glossary-Standard-Terms#testability)
 8. ::[Efficiency](Glossary-Standard-Terms#efficiency)
 
-### UML Structural Design
+## UML Structural Design
 
 _TODO: Link to a design model and/or design diagrams that describe your
 system's structure in detail._
 
-#### The system's structural design is described in the following UML model
+### The system's structural design is described in the following UML model
 
 ::[MODEL-NAME](LINK-TO-MODEL-FILE).
 
-#### The system's structural design is described in the following UML structural diagrams
+### The system's structural design is described in the following UML structural diagrams
 
 - ::[PACKAGE OVERVIEW DIAGRAM](LINK-TO-DIAGRAM)
 - ::PACKAGE-NAME
@@ -79,16 +79,16 @@ system's structure in detail._
 
 ::ANY ADDITIONAL NOTES OR COMMENTS
 
-### UML Behavioral Design
+## UML Behavioral Design
 
 _TODO: Link to a design model and/or design diagrams that describe your
 system's behavior in detail._
 
-#### The system's behavioral design is described in the following UML model
+### The system's behavioral design is described in the following UML model
 
 ::[MODEL-NAME](LINK-TO-MODEL-FILE)
 
-#### The system's behavioral design is described in the following UML behavioral diagrams
+### The system's behavioral design is described in the following UML behavioral diagrams
 
 - State Diagrams
   - ::[DIAGRAM-NAME](LINK-TO-DIAGRAM)
@@ -105,46 +105,46 @@ system's behavior in detail._
 
 ::ANY ADDITIONAL NOTES OR COMMENTS
 
-### UML Design Checklist
+## UML Design Checklist
 
 _TODO: Answer the following questions to help evaluate your design. Add
 or remove questions to fit your project. If you cannot answer a question
 positively, that may indicate an aspect of the design that should be
 revised._
 
-#### Correctness: How do you know that this design is correct?
+### Correctness: How do you know that this design is correct?
 
 ::2-4 SENTENCES
 
-#### Feasibility: What indicates that this design can be implemented and tested with the planned amount of time and effort?
+### Feasibility: What indicates that this design can be implemented and tested with the planned amount of time and effort?
 
 ::2-4 SENTENCES
 
-#### Understandability: What makes this design understandable?
+### Understandability: What makes this design understandable?
 
 ::2-4 SENTENCES
 
-#### Implementation phase guidance: Does the design suggest reasonable implementation tasks?
+### Implementation phase guidance: Does the design suggest reasonable implementation tasks?
 
 ::2-4 SENTENCES
 
-#### Modularity: How have concerns been separated and addressed in distinct modules?
+### Modularity: How have concerns been separated and addressed in distinct modules?
 
 ::2-4 SENTENCES
 
-#### Extensibility: How can new features can be easily added later?
+### Extensibility: How can new features can be easily added later?
 
 ::2-4 SENTENCES
 
-#### Testability: What makes this system easy to test?
+### Testability: What makes this system easy to test?
 
 ::2-4 SENTENCES
 
-#### Efficiency: Does the system consume an acceptable amount of time, storage space, bandwidth, and other resources?
+### Efficiency: Does the system consume an acceptable amount of time, storage space, bandwidth, and other resources?
 
 ::2-4 SENTENCES
 
-#### Has the design been communicated to the development team and other stakeholders?
+### Has the design been communicated to the development team and other stakeholders?
 
 - ::Yes, everyone understands. Feedback is welcome.
 - ::No, this is a risk that is noted in the

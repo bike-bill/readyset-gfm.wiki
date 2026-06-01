@@ -1,4 +1,5 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Home
+
 ## Project Overview
 
 ### Mission and Scope
@@ -34,7 +35,7 @@ is written in the status reports, not here._
 
 ::We have completed our second beta release and are currently working on
 adding more of the functionality described in our product
-[specification](srs) and fixing defects.
+[specification](SRS) and fixing defects.
 
 ::The next major milestone is a third beta release with nearly complete
 functionality and a wider set of testers.
@@ -52,7 +53,7 @@ functionality and a wider set of testers.
 
 | By Audience          | Documents                                                                                                                                                                                                                                                                      |
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| For Everyone:        | [Home](Home), [Project Proposal](Proposal), [Target Audience and Benefits](Target-and-Benefits), [Statement of User Needs](User-Needs), [Software Requirements Specification](SRS), [Project Plan](Project-plan), [Release Checklist](Release-Checklist), [Glossary](Glossary) |
+| For Everyone:        | [Home](Home), [Project Proposal](Proposal), [Target Audience and Benefits](Target-and-Benefits), [Statement of User Needs](User-Needs), [Software Requirements Specification](SRS), [Project Plan](Project-Plan), [Release Checklist](Release-Checklist), [Glossary](Glossary) |
 | For Management:      | [Project Resource Needs](Resource-Needs), [Status Report](Status-Report)                                                                                                                                                                                                       |
 | For Developers:      | [Design](Design), [Review Meeting Notes](Review-Meeting-Notes), [Software Development Methodology](SDM)                                                                                                                                                                        |
 | For QA:              | [QA Plan](QA-Plan)                                                                                                                                                                                                                                                             |

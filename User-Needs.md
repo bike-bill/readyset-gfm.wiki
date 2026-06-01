@@ -1,14 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# User Needs
 
-##### Project
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Attached worksheets
+**Attached Worksheets**
 
 - User needs > [Interview notes](interview-notes.html)
 
-##### Related Documents
+**Related Documents**
 
 - [Project proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
 - [Software requirements specification](SRS)
@@ -24,7 +24,7 @@ SRS precise and makes the tasks of verification and validation more
 effective. This document is _not_ an informal draft of the SRS, it is
 different document with a complementary purpose.
 
-### Agreed Goals
+## Agreed Goals
 
 _TODO: Has there been a clear statement of the overall goal of this
 project that the stakeholders agree to? If so, paste it here or add a
@@ -43,14 +43,14 @@ project description](LINK) that has been agreed to by all stakeholders.
 project needs to achieve. When a single joint vision is agreed to, it
 will be hyper-linked from here.
 
-### Environment
+## Environment
 
 _TODO: Briefly describe various aspects of the environment where the
 software will be used. Describe the environment as it \*is\* or \*will be\*,
 not what you would wish it to become. The text below gives a few
 examples._
 
-#### What is the system's business environment?
+### What is the system's business environment?
 
 :: Each real estate agent works with a set of potential buyers
 and sellers. Real estate agents do not share customer data with
@@ -64,7 +64,7 @@ than they would choose to read, the challenge is in having the most
 fun with the least effort. This website must be familiar to players
 who have used other sites, but it must also be better.
 
-#### What is the system's physical environment?
+### What is the system's physical environment?
 
 :: This system is a web server that will run on a machine in a
 co-located data center with 24x7 monitoring, UPS,
@@ -76,7 +76,7 @@ while the user is walking from one section of the warehouse
 to another. Lighting is good in that environment, but there are many
 noises and distractions.
 
-#### What is the system's technology environment (hardware and software)?
+### What is the system's technology environment (hardware and software)?
 
 :: 60% of game players have machines with P-II or equivalent
 processors, while 30% have P-I machines, and 10% have less
@@ -86,7 +86,7 @@ monitors or laptops with 1024x768 resolution are also common.
 :: 65% of game players are using Windows 98 or Me. 30% are using NT,
 2000, or XP. The remaining 5% use Mac OS X, Mac OS 9, or Linux.
 
-### Stakeholders / Actors
+## Stakeholders / Actors
 
 _TODO: List and describe the stakeholders for this product. These can be
 named individuals or roles that people play. For each stakeholder,
@@ -103,14 +103,14 @@ staff, technical writers, supervisors of users, and your own sales and
 marketing department. You can find clues in manuals and marketing
 materials for competing products._
 
-#### ::All
+### ::All
 
 :: All stakeholders share the following key needs:
 
 1. ::Security against abuses by other site visitors
 2. ::Convenient access to the site any time over the Internet
 
-#### ::Player
+### ::Player
 
 :: Players want to have fun. That means a sense of discovery,
 challenge, satisfaction, and community. Some players who become
@@ -128,7 +128,7 @@ computer science.
 3. ::Understand the date and time of tournament play
 4. ::Easily report cheaters
 
-#### ::Player > Advanced player
+### ::Player > Advanced player
 
 :: Advanced players seek more challenges to continue the sense
 of discovery. They tend to play over 20 hours a week. They have seen
@@ -140,19 +140,19 @@ more of the game details, now the need to see the "big picture".
 2. ::Understand relationships between clans
 3. ::Understand overall schedule of tournaments
 
-#### ::STAKEHOLDER1
+### ::STAKEHOLDER1
 
 ::PARAGRAPH
 
-#### ::STAKEHOLDER2
+### ::STAKEHOLDER2
 
 ::PARAGRAPH
 
-#### ::STAKEHOLDER3
+### ::STAKEHOLDER3
 
 ::PARAGRAPH
 
-### Notes from Interviews and Brainstorming
+## Notes from Interviews and Brainstorming
 
 _TODO: Keep a log of your requirements gathering. Paste in notes from any
 face-to-face or telephone conversations with stakeholders or from
@@ -160,27 +160,27 @@ brainstorming sessions with members of the development team. If the
 communication took place via email, link to it in the archive or paste
 it here._
 
-#### ::DATE, INTERVIEWEE
+### ::DATE, INTERVIEWEE
 
 ::[interview with INTERVIEWEE](interview-notes.html)
 
-#### ::DATE-1, INTERVIEWEE
+### ::DATE-1, INTERVIEWEE
 
 ::NOTES FROM INTERVIEW...(pasted here)
 
-#### ::DATE-2, INTERVIEWEE
+### ::DATE-2, INTERVIEWEE
 
 ::NOTES FROM INTERVIEW...(pasted here)
 
-#### ::DATE-3, PARTICIPANTS
+### ::DATE-3, PARTICIPANTS
 
 ::NOTES FROM BRAINSTORMING SESSION...(pasted here)
 
-#### ::DATE-4, PARTICIPANTS
+### ::DATE-4, PARTICIPANTS
 
 ::[email from INTERVIEWEE](LINK-TO-ARCHIVE)
 
-### User Stories
+## User Stories
 
 _TODO: Write brief user stories to explain how various actors would
 interact with the system (directly and indirectly) to accomplish a
@@ -190,7 +190,7 @@ concrete terms. In this description of user needs, do not make
 assumptions about details of the system, instead focus on the users.
 Note the source of each user story._
 
-#### ::invited-to-join
+### ::invited-to-join
 
 :: John has gotten pretty good at SuperShooter by playing on public
 servers about 8 hours a week for the last 3 weeks. John has chatted
@@ -199,26 +199,26 @@ member of the RedDawn clan. That clan plays a tournament on a
 private server Friday nights. Bob invites John to visit the RedDawn
 website and join. (Source: [INTERVIEWEE](interview-notes.html))
 
-#### finding-the-tournament
+### finding-the-tournament
 
 :: Bob is visiting his friend. He tries to use his friend's computer to
 log onto the RedDawn SuperShooter tournament. But, he does not
 remember the exact name of the server. So, he visits the RedDawn
 clan website to find that information. (Source: PERSON-NAME)
 
-#### STORY-NAME-1
+### STORY-NAME-1
 
 :: PARAGRAPH
 
-#### STORY-NAME-2
+### STORY-NAME-2
 
 :: PARAGRAPH
 
-#### STORY-NAME-3
+### STORY-NAME-3
 
 :: PARAGRAPH
 
-### Performance and Capacity Needs
+## Performance and Capacity Needs
 
 _TODO: Briefly list the stakeholders' desired values for various aspects
 of the system capacity. If you have a good idea about averages or rates

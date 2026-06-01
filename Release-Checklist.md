@@ -1,22 +1,21 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Release Checklist
 
 _TODO: For each release, copy this file and fill in answers to the
 questions. In cases where multiple answers are already written, delete
 those answers that do not apply._
 
-##### Project
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### External release number
-
+**External release number**
 ::X.Y.Z
 
-##### Release audience
+**Release Audience**
 
 - ::General availability release
 - ::Customer-specific release: CUSTOMER(S)
@@ -37,7 +36,7 @@ resulting documents. Add new items as needed for your particular project
 or process. Any uncovered problems or tasks should be tracked in the
 issue tracker._
 
-### Marketing / Product Management
+## Marketing / Product Management
 
 | Item                                                                     | Status  | Comments |
 | ------------------------------------------------------------------------ | ------- | -------- |
@@ -46,7 +45,7 @@ issue tracker._
 | ::All marketing documents have been updated                              | Pending |          |
 | ::Marketing / Product Management is satisfied with this release          | Pending |          |
 
-### Development
+## Development
 
 | Item                                                   | Status  | Comments |
 | ------------------------------------------------------ | ------- | -------- |
@@ -59,7 +58,7 @@ issue tracker._
 | ::All unit test code has been updated                  | Pending |          |
 | ::The development team is satisfied with this release  | Pending |          |
 
-### Quality Assurance {#quality-assurance}
+## Quality Assurance {#quality-assurance}
 
 | Item                                            | Status  | Comments |
 | ----------------------------------------------- | ------- | -------- |
@@ -69,7 +68,7 @@ issue tracker._
 | ::All fixed defects have been verified as fixed | Pending |          |
 | ::The QA team is satisfied with this release    | Pending |          |
 
-### Release Engineering / Configuration Management
+## Release Engineering / Configuration Management
 
 | Item                                                                                                                 | Status  | Comments |
 | -------------------------------------------------------------------------------------------------------------------- | ------- | -------- |
@@ -77,7 +76,7 @@ issue tracker._
 | ::Change-control practices have been followed, meaning that the released product does not contain unapproved changes | Pending |          |
 | ::The RelEng team is satisfied with this release                                                                     | Pending |          |
 
-### User Experience
+## User Experience
 
 | Item                                                      | Status  | Comments |
 | --------------------------------------------------------- | ------- | -------- |
@@ -85,7 +84,7 @@ issue tracker._
 | ::On-line and printed user documentation has been updated | Pending |          |
 | ::The UE team is satisfied with this release              | Pending |          |
 
-### Technical Support / Operations
+## Technical Support / Operations
 
 | Item                                                                                                         | Status  | Comments |
 | ------------------------------------------------------------------------------------------------------------ | ------- | -------- |
@@ -96,7 +95,7 @@ issue tracker._
 | ::Troubleshooting guide has been updated                                                                     | Pending |          |
 | ::The tech support / operations teams are satisfied with this release                                        | Pending |          |
 
-### Services / Training
+## Services / Training
 
 | Item                                                                             | Status  | Comments |
 | -------------------------------------------------------------------------------- | ------- | -------- |
@@ -105,7 +104,7 @@ issue tracker._
 | ::Training materials have been updated                                           | Pending |          |
 | ::Services / Training is satisfied with this release                             | Pending |          |
 
-### Legal
+## Legal
 
 | Item                                                                          | Status  | Comments |
 | ----------------------------------------------------------------------------- | ------- | -------- |
@@ -114,7 +113,7 @@ issue tracker._
 | ::We conform to all relevant laws and regulations (e.g., export, safety)      | Pending |          |
 | ::The legal team is satisfied with this release                               | Pending |          |
 
-#### Possible status values
+### Possible status values
 
 - Pending: Work still needs to be done
 - N/A: This item cannot logically apply

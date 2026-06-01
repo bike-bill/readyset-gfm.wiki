@@ -1,30 +1,26 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# User Guide
 
 _TODO: Fill in information on this product. Make sure to use the
 **product** name and **external** release number, not internal
 information._
 
-##### Product
-
+**Product**
 ::[PRODUCT-NAME](http://www.COMPANY.com/products/PRODUCT-NAME/)
 
-##### Release Number
-
+**Release Number**
 ::X.Y.Z
 
-##### Release Date
-
+**Release Date**
 ::YEAR/MONTH/DAY
 
-##### Customer Support
-
+**Customer Support**
 ::For more information or support, please visit our
 [website](http://www.COMPANY.com/products/PRODUCT-NAME/) or email
 us at <support@COMPANY.com>
 
 ---
 
-### Table of Contents
+## Table of Contents
 
 _TODO: Fill in the user guide outline below._
 

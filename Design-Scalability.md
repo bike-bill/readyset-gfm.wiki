@@ -1,14 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Scalability Worksheet
 
-##### Project
+**Project**
 
 ::PROJECT-NAME
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [Design](Design) > Scalability
 - ::LINKS TO RELEVANT STANDARDS
@@ -16,14 +16,14 @@
 
 ---
 
-### Overview
+## Overview
 
 _TODO: Briefly describe the approach to scalability. Rank your
 scalability goals for this design._
 
 ::2-4 SENTENCES.
 
-### Relevant parameters
+## Relevant parameters
 
 | Parameter          | Description                                                                             |
 | ------------------ | --------------------------------------------------------------------------------------- |
@@ -32,22 +32,22 @@ scalability goals for this design._
 | ::map_size         | ::Number of game squares in the playing area. E.g., a 10 x 25 map would be 250 squares. |
 | ::game_pieces      | ::Number of game pieces on the playing area at a given time.                            |
 
-### Scalability Mechanisms
+## Scalability Mechanisms
 
-### Performance Goals and Estimates
+## Performance Goals and Estimates
 
 | Action        | Goal         | Time Formula                | Description                                                                 |
 | ------------- | ------------ | --------------------------- | --------------------------------------------------------------------------- |
 | ::login       | ::1 second   | ::O(Log(registered_users))  | ::Time that it takes to look up a user by their login name in the database. |
 | ::display_map | ::1/5 second | ::O(map_size + game_pieces) | ::Time that it takes to redraw the game map and all game pieces.            |
 
-### System Scalability Checklist
+## System Scalability Checklist
 
 How well do these mechanisms support the achievement of your goals?
 
 ::2-4 SENTENCES
 
-#### Have these scalability mechanisms been communicated to the development team and other stakeholders?
+### Have these scalability mechanisms been communicated to the development team and other stakeholders?
 
 ::Yes, everyone understands. Feedback is welcome.
 

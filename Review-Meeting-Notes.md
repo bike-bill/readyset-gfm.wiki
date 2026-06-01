@@ -1,36 +1,32 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Review Meeting Notes
 
-##### Project
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Release Number
-
+**Release Number**
 ::X.Y.Z
 
-##### Location of Meeting
-
+**Location of Meeting**
 ::LOCATION, BUILDING, ROOM
 
-##### Date and Time of Meeting
-
+**Date and Time of Meeting**
 ::YEAR/MONTH/DAY HH:MM
 
-##### Attendees
-
+**Attendees**
 - ::PERSON-NAME
 - ::PERSON-NAME
 - ::PERSON-NAME
 - ::PERSON-NAME
 
-##### Related Documents
+**Related Documents**
 
 - [QA Plan](QA-Plan) > Review Meeting Notes
 - [Review Meeting Checklists](Review-Meeting-Checklists)
 
 ---
 
-### Documents and Code Reviewed at this Meeting
+## Documents and Code Reviewed at this Meeting
 
 - ::[Feature list section of requirements](#tbd)
 - ::[Multi-user section of requirements](#tbd)
@@ -38,7 +34,7 @@
 - ::[HelloStream.java](/source/browse/PROJECT-NAME/src/HelloStream.java)
 - ::[HelloPanel.java](/source/browse/PROJECT-NAME/src/HelloPanel.java)
 
-### Meeting Minutes
+## Meeting Minutes
 
 _TODO: Fill in the information above and write a brief summary of what
 happened at the meeting. The text below is just a sample._
@@ -63,7 +59,7 @@ entered into the issue tracker and marked with the word "review".
 HelloStream.java need to be inspected again. HelloPanel was not
 inspected, it still needs review.
 
-### Action Items
+## Action Items
 
 ::All defects and tasks identified in this review are being tracked in the
 issue tracker.

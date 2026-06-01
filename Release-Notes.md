@@ -1,4 +1,4 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Release Notes
 
 _TODO: For each release, copy this file and fill in the needed
 information._
@@ -6,27 +6,23 @@ information._
 _TODO: Make sure to use the **product** name and **external** release
 number, not internal information._
 
-##### Product
-
+**Product**
 ::[PRODUCT-NAME](http://www.COMPANY.com/products/PRODUCT-NAME/)
 
-##### Release Number
-
+**Release Number**
 ::X.Y.Z
 
-##### Release Date
-
+**Release Date**
 ::YEAR/MONTH/DAY
 
-##### Customer Support
-
+**Customer Support**
 ::For more information or support, please visit our
 [website](http://www.COMPANY.com/products/PRODUCT-NAME/) or email us
 at <support@COMPANY.com>
 
 ---
 
-### Introduction
+## Introduction
 
 ::This document contains the release notes for PRODUCT-NAME version X.Y.Z.
 The following sections describe the release in detail and provide
@@ -69,7 +65,7 @@ critical upgrade release that addresses recently discovered security
 holes. All users of previous X.Y releases should upgrade immediately to
 this release.
 
-### What's New?
+## What's New?
 
 _TODO: Briefly list major user-visible enhancements. Or, note that
 nothing major has been added. Technical issues should only be mentioned
@@ -84,11 +80,11 @@ information can be helpful._
 - ::Many improvements to the product's quality, reliability, ease of
   use, and performance. See "Recent Changes" below for details.
 
-### Installation and Upgrade Notes
+## Installation and Upgrade Notes
 
 _TODO: Fill in these sections. The text here is only an example._
 
-#### ::Installation
+### ::Installation
 
 ::See the [installation instructions](Installation-Guide) for full details.
 Please note that in this release, ...
@@ -97,7 +93,7 @@ Please note that in this release, ...
 release" or "early access" version of this product before installing
 this release.
 
-#### ::Manifest
+### ::Manifest
 
 ::This release consists of the following items:
 
@@ -107,41 +103,41 @@ this release.
 - ::User guide
 - ::Product source code and build instructions
 
-### ::Minimum System Requirements
+## ::Minimum System Requirements
 
-#### ::System Processor
+### ::System Processor
 
 ::800MHz
 
-#### ::System Memory
+### ::System Memory
 
 ::256MB
 
-#### ::Free Disk Space
+### ::Free Disk Space
 
 ::10MB
 
-#### ::Operating System
+### ::Operating System
 
 ::Windows 2000, Windows XP, Mac OS X, Linux (kernel 2.4)
 
-#### ::Networking
+### ::Networking
 
 ::Internet access
 
-#### ::Existing Software
+### ::Existing Software
 
 - ::Standard e-mail client
 - ::Popular web browser (IE6, NN7)
 - ::SuperWaveEdit(TM) 2.0.2 (Needed for custom playback modes)
 
-#### ::Version Compatibility
+### ::Version Compatibility
 
 ::Files saved by earlier versions of this product may be used with
 this version. However, wave files saved in version W.Y.Z, must be
 updated by using the WaveUpgrade utility.
 
-### Recent Changes
+## Recent Changes
 
 _TODO: Query your public issue tracking system to produce a report of
 changes in this release. Include the issue number, type, and one-line
@@ -159,7 +155,7 @@ proprietary information._
 - ::ENHANCEMENT [08259](#tbd) Retro stereo-mode
 - ::ENHANCEMENT [10202](#tbd) Techno-mode
 
-### Known Problems and Workarounds
+## Known Problems and Workarounds
 
 _TODO: Query your public issue tracking system to produce a report of
 defects discovered in this release, or in previous releases that are

@@ -1,14 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Feature Set
 
-##### Project
+**Project**
 
 ::PROJECT-NAME
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [SRS](SRS) > Feature Set
 - [Project proposal](Proposal) > [User needs](User-Needs)
@@ -37,7 +37,7 @@ _TIP: Refer back to the user stories in your [user needs](User-Needs)
 document and to the [use case suite](Use-Case-Suite).
 Use them for ideas and make sure that you cover all of them._
 
-### Features by Release and Priority
+## Features by Release and Priority
 
 _TODO: Select subset of features can be implemented for a given release.
 When features are listed in priority order, choosing the features to
@@ -69,7 +69,7 @@ consider estimated effort and risk._
     - ::[F-30](Features#f-30_feature_name) NAME OF FEATURE
     - ::[F-32](Features#f-32_feature_name) NAME OF FEATURE
 
-### Features by Release and Risk
+## Features by Release and Risk
 
 - ::Release 1.0
   - ::[F-00](Features#f-00_site_configuration) Safe : Site configuration
@@ -93,7 +93,7 @@ consider estimated effort and risk._
   - ::[F-32](Features#f-32_feature_name) 2-Risks : NAME OF FEATURE
   - ::Total unique risk factors: 2
 
-### Features by Functional Area
+## Features by Functional Area
 
 - ::FUNCTIONAL AREA ONE
   - ::[F-00](Features#f-00_site_configuration) Site configuration

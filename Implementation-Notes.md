@@ -1,14 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Implementation Notes
 
-##### Project
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [Software Requirements Specification](SRS)
 - [Release notes](Release-Notes)
@@ -29,13 +29,13 @@ certain behavior as normal or abnormal). If significantly more
 information is needed, it should be organized into a larger "operations
 guide".
 
-### Type of Implementation
+## Type of Implementation
 
 _TODO: Fill in information that will help other engineers understand this
 system at-a-glance. Feel free to use relevant technical terms and name
 specific technology platforms._
 
-#### Type of system
+### Type of system
 
 - ::Desktop GUI application ||
 - ::Unix-style command ||
@@ -47,24 +47,24 @@ specific technology platforms._
 - ::Reusable class framework ||
 - ::Browser Plug-in
 
-#### Programming Language(s)
+### Programming Language(s)
 
 - ::Java ||
 - ::Perl, Unix shell scripts
 
-#### Data Storage
+### Data Storage
 
 - ::Flat files using XML ||
 - ::Flat files using Java properties file format ||
 - ::Flat files using Java object serialization format ||
 - ::SQL database: MySQL
 
-#### UI Technologies
+### UI Technologies
 
 - ::Java Swing ||
 - ::XHTML, CSS, JavaScript
 
-##### Security Technologies
+#### Security Technologies
 
 - ::Authentication: None needed ||
 - ::Authentication: Local username and password file ||
@@ -74,47 +74,47 @@ specific technology platforms._
 - ::Encryption: None needed ||
 - ::Encryption: SSL
 
-### Runtime Environment
+## Runtime Environment
 
 _TODO: List and describe runtime objects that make up a running system.
 These objects may be referred to by name in the sections below._
 
-#### Processes
+### Processes
 
 - ::Main application process
 - ::Client and server processes
 - ::Cron tasks
 - ::Operating system services or drivers
 
-#### Configuration Files
+### Configuration Files
 
 - ::PRODUCT-NAME.conf: stores application configuration in Java properties file format.
 - ::Section of httpd.conf: configures components of the Apache webserver
 
-#### Database Table
+### Database Table
 
 - ::TABLE_ONE: Each row represents a ...
 - ::TABLE_TWO: Each row represents a ...
 - ::TABLE_THREE: Each row represents a ...
 - ::See the persistence design document.
 
-#### Data Files
+### Data Files
 
 - ::\*.ext: Data files saved by the user on their local hard disk.
 - ::/var/PRODUCT-NAME/upload-XXXX.dat: Files uploaded to the server.
 
-#### Temporary Files
+### Temporary Files
 
 - ::/tmp/PRODUCT-NAME.pid: Process ID of the currently running server process.
 - ::/tmp/upload-XXXX.dat: Files uploaded to the server before they are processed.
 
-#### Log Files
+### Log Files
 
 - ::error.log: Serious errors are put in the normal Apache error log. Must be writable by Unix user httpd.
 - ::PRODUCT-NAME.log: Messages indicating the progress of normal operations and some errors. Must be writable by Unix user httpd.
 - ::Log files are rotated nightly. Old logs are archived in ANOTHER LOCATION.
 
-### Implementation of Specific Features
+## Implementation of Specific Features
 
 _TODO: Write short descriptions of interesting or unexpected algorithms,
 limiting assumptions, or any other implementation detail that will
@@ -133,46 +133,46 @@ automatically run by the operating system._
   - ::DETAILS
   - ::DETAILS
 
-### Operational Procedures
+## Operational Procedures
 
 _TODO: Briefly describe procedures that should be followed by operations
 engineers when the system is being run in an ASP production environment._
 
-#### Install
+### Install
 
 ::See the [installation guide](Installation-Guide)
 
-#### Upgrade
+### Upgrade
 
 ::See the [installation guide](Installation-Guide)
 
-#### Start Server
+### Start Server
 
 1. ::STEP 1
 2. ::STEP 2
 3. ::STEP 3
 
-#### Stop Server
+### Stop Server
 
 1. ::STEP 1
 2. ::STEP 2
 3. ::STEP 3
 
-#### Reload Config Files
+### Reload Config Files
 
 1. ::STEP 1
 2. ::STEP 2
 3. ::STEP 3
 
-#### Monitor Activity
+### Monitor Activity
 
 ::Watch the PRODUCT-NAME.log and error.log.
 
-#### Periodic Cleanup
+### Periodic Cleanup
 
 ::On rare occasion, /tmp/upload-XXXX.dat files can be left behind. Any such files that are more than a day old can safely be removed.
 
-### Security
+## Security
 
 _TODO: Write notes on security to help operations engineers keep the
 system secure while it is in operation._
@@ -189,7 +189,7 @@ The security of the system depends on the following external factors
 - ::STEP
 - ::STEP
 
-### Performance and Scalability
+## Performance and Scalability
 
 _TODO: Write notes on performance and scalability to help operations
 engineers operate the system efficiently._
@@ -198,7 +198,7 @@ engineers operate the system efficiently._
 
 ::NOTES ON SCALABILITY.
 
-### Implementation Notes Checklist
+## Implementation Notes Checklist
 
 Do these implementation notes provide enough information for operations engineers?
 

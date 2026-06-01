@@ -1,18 +1,18 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Project Plan
 
-##### Project
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Project Time-frame
+**Project** Time-frame
 
 ::START-DATE - END-DATE
 
-##### Attached worksheets
+**Attached Worksheets**
 
 - Plan > [Resource Needs](Resource-Needs)
 
-##### Related Documents
+**Related Documents**
 
 - [Project Proposal](Proposal) > [Target audience and benefits](Target-and-Benefits)
 - [Software development methodology](SDM)
@@ -28,19 +28,19 @@ project.
 _TODO: Fill in the information above and below. Add or remove rows as
 needed. Use the worksheet to help identify and scope resource needs._
 
-### Summary of Project
+## Summary of Project
 
-#### What are the business problem, scope, and goal of this project?
+### What are the business problem, scope, and goal of this project?
 
 For a summary of this project, see the [Project proposal](Proposal).
 
-#### Who will sponsor, manage, and lead the project?
+### Who will sponsor, manage, and lead the project?
 
 - ::Sponsor: PERSON-NAME
 - ::Manager: PERSON-NAME
 - ::Technical lead: PERSON-NAME
 
-#### What authority does the project manager have?
+### What authority does the project manager have?
 
 - ::Hire, dismiss, or reassign personnel in his/her department
 - ::Hire contract employees or manage subcontractors
@@ -49,7 +49,7 @@ For a summary of this project, see the [Project proposal](Proposal).
 - ::Negotiate requirements and schedules with customers
 - ::Negotiate with vendors, suppliers, and partners
 
-#### What planning lessons were learned in previous releases?
+### What planning lessons were learned in previous releases?
 
 ::None yet. This is the first release.
 
@@ -60,20 +60,20 @@ For a summary of this project, see the [Project proposal](Proposal).
   On this project, we will actually estimate the number of undetected defects.
 - ::Issue XXXX made us realize that we forgot to plan time for DEVELOPMENT-TASK.
 
-### Summary of Methodology
+## Summary of Methodology
 
-#### What general development approach will be used?
+### What general development approach will be used?
 
 ::THREE TO FIVE SENTENCES OR BULLETS HERE. COVER GENERAL APPROACH, IMPORTANT ASSUMPTIONS, KEY PRACTICES, AND PROJECT COORDINATION CONTROLS.
 
 For more information see the [Software Development Methodology](SDM).
 
-#### How will the project team be organized?
+### How will the project team be organized?
 
 - ::The development team will consist of ...
 - ::The change control board will consist of ...
 
-#### What development and collaboration tools will be use?
+### What development and collaboration tools will be use?
 
 ::We plan to use the following tools extensively through out the project:
 
@@ -84,7 +84,7 @@ For more information see the [Software Development Methodology](SDM).
 - ::Automated build system
 - ::Automated unit test system
 
-#### How will changes be controlled?
+### How will changes be controlled?
 
 - ::Requests for requirements changes will be tracked in the issue tracker
 - ::The change control board ([CCB](Glossary#ccb)) will review requested changes and authorize work on them as appropriate
@@ -92,7 +92,7 @@ For more information see the [Software Development Methodology](SDM).
 - ::After the [code complete](Glossary#codecomplete) milestone, no entirely new product source code will be added to this release.
 - ::All source code commit log messages must refer to a specific issue ID, after the feature complete milestone.
 
-#### How will this plan be updated?
+### How will this plan be updated?
 
 ::This project plan will be updated as needed throughout the project.
 It will be placed under version control and instructions for
@@ -100,7 +100,7 @@ accessing it will be on the [project website](Home). Any
 change to the plan will cause an automatic notification to be sent
 to a project mailing list.
 
-### Work Breakdown Structure and Estimates
+## Work Breakdown Structure and Estimates
 
 _TODO: List tasks that will be needed for this project. Keep dividing
 tasks into subtasks until you feel that you have enough detail to expose
@@ -149,7 +149,7 @@ finished. Don't worry about renumbering if you delete a step._
 | 6.1.     | ::Postmortem report                                        | 10h       |
 |          | ::Total                                                    | 329 hours |
 
-### Deliverables in this Release
+## Deliverables in this Release
 
 _TODO: List project deliverables in detail, with delivery dates._
 
@@ -160,7 +160,7 @@ _TODO: List project deliverables in detail, with delivery dates._
 | Deliverable Name | ::Description Description Description Description Description | Delivery Date |
 | Deliverable Name | ::Description                                                 | Delivery Date |
 
-### Schedule for this Release
+## Schedule for this Release
 
 _TODO: Make the rows in this table match the steps in your WBS above. If
 you have a large number of detailed steps, you can skip the most
@@ -188,7 +188,7 @@ sum for each type of task._
 | ::6.            | 00   | 00   | 00   | 00   | 00   | 00   | 00   | 00   | 00   | 00   | 00   | 00   | 00         |
 | ::Weekly Totals | 00   | 00   | 00   | 00   | 00   | 00   | 00   | 00   | 00   | 00   | 00   | 00   | 00         |
 
-### Risk Management
+## Risk Management
 
 _TODO: List and rank the major risks of this project, and what you plan
 to do to mitigate each risk. If you don't plan to do anything to
@@ -197,7 +197,7 @@ worksheet](Risks)._
 
 Please see the [risks worksheet](Risks).
 
-#### The main risks of this project are
+### The main risks of this project are
 
 1. ::There is a potential conflict between the goals of a high-quality appearance and one that is completely customizable. We can only succeed if players find the web site appealing, and game vendors can customize it with no more effort than would be needed to build a static website. We already have a design in mind that will address this risk and we will review it with a web site designer who worked for a game vendor site.
 2. ::There are significant technical difficulties in building a web site and web application. This will be a risk because one person on our team has much experience with the relevant tools and technologies. Although the others will learn, we will certainly make some mistakes and sub-optimal choices. We will address this risk by scoping the project such that we have enough time to train and to review the design and implementation.
@@ -224,16 +224,16 @@ Please see the [risks worksheet](Risks).
 14. ::There may be a mis-alignment of stakeholder goals or expectations.
     HOW TO AVOID/MITIGATE?
 
-### Project Planning Dependencies
+## Project Planning Dependencies
 
-#### Does this project conflict or compete for resources with any other project?
+### Does this project conflict or compete for resources with any other project?
 
 ::No, this is the only project that we are working on.
 
 ::Yes, and we have determined how many hours each person can actually
 dedicate to this project.
 
-#### Are the same human or machine resources allocated to maintenance of past versions and/or planning of future versions during this release time period?
+### Are the same human or machine resources allocated to maintenance of past versions and/or planning of future versions during this release time period?
 
 ::No, this is the first release and we will not plan the next release.
 
@@ -242,14 +242,14 @@ their time maintaining previous releases and planning future
 releases during this release time frame. Some weeks may be higher if
 an urgent patch to a previous release is needed.
 
-#### Does this project depend on the success of any other project?
+### Does this project depend on the success of any other project?
 
 ::No, this project stands alone.
 
 ::Yes, project P1 must provide library L, and project P2 must prove
 the usability of feature F, and....
 
-#### Does any other project depend on this project?
+### Does any other project depend on this project?
 
 ::No, project is not producing any components that will be used in
 other current projects.
@@ -257,7 +257,7 @@ other current projects.
 ::Yes, we must produce library L for our project and support users of
 L in projects P1 and P2.
 
-#### Are there any other important dependencies that will affect this project?
+### Are there any other important dependencies that will affect this project?
 
 ::No, everything is covered above.
 

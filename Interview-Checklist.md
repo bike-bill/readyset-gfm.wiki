@@ -1,6 +1,6 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Interview Checklist
 
-##### Related Documents
+**Related Documents**
 
 - [User Needs](User-Needs)
 - [Interview Notes](interview-notes.html)
@@ -10,7 +10,7 @@
 **Process impact:** This checklist will help you plan customer
 interviews.
 
-### Pre-Interview Checklist
+## Pre-Interview Checklist
 
 1. Decide what goals you want to accomplish
 2. Prepare a list of questions
@@ -45,7 +45,7 @@ interviews.
 6. Schedule an interview a time and place for the
    interviewee's convenience. Plan on the interview lasting one hour.
 
-### Interview Checklist
+## Interview Checklist
 
 1. Be prompt, courteous, and business-like
 2. Introduce yourself and explain why you are there
@@ -86,7 +86,7 @@ interviews.
 16. Make sure to leave contact information
 17. Thank the interviewee for their time
 
-### Post-Interview Checklist
+## Post-Interview Checklist
 
 1. Within 24 hours, read your notes and fill in any important details
    that were said but not written down

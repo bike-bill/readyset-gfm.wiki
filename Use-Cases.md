@@ -1,14 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Use Cases
 
-##### Project
+**Project**
 
 ::PROJECT-NAME
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [SRS](SRS) > [Use Case Suite](Use-Case-Suite) > Use Cases
 - [Project proposal](Proposal) > [User needs](User-Needs), [SRS](SRS) > [Feature set](Feature-Set)
@@ -23,7 +23,7 @@ _TODO: Note any aspects that are common to all use cases here. This helps
 keep the use cases themselves short. If any use case is an exception,
 note it's specific value to replace or add to the default._
 
-### Default Aspects of All Use Cases
+## Default Aspects of All Use Cases
 
 **Direct Actors:**
 
@@ -54,7 +54,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-00: Configure the site
+## UC-00: Configure the site
 
 **Summary:**
 
@@ -93,7 +93,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-01: Register as a new user
+## UC-01: Register as a new user
 
 **Summary:**
 
@@ -128,7 +128,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-02: Request new password
+## UC-02: Request new password
 
 **Summary:**
 
@@ -152,7 +152,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-03: Edit user profile
+## UC-03: Edit user profile
 
 **Summary:**
 
@@ -172,7 +172,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-04: View user profile
+## UC-04: View user profile
 
 **Summary:**
 
@@ -196,7 +196,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-10: Create course
+## UC-10: Create course
 
 **Summary:**
 
@@ -224,7 +224,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-11: View catalog description
+## UC-11: View catalog description
 
 **Summary:**
 
@@ -251,7 +251,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-20: Enroll in course
+## UC-20: Enroll in course
 
 **Summary:**
 
@@ -282,7 +282,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-21: Drop a course
+## UC-21: Drop a course
 
 **Summary:**
 
@@ -312,7 +312,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-30: View room description
+## UC-30: View room description
 
 **Summary:**
 
@@ -332,7 +332,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-31: Assign course to room
+## UC-31: Assign course to room
 
 **Summary:**
 
@@ -354,7 +354,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-40: USE CASE NAME
+## UC-40: USE CASE NAME
 
 **Summary:**
 
@@ -406,7 +406,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-41: USE CASE NAME
+## UC-41: USE CASE NAME
 
 **Summary:**
 
@@ -458,7 +458,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-42: USE CASE NAME
+## UC-42: USE CASE NAME
 
 **Summary:**
 
@@ -510,7 +510,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-50: USE CASE NAME
+## UC-50: USE CASE NAME
 
 **Summary:**
 
@@ -562,7 +562,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-51: USE CASE NAME
+## UC-51: USE CASE NAME
 
 **Summary:**
 
@@ -614,7 +614,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-52: USE CASE NAME
+## UC-52: USE CASE NAME
 
 **Summary:**
 
@@ -666,7 +666,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-60: USE CASE NAME
+## UC-60: USE CASE NAME
 
 **Summary:**
 
@@ -718,7 +718,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-61: USE CASE NAME
+## UC-61: USE CASE NAME
 
 **Summary:**
 
@@ -770,7 +770,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-62: USE CASE NAME
+## UC-62: USE CASE NAME
 
 **Summary:**
 
@@ -822,7 +822,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-70: USE CASE NAME
+## UC-70: USE CASE NAME
 
 **Summary:**
 
@@ -874,7 +874,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-71: USE CASE NAME
+## UC-71: USE CASE NAME
 
 **Summary:**
 
@@ -926,7 +926,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-72: USE CASE NAME
+## UC-72: USE CASE NAME
 
 **Summary:**
 
@@ -978,7 +978,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-80: USE CASE NAME
+## UC-80: USE CASE NAME
 
 **Summary:**
 
@@ -1030,7 +1030,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-81: USE CASE NAME
+## UC-81: USE CASE NAME
 
 **Summary:**
 
@@ -1082,7 +1082,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-82: USE CASE NAME
+## UC-82: USE CASE NAME
 
 **Summary:**
 
@@ -1134,7 +1134,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-90: USE CASE NAME
+## UC-90: USE CASE NAME
 
 **Summary:**
 
@@ -1186,7 +1186,7 @@ _TIP: See detailed tips in the
 
 ---
 
-### UC-91: USE CASE NAME
+## UC-91: USE CASE NAME
 
 **Summary:**
 

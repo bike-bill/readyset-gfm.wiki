@@ -1,18 +1,19 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
-##### Project
+# Risks
+
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [Project plan](Project-Plan)
 - [Software development methodology](SDM)
 
-##### References
+**References**
 
 - [Risk Management during Requirements](http://www.systemsguild.com/pdfs/s5req.lo%201.pdf) by Tom DeMarco and Tim Lister
 - [Taxonomy-Based Risk Identification](http://www.sei.cmu.edu/pub/documents/93.reports/pdf/tr06.93.pdf) by Carr, Konda, Monarch, Ulrich, and Walker (SEI)
@@ -41,9 +42,9 @@ or medium likelihood and marginal impact.
 _TODO: You should update these lists regularly. They should be reviewed
 by customers and developers from time to time._
 
-### General contingency plans
+## General contingency plans
 
-#### Catastrophic risks
+### Catastrophic risks
 
 ::If a catastrophic risk occurs we will make an honest reassessment of
 the viability of the project and involve the relevant
@@ -56,7 +57,7 @@ take away our lessons learned and any valuable project bi-products.
 pretend everything is fine and hope that none of the
 stakeholders notice.
 
-#### Risks that consume development resources
+### Risks that consume development resources
 
 ::The project has a fixed deadline. The requirements are prioritized.
 If we lose time, we will reduce project scope.
@@ -68,21 +69,21 @@ delay delivery.
 features, and meet with the customers to reconsider scope and
 delivery date.
 
-#### ::OTHER RISK TYPE
+### ::OTHER RISK TYPE
 
 ::OTHER CONTINGENCY PLAN
 
-### Major risks
+## Major risks
 
 | Name            | Description                                                                                                                     | Likelihood | Impact                   | Plan                                                                                                                                                                       | Status | Owner             |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ----------------- |
 | ::Requirements  | Requirements are only partly known at project start. Customers may not allocate sufficient resources to exploring requirements. | Medium     | Critical to Catastrophic | Requirements will be detailed first for the top priority goals. Indicator: Track the rate at which requirements are discovered. Contingency: request more customer effort. | Amber  | Requirements Lead |
 | ::Goals         | Stakeholders goals may conflict.                                                                                                | Medium     | Critical                 | Keep an explicit list of stakeholders goals. The project manager will report progress to each declared goal.                                                               | Green  | Customers         |
-| ::Communication | Communication problems in development team. They are dispersed among several sites, and have not worked together before.        | Medium     | Critical                 | Use these [tools](SDM#communication) to help communication. The main indicator of miscommunication will be software defects detected by our [QA activity](qa-plan).        | Green  | QA lead           |
+| ::Communication | Communication problems in development team. They are dispersed among several sites, and have not worked together before.        | Medium     | Critical                 | Use these [tools](SDM#communication) to help communication. The main indicator of miscommunication will be software defects detected by our [QA activity](QA-Plan).        | Green  | QA lead           |
 | ::Acceptance    | Customer may accept delivery of the system although it does not really meet their goals.                                        | Medium     | Critical                 | Customers are asked to declare acceptance criteria as each release is planned.                                                                                             | Green  | Customers         |
 | ::Scope         | The total features requested may be beyond what the development team can deliver in the time available.                         | High       | Marginal                 | Assign levels of important to the use cases. Make the first review of project scope after 12 months.                                                                       | Green  | Customers         |
 
-### Minor risks
+## Minor risks
 
 _TODO: Review this list regularly, to decide whether the likelihood or
 impact of a risk has increased to make it a "major" risk._
@@ -99,30 +100,30 @@ impact of a risk has increased to make it a "major" risk._
 | ::Maintainability | The system as delivered might be hard to maintain.                                                                                                                                           | Low                   | Marginal                                           | We will review the code for maintainability.                                                                                                                                                                                                                                                           | Green                 | Lead Developer  |
 | ::RISK-NAME       | ONE-TO-THREE-SENTENCES                                                                                                                                                                       | Low or Medium or High | Negligible or Marginal or Critical or Catastrophic | ONE-TO-THREE-SENTENCES                                                                                                                                                                                                                                                                                 | Red or Amber or Green | PERSON-NAME     |
 
-#### Possible risk status values
+### Possible risk status values
 
-##### Red
+#### Red
 
 Active & impacting project
 
-##### Amber
+#### Amber
 
 Active but contained without impact to scope or delivery time.
 
-##### Green
+#### Green
 
 Not yet active
 
-### Risk Checklist
+## Risk Checklist
 
-#### Do the plans provide an indicator to detect each of the risks becoming active?
+### Do the plans provide an indicator to detect each of the risks becoming active?
 
 ::Yes, if all activities are carried out as planned, we will know if any
 of the risks is becoming troublesome.
 
 ::No, some risks could creep up on us.
 
-#### Are the right "risk owners" assigned to monitor the risks?
+### Are the right "risk owners" assigned to monitor the risks?
 
 ::Yes, for each risk the assigned owner can detect the indicator, can
 launch the contingency plan, and is the person who will suffer by
@@ -131,7 +132,7 @@ the risk.
 ::No, in some cases the assigned owner may not notice or care, or does
 not have sufficient authority.
 
-#### Does each risk have a mitigation strategy, or is the risk acceptable?
+### Does each risk have a mitigation strategy, or is the risk acceptable?
 
 ::Yes, we have plans to control each risk.
 
@@ -139,14 +140,14 @@ not have sufficient authority.
 
 ::No, this plan leaves open several risks.
 
-#### Does each risk have a contingency plan?
+### Does each risk have a contingency plan?
 
 ::Yes, most risks cost development time and the general plan applies,
 and for each of the others there is a contingency plan above.
 
 ::No, there are some risks we still have to plan for.
 
-#### Has this Risk Control Plan been communicated to the development team and other stakeholders?
+### Has this Risk Control Plan been communicated to the development team and other stakeholders?
 
 ::Yes, this document is being posted to the project website. It will
 also be discussed at an early team meeting, and discussed with the
@@ -154,11 +155,11 @@ customers before the commit to the project. Comments are welcome.
 
 ::No, our culture does not allow discussion of risks.
 
-#### Is there a procedure in place for identifying new risks and reviewing the existing ones?
+### Is there a procedure in place for identifying new risks and reviewing the existing ones?
 
 ::TBD
 
-#### In the light of these risks, is the project worth carrying out?
+### In the light of these risks, is the project worth carrying out?
 
 ::Yes, it is a low risk project
 
@@ -168,7 +169,7 @@ customers before the commit to the project. Comments are welcome.
 we believe we have adequate plans here, considering the value that
 the project could deliver.
 
-#### Is there an anonymous reporting channel, to allow developers to communicate concerns to senior management?
+### Is there an anonymous reporting channel, to allow developers to communicate concerns to senior management?
 
 ::Yes
 RISKNAME

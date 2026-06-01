@@ -1,30 +1,31 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# QA Plan
+
 _TODO: For each release, update this file by filling in answers to the
 questions. In cases where multiple answers are already written, delete
 those answers that do not apply._
 
-##### Project
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Release Audience
+**Release Audience**
 
 - ::General availability release ||
 - ::Customer-specific release: CUSTOMER(S) ||
 - ::Developer release (Internal usage only) ||
 - ::Early access release (Controlled external access)
 
-##### Attached Worksheets
+**Attached Worksheets**
 
 - QA plan > [Review meeting notes](Review-Meeting-Notes)
 - QA plan > [System test case suite](Test-Suite)
 - QA plan > [System test runs](Test-Run-Suite)
 
-##### Related Documents
+**Related Documents**
 
 - [Software Requirements Specification](SRS)
 - [Design](Design)
@@ -39,9 +40,9 @@ those answers that do not apply._
 strategies for assuring that those goals have been met, and details a
 plan of action to carry out those strategies.
 
-### Introduction
+## Introduction
 
-#### Why is this QA plan needed?
+### Why is this QA plan needed?
 
 ::"Quality" refers to all the good things that we would like to see in
 our product. We build a quality product and assure its quality by
@@ -52,7 +53,7 @@ checklists, review meetings, use of analysis tools, and careful
 quality measurements and estimates. A plan is needed to select and
 coordinate all the QA activities.
 
-#### What QA lessons were learned in previous releases?
+### What QA lessons were learned in previous releases?
 
 ::None yet. This is the first release.
 
@@ -66,7 +67,7 @@ coordinate all the QA activities.
   used for temporary data is used up. Our test plans should
   include more data volume tests.
 
-#### What is the scope of this QA plan?
+### What is the scope of this QA plan?
 
 ::All components and aspects of the system will be evaluated in
 this release.
@@ -81,7 +82,7 @@ on the following components and aspects:
 - ::FEATURE-1
 - ::FEATURE-2
 
-#### What is the summary of this plan?
+### What is the summary of this plan?
 
 ::In this release we will continue to use development practices that
 support all of our quality goals, but we will focus on functional
@@ -95,7 +96,7 @@ activities:
 - ::carrying out structured manual system testing
 - ::keeping all issues up-to-date in an issue tracking database
 
-### Quality Goals for this Release
+## Quality Goals for this Release
 
 _TODO: Add or edit goals to fit your project. Group them by priorities
 that make sense for your project on this particular release._
@@ -129,7 +130,7 @@ that make sense for your project on this particular release._
   - [Maintainability > Evolvability](Glossary-Standard-Terms#maintainability--evolvability)
   - [Maintainability > Testability](Glossary-Standard-Terms#maintainability--testability)
 
-### QA Strategy
+## QA Strategy
 
 _TODO: Consider the activities listed below and delete those that are not
 applicable to your project. Edit and add new activities if needed. For
@@ -155,7 +156,7 @@ achieve. If you do not plan to perform an activity, write "N/A"._
 | ::Field failure reports              | <ul><li>::Prompt users to report failures</li><li>::Automatically report failures</li></ul>                                                     | ::We want to understand each post-deployment system failure and actively take steps to correct the defect. The system has built-in capabilities for gathering detailed information from each system failure (e.g., error message, stack traceback, operating system version). This information will be transmitted back to us so that we may analyze it and act on it.                                                                                                                                                                                                                                                                                       |
 <!-- markdownlint-enable no-inline-html -->
 
-### QA Strategy Evaluation
+## QA Strategy Evaluation
 
 _TODO: Use the following table to evaluate how well your QA Strategy will
 assure your QA goals._
@@ -177,7 +178,7 @@ Cell values in the table above are subjective estimates of the
 effectiveness of each activity. This table helps to identify quality
 goals that are not being adequately assured.
 
-#### Evaluation cell values
+### Evaluation cell values
 
 - High: This activity gives a strong assurance that the goal has been
   met in development.
@@ -187,7 +188,7 @@ goals that are not being adequately assured.
   been met in development.
 - None: This activity does not address the goal.
 
-#### Overall assurance values
+### Overall assurance values
 
 - Strong: The set of activities together provide strong assurance that
   the goal has been met in development.
@@ -201,7 +202,7 @@ one "medium" to give a "strong" overall rating. Likewise, it takes at
 least two "medium" and one "low" activities to rate a "weak" overall
 rating.
 
-### Plan of Action
+## Plan of Action
 
 _TODO: Adjust this plan to fit your project._
 
@@ -264,9 +265,9 @@ and tracked to completion._
      priorities, and other attributes are defined in the
      [SDM](SDM#issue-tracking).
 
-### QA-Plan Checklist
+## QA-Plan Checklist
 
-#### Do the selected activities in the QA Strategy provide enough assurance that the project will meet it's quality goals?
+### Do the selected activities in the QA Strategy provide enough assurance that the project will meet it's quality goals?
 
 ::Yes, if all activities are carried out as planned, we are confident
 that the quality goals will be satisfied. We will, of course, adjust
@@ -276,7 +277,7 @@ this plan as needed.
 in the [Risk Management](Project-Plan#Risk-Management) section of the
 [Project Plan](Project-Plan).
 
-#### Have human resources been allocated to carry out the QA activities?
+### Have human resources been allocated to carry out the QA activities?
 
 ::Yes, human resources have been allocated. They are listed in the
 [Resource Needs](Resource-Needs) document.
@@ -284,7 +285,7 @@ in the [Risk Management](Project-Plan#Risk-Management) section of the
 ::No, human resources have not been allocated. They are listed as
 "pending" in the [Resource Needs](Resource-Needs) document.
 
-#### Have machine and software resources been allocated as needed for the QA activities?
+### Have machine and software resources been allocated as needed for the QA activities?
 
 ::Yes, the QA team will use desktop machines and servers that are
 already allocated to them.
@@ -295,7 +296,7 @@ resources are listed in the [Resource Needs](Resource-Needs) document.
 ::No, needed machine and software resources are listed as pending in
 the [Resource Needs](Resource-Needs) document.
 
-#### Has this QA Plan been communicated to the development team and other stakeholders?
+### Has this QA Plan been communicated to the development team and other stakeholders?
 
 ::Yes, everyone is aware of our prioritized quality goals for this
 release and understands how their work will help achieve

@@ -1,14 +1,14 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# Test Run Suite
 
-##### Project
+**Project**
 
 ::[PROJECT-NAME](Home)
 
-##### Internal Release Number
+**Internal Release Number**
 
 ::X.Y.Z
 
-##### Related Documents
+**Related Documents**
 
 - [QA Plan](QA-Plan) > Test Run Suite
 - [Test suite](Test-Suite)
@@ -37,7 +37,7 @@ _TODO:_
 - _Periodically review the set of possible system configurations to
   identify any additional needed test runs._
 
-### ::Test Runs by Operating System and Browser
+## ::Test Runs by Operating System and Browser
 
 | OS \ Browser | IE                          | Firefox                     | Safari                      | Chrome    | other |
 | ------------ | --------------------------- | --------------------------- | --------------------------- | --------- | ----- |
@@ -47,7 +47,7 @@ _TODO:_
 | ::iOS        | ::N/A                       | ::N/A                       | ::Pending                   | ::N/A     | ::N/A |
 | ::Android    | ::N/A                       | ::N/A                       | ::Pending                   | ::Pending | ::N/A |
 
-### ::Test Runs by Locale
+## ::Test Runs by Locale
 
 _TIP: Use this outline to guide the testing of internationalized
 applications. Each locale indicates a native language as well as formats
@@ -63,7 +63,7 @@ for presenting money, dates, times, etc._
 - ::French: Pending
 - ::French CA: Waived, French + English Canadian is good enough
 
-### ::Test Runs by Hardware Configuration
+## ::Test Runs by Hardware Configuration
 
 _TIP: Use this outline for products that depend on specific hardware.
 E.g., a disk crash recovery product would depend on the type of drive, a

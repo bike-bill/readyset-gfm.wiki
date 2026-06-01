@@ -1,6 +1,6 @@
 # Software Development Methodology: Kanban
 
-##### Related Documents
+**Related Documents**
 
 - [SDM](SDM)
 

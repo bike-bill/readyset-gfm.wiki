@@ -1,8 +1,9 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
+# License
+
 Do not modify or delete this file. This file describes the license under
 which you may use the ReadySET templates.
 
-### Copyright and License
+## Copyright and License
 
 Copyright (C) 2003-2004 Jason Robbins. All rights reserved.
 
@@ -25,11 +26,11 @@ STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING
 IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGE.
 
-### License FAQ
+## License FAQ
 
 ---
 
-#### Can I use these templates at my company?
+### Can I use these templates at my company?
 
 Yes, absolutely. Once you fill in the template with detailed
 information about a specific project, you are free to do what you
@@ -37,13 +38,13 @@ want with them in the context of that project. **_You may even hide the
 template copyright statement_**: the best way to do that is to edit the
 file inst.css.
 
-#### Can I modify these templates for use on several projects at my company?
+### Can I modify these templates for use on several projects at my company?
 
 Yes, absolutely. You may modify and distribute these templates to
 others, so long as you retain this file and the footnote with the
 copyright statement clearly visible in each file.
 
-#### Can I include these templates as part of a commercial product?
+### Can I include these templates as part of a commercial product?
 
 If you use the templates and fill in details about a given product,
 go ahead. If you are thinking of making a product that includes the
@@ -52,20 +53,20 @@ copyright statement in a visible footnote. An enhanced commercial
 version of these templates, [ReadySETPro](http://www.readysetpro.com/),
 is already in development
 
-#### Can I combine these templates with other templates or documents?
+### Can I combine these templates with other templates or documents?
 
 Sure, go ahead. This license is not "viral", it does not mean that
 anything you do must be open source or covered under the
 same license.
 
-#### If I enhance the templates, must I give those enhancements back to the open source project?
+### If I enhance the templates, must I give those enhancements back to the open source project?
 
 No, but it would be very welcome. Even if you don't modify the
 templates, you can share your "words of wisdom". For more
 information on contributing, see the
 [ReadySET home page](https://web.archive.org/web/20200701142616/http://readyset.tigris.org/).
 
-#### ReadySET seems too good to be true. What is the catch? Why would anyone buy a commercial version?
+### ReadySET seems too good to be true. What is the catch? Why would anyone buy a commercial version?
 
 There is no catch. However, the scope of ReadySET is limited to only
 most common needs of development projects. It is easy to get started

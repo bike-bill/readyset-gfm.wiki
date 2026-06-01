@@ -1,5 +1,6 @@
-<!-- markdownlint-disable-next-line first-line-h1 -->
-### By Activity
+# Workflows
+
+## By Activity
 
 1. Project Planning
    1. [Home](Home)
@@ -41,7 +42,7 @@
    3. [Review Meeting Notes](Review-Meeting-Notes)
    4. [Software Development Methodology](SDM)
 
-### By Suggested Sequence
+## By Suggested Sequence
 
 1. Step 1
    1. [Home](Home)
@@ -84,7 +85,7 @@
 8. Every week
    1. [Status Report](Status-Report)
 
-### All Templates
+## All Templates
 
 1. [Summary](Summary)
 2. [Home](Home)
@@ -120,7 +121,7 @@
 18. [Status Report](Status-Report)
 19. [Software Development Methodology](SDM)
 
-### How to download these templates
+## How to download these templates
 
 - [Download template archive](https://web.archive.org/web/20200701142616/http://readyset.tigris.org/servlets/ProjectDocumentList), or
 - Use CVS to [check out](https://web.archive.org/web/20200701142616/http://readyset.tigris.org/servlets/ProjectSource) project
