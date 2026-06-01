@@ -2,7 +2,7 @@
 
 **Project**
 
-::PROJECT-NAME
+::[PROJECT-NAME](Home)
 
 **Internal Release Number**
 

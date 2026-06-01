@@ -1,8 +1,8 @@
 <!-- markdownlint-disable-next-line first-line-h1 -->
-**TODO:** Check for [words of wisdom](Words-of-Wisdom) for additional advice on this template.
+_TODO:_ Check for [words of wisdom](Words-of-Wisdom) for additional advice on this template.
 
 ::**Your-Organization Proprietary**
 
-Copyright 2003-2004 Jason Robbins.  All rights reserved. [License terms](License). Retain this copyright statement whenever this file is used as a template.
+Copyright © 2010 Method Labs. All rights reserved. Privacy
 
 Find [Readyset GFM](https://github.com/bike-bill/readyset-gfm) on Github.

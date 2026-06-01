@@ -2,7 +2,7 @@
 
 **Project**
 
-::PROJECT-NAME
+::[PROJECT-NAME](Home)
 
 **Internal Release Number**
 
@@ -123,7 +123,7 @@ functions, average users will not.
 Details:
 
 - ::Passwords must be 4-14 characters long
-- ::We will not use encrypted communications (SSL) for this website
+- ::We will use encrypted communications (SSL) for this website
 - ::DETAIL
 
 ### What are the performance and scalability requirements requirements?

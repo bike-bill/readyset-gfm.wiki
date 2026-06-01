@@ -4,7 +4,6 @@
 
 ### Mission and Scope
 
-<!-- markdownlint-disable-next-line no-emphasis-as-header -->
 _TODO: Answer these questions in your own words by filling in each_
 
 #### What problem does this project address?
